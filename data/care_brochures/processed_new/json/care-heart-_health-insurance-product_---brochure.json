@@ -1,0 +1,1402 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "CARE HEART - PIANO FOLD BROCHURE",
+      "created_at": "2026-09-16T12:20:25+05:30",
+      "modified_at": "2026-09-16T12:35:37+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 265,
+          "height_pt": 616
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 263,
+          "height_pt": 623
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 263,
+          "height_pt": 629
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 263,
+          "height_pt": 629
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 263,
+          "height_pt": 629
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 263,
+          "height_pt": 627
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 263,
+          "height_pt": 627
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 263,
+          "height_pt": 627
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.109,
+            0.056,
+            0.49,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.544,
+            0.056,
+            0.943,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH®"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.546,
+            0.097,
+            0.907,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.082,
+            0.298,
+            0.955,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A Heart Surgery will not stop you from getting a health insurance"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.079,
+            0.702,
+            0.926,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē heart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.04,
+            0.69,
+            0.063
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Live a Hearty life with"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.051,
+            0.079,
+            0.941,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "reflects our commitment of o ering access to Quality Healthcare to individuals who have been su ering from pre-existing cardiac ailments/disorders and undergone a cardiac surgery/ procedures for the same. And we’re here for the long run, so rest assured of lifelong renewability with us."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.054,
+            0.194,
+            0.316,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Salient Features"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.208,
+            0.236,
+            0.477,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Life-long Renewability"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.208,
+            0.266,
+            0.507,
+            0.282
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cardiac Health check-up"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.209,
+            0.297,
+            0.411,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No Claim Bonus"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.208,
+            0.328,
+            0.802,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Only 2 years wait period for pre-existing ailments"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.054,
+            0.381,
+            0.356,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Optional Benefits"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.051,
+            0.415,
+            0.951,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "provides the flexibility to choose from any of the following benefits according to the plan suitable for your needs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.093,
+            0.496,
+            0.245,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "OPD CARE"
+            },
+            {
+              "type": "text",
+              "content": "*",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.095,
+            0.571,
+            0.27,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HOME CARE"
+            },
+            {
+              "type": "text",
+              "content": "*",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.087,
+            0.636,
+            0.316,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INTERNATIONAL 2"
+            },
+            {
+              "type": "text",
+              "content": "ND",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " OPINION"
+            },
+            {
+              "type": "text",
+              "content": "*",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.053,
+            0.709,
+            0.72,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*Optional Cover is available on payment of additional premium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.053,
+            0.046,
+            0.705,
+            0.067
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- A Stand Out Product"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.048,
+            0.079,
+            0.951,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "One medical emergency in the family and the entire household is in a state of flux. We understand this and therefore will be there by your side at the time of need. Here’s how:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 2,
+          "bbox": [
+            0.048,
+            0.146,
+            0.956,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 3,
+              "bbox": [
+                0.053,
+                0.149,
+                0.951,
+                0.242
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "In-patient Care: In-patient Care: Hospitalization for at least 24 hours - We will pay for the medical expenses, through Cashless or Reimbursement Facility (maximum up to Sum Insured) - from room charges, nursing expenses, ICU charges, surgeon’s fee, doctor’s fee, anesthesia, blood, oxygen, OT charges and the like."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 4,
+              "bbox": [
+                0.048,
+                0.259,
+                0.951,
+                0.315
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. Day Care Treatment: Hospitalization involving less than 24 hours – We will pay through Cashless or Reimbursement Facility for such listed day care treatments, maximum up to Sum Insured."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 5,
+              "bbox": [
+                0.048,
+                0.331,
+                0.941,
+                0.462
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "3. Pre-Hospitalization & Post-Hospitalization Medical Expenses: Medical expenses are not just restricted to the hospitalization costs, so with Care Heart you are covered for pre-hospitalization and post-hospitalization expenses as well. All you need to do is just focus on your treatment and recovery – the insured are covered for 30 days preceding the hospitalization and 60 days after discharge (maximum up to 5% of Sum Insured)."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 6,
+              "bbox": [
+                0.048,
+                0.479,
+                0.951,
+                0.552
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "4. Ambulance Cover: Through this cover, we will pay you up-to a specified amount per hospitalization, for expenses that you incur on ambulance service o ered by the hospital or any service provider , in an emergency situation."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 7,
+              "bbox": [
+                0.048,
+                0.57,
+                0.951,
+                0.662
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "5. AYUSH Treatments: Combination of conventional medical and alternative treatments such as Ayurveda, Yoga, Naturopathy, Unani, Sidha and homeopathy quicken & aid the process of recovery therefore we will pay up to sum insured towards AYUSH treatments for your speedy recovery."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 8,
+              "bbox": [
+                0.048,
+                0.68,
+                0.951,
+                0.79
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "6 Cardiac Health Check-up: On request, CHI will arrange a Cardiac Health Check-up on cashless basis for the set of medical tests specified in the policy as per the Sum Insured at its network provider or any other empanelled providers in India. This benefit shall be available only once during a policy year for each insured covered under the Policy."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 9,
+              "bbox": [
+                0.048,
+                0.808,
+                0.951,
+                0.918
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "7. Automatic Recharge: A refill is always welcome! So your sum insured is reinstated just when you need it the most. If, due to claims made, you ever utilize the maximum limit of Sum Insured and thereby run out of/exhaust your health cover, we reinstate the entire sum insured immediately, once in the policy year. This re-instated amount can be used for future claims which are not in relation to any Illness or"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.1,
+            0.04,
+            0.947,
+            0.112
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Injury for which a Claim has already been admitted for You during that Policy Year. In case of a floater policy, the insured(s) who have not claimed will be eligible to utilize the Recharge amount for any illness or injury pertaining to that Policy Year."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.034,
+            0.129,
+            0.937,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No Claims Bonus: Get a flat increase of 10 per cent in sum insured for the next Policy year. No Claims bonus in any case will not exceed 50% of the Sum insured under the policy and in the event there is a claim in a policy year, then the No Claims bonus accrued will be reduced by 10% of the sum insured but in no case shall the Total Sum Insured be less than the Sum insured. It’s just our way to tell you that we’re there with you in good times and in bad."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.034,
+            0.275,
+            0.937,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Domiciliary Hospitalization: Sometime you are not in a condition to be moved to a Hospital or a Hospital room may not be available when you need the medical treatment the most. Under this Benefit, We will pay you up to Sum Insured, for the Medical Expenses incurred during your treatment at home, as long as it involves medical treatment for a period exceeding 3 consecutive days. ‘Pre Hospitalization Medical Expenses and Post Hospitalization Medical Expenses' shall be payable in respect of a claim made under this Benefit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.041,
+            0.073,
+            0.934,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.041,
+                0.046,
+                0.241,
+                0.063
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Details:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.041,
+                0.073,
+                0.934,
+                0.729
+              ],
+              "content": "<table><tr><td>SUM INSURED**</td><td>₹3 Lakh</td><td>₹5 Lakh</td><td>₹7 Lakh</td><td>₹10 Lakh</td></tr><tr><td>In-Patient Hospitalization</td><td colspan=\"4\">Up to Sum Insured</td></tr><tr><td>Room Rent / Room Category</td><td>Up to 1% of SI per day</td><td colspan=\"3\">Single Private Room</td></tr><tr><td>ICU Charges</td><td>Up to 2% of SI per day</td><td colspan=\"3\">No Limit</td></tr><tr><td>Day Care Treatment</td><td colspan=\"4\">Up to Sum Insured</td></tr><tr><td>Pre Hospitalization Medical Expenses and Post Hospitalization Medical Expenses</td><td colspan=\"4\">Pre-hospitalization for 30 days &amp; Post-hospitalization for 60 days; Maximum up to 5% of SI</td></tr><tr><td>AYUSH Treatments</td><td colspan=\"4\">Up to Sum Insured</td></tr><tr><td>Ambulance Cover</td><td colspan=\"2\">Up to ₹2,000 per Hospitalization</td><td colspan=\"2\">Up to ₹3,000 per Hospitalization</td></tr><tr><td>Domiciliary Hospitalization</td><td colspan=\"4\">Up to 100% of Sum Insured covered after 3 days</td></tr><tr><td>Automatic Recharge</td><td colspan=\"4\">100% of original Sum Insured upon exhaustion of SI</td></tr><tr><td>No Claims Bonus</td><td colspan=\"4\">10% increase in SI per Policy Year in case of claim-free year; Max up to 50% of SI (10% decrease in SI per Policy Year in case a claim has been paid; Such decrease is only in SI accrued as NCB)</td></tr><tr><td>Cardiac Health Check-up</td><td colspan=\"4\">Annually</td></tr><tr><td colspan=\"5\">Wait Periods</td></tr><tr><td>Initial Waiting Period</td><td colspan=\"4\">30 days</td></tr><tr><td>Specific Waiting Period</td><td colspan=\"4\">24 months</td></tr><tr><td>Pre-existing Diseases</td><td colspan=\"4\">24 months</td></tr><tr><td>Co-payment</td><td colspan=\"4\">20% Co-payment if the entry age&lt;=70 years30% Co-payment if the entry age&gt;70 years</td></tr><tr><td>Pre-policy Issuance Medical Check up</td><td colspan=\"4\">None</td></tr><tr><td>Home Care (Optional Cover)</td><td colspan=\"2\">Up to ₹1,000 per day; Max. 7 days per occurrence &amp; Max. 45 days per policy year per Insured Person; Covered after a deductible of 1 day</td><td colspan=\"2\">Up to ₹2,000 per day; Max. 7 days per occurrence &amp; Max. 45 days per policy year per Insured Person; Covered after a deductible of 1 day</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.044,
+                0.739,
+                0.551,
+                0.754
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "**Other Sum Insured options are also available"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.065,
+            0.072,
+            0.979,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.043,
+                0.342,
+                0.063
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Eligibility Criteria"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.065,
+                0.072,
+                0.979,
+                0.523
+              ],
+              "content": "<table><tr><td>Entry Age Minimum</td><td>18 years</td></tr><tr><td>Entry Age Maximum</td><td>No Maximum Age</td></tr><tr><td>Renewable</td><td>Lifelong</td></tr><tr><td>Cover Type</td><td>Individual : Maximum 6 persons in a Policy Floater : 2 Adults (self and spouse)</td></tr><tr><td>Tenure</td><td>1/ 2/ 3 years</td></tr><tr><td>Eligibility Criteria</td><td>Person/either one Person in case of a Floater Policy with 2 Adults, who have been diagnosed with a cardiac ailment/disorder in the past and undergone a Cardiac surgical intervention or procedure for the same.</td></tr><tr><td>Who are Covered (Relationship with Respect to the Proposer)</td><td>Individual: Self, legally married Spouse, Son, Daughter, Father, Mother, Brother, Sister, Mother-in-Law, Father-in-Law, Grandmother, Grandfather, Grandson, Granddaughter, Uncle, Aunt, Nephew, Niece, Employee or any other relationship having an insurable interest.</td></tr><tr><td>Pricing</td><td>Zone 1 - Delhi NCR, Surat, Mathura, Aligarh; Zone 2 - Telangana, Mumbai (MMR), Ahmedabad, Vadodara, Nashik; Zone 3 - Pune, Indore, Bengaluru Urban, Rest of Gujarat; Zone 4 - Rest of India Note - I. Cities above means adjoining cities also 2. Delhi- NCR, Mumbai (MMR), is as defined by Government</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.065,
+                0.527,
+                0.15,
+                0.54
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes:"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 3,
+              "bbox": [
+                0.098,
+                0.542,
+                0.962,
+                0.592
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "All the Age calculations are as per “Age Last Birthday” as on the date of first issue of Policy and / or at the time of Renewal. Option of Mid-term inclusion of a Person in the Policy will be only upon marriage or childbirth; Additional differential premium will be calculated on a pro rata basis."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.09,
+                0.593,
+                0.961,
+                0.618
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "If Insured persons belonging to the same family are covered on an Individual basis, then every Insured person can opt for different Sum Insured and different Optional Benefits."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.09,
+                0.619,
+                0.805,
+                0.631
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Your Eligibility Criteria is Subject to Underwriting Criteria of the Company."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.07,
+            0.683,
+            0.964,
+            0.936
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.069,
+                0.66,
+                0.233,
+                0.677
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Sub-limits"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.07,
+                0.683,
+                0.964,
+                0.936
+              ],
+              "content": "<table><tr><td>SUM INSURED**</td><td>₹3 Lakh</td><td>₹5 Lakh</td><td>₹7 Lakh</td><td>₹10 Lakh</td></tr><tr><td>Treatment of Cataract</td><td>Up to ₹20,000 per eye</td><td colspan=\"3\">Up to ₹30,000 per eye</td></tr><tr><td>Treatment of Total Knee Replacement</td><td>Up to ₹80,000 per knee</td><td>Up to ₹1,00,000 per knee</td><td colspan=\"2\">Up to ₹1,20,000 per knee</td></tr><tr><td colspan=\"5\">Treatment for each and every Ailment / Procedure mentioned below:-</td></tr><tr><td>i. Surgery for treatment of all types of Hernia ii. Hysterectomy iii. Surgeries for Benign Prostate Hypertrophy (BPH) iv. Surgical treatment of stones of renal system</td><td>Up to ₹50,000</td><td>Up to ₹65,000</td><td colspan=\"2\">Up to ₹80,000</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 9,
+              "bbox": [
+                0.068,
+                0.943,
+                0.573,
+                0.958
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "**Other Sum Insured options are also available"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.033,
+            0.04,
+            0.926,
+            0.214
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.033,
+                0.04,
+                0.926,
+                0.214
+              ],
+              "content": "<table><tr><td colspan=\"4\">Treatment for each and every Ailment / Procedure mentioned below:-</td></tr><tr><td>i. Treatment of Cerebrovascular disordersii. Treatments/Surgeries for Canceriii. Treatment of other renal complications and Disordersiv. Treatment for breakage of bones</td><td>Up to ₹200,000</td><td>Up to ₹250,000</td><td>Up to ₹300,000</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.065,
+            0.237,
+            0.592,
+            0.256
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.063,
+            0.266,
+            0.907,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer o ering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the e ective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.063,
+            0.442,
+            0.907,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.131,
+            0.06,
+            0.504,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.56,
+            0.059,
+            0.951,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.562,
+            0.098,
+            0.917,
+            0.121
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.077,
+            0.196,
+            0.465,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.081,
+            0.215,
+            0.309,
+            0.229
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Registered Office:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.081,
+            0.233,
+            0.596,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5th Floor, 19 Chawla House, Nehru Place,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.081,
+            0.251,
+            0.31,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.078,
+            0.289,
+            0.377,
+            0.303
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence Office:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.077,
+            0.307,
+            0.801,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road, Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.078,
+            0.363,
+            0.501,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.078,
+            0.404,
+            0.226,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.076,
+            0.423,
+            0.861,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This is only summary of selective features of product. For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification. Insurance is a subject matter of solicitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.077,
+            0.552,
+            0.49,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CIN:U66000DL2007PLC161503"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.081,
+            0.57,
+            0.277,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UAN:26077641"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.081,
+            0.589,
+            0.46,
+            0.603
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN:CHIHLIP26053V032526"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.078,
+            0.63,
+            0.611,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IRDAI Registration Number - 148"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.205,
+            0.68,
+            0.78,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.221,
+            0.713,
+            0.437,
+            0.726
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.633,
+            0.713,
+            0.816,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.221,
+            0.737,
+            0.428,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.633,
+            0.737,
+            0.778,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 25,
+          "bbox": [
+            0.434,
+            0.783,
+            0.548,
+            0.793
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.153,
+            0.804,
+            0.376,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - 8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.152,
+            0.83,
+            0.482,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: "
+            },
+            {
+              "type": "text",
+              "content": "https://careinsurance.app.link/3QB1xwRrNPb",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.568,
+            0.801,
+            0.888,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ELF HELP "
+            },
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.568,
+            0.83,
+            0.854,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: "
+            },
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/contact-us.html",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 34,
+          "bbox": [
+            0.96,
+            0.75,
+            0.984,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:July/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

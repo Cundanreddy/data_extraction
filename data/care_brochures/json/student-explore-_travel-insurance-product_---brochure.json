@@ -1,0 +1,2044 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "STUDENT EXPLORE - BROCHURE",
+      "created_at": "2026-07-21T16:08:45+05:30",
+      "modified_at": "2026-09-16T12:32:46+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 900,
+          "height_pt": 648
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 900,
+          "height_pt": 648
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 900,
+          "height_pt": 648
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 900,
+          "height_pt": 648
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.254,
+            0.008,
+            0.327,
+            0.028
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Back Cover"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.701,
+            0.009,
+            0.741,
+            0.028
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cover"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.152,
+            0.221,
+            0.266,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.282,
+            0.221,
+            0.401,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.282,
+            0.26,
+            0.39,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.065,
+            0.352,
+            0.47,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Registered Office: 5th Floor, 19 Chawla House,Nehru Place,New Delhi-110019 Correspondence Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road, Sector-43, Gurugram-122009 (Haryana) Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.065,
+            0.404,
+            0.47,
+            0.465
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product . For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. If you require any further information or clarification, please seek the advice of your insurance advisor or read prospectus cum sales literature carefully which have been uploaded on our website."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.065,
+            0.472,
+            0.412,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation. CIN:U66000DL2007PLC161503 UAN:26077650"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.068,
+            0.49,
+            0.4,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN: IRDA/NL-HLT/RHI/P-T/V.I/71/2014-15 IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.15,
+            0.602,
+            0.384,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.131,
+            0.643,
+            0.151,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.131,
+                0.643,
+                0.151,
+                0.67
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.156,
+            0.648,
+            0.247,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.303,
+            0.643,
+            0.321,
+            0.669
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.303,
+                0.643,
+                0.321,
+                0.669
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.327,
+            0.648,
+            0.403,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 14,
+          "bbox": [
+            0.131,
+            0.678,
+            0.151,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 14,
+              "bbox": [
+                0.131,
+                0.678,
+                0.151,
+                0.704
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.156,
+            0.682,
+            0.244,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 16,
+          "bbox": [
+            0.302,
+            0.678,
+            0.321,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 16,
+              "bbox": [
+                0.302,
+                0.678,
+                0.321,
+                0.704
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.326,
+            0.682,
+            0.387,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.244,
+            0.749,
+            0.292,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.111,
+            0.776,
+            0.124,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.111,
+                0.776,
+                0.124,
+                0.796
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.128,
+            0.778,
+            0.22,
+            0.792
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 21,
+          "bbox": [
+            0.113,
+            0.812,
+            0.123,
+            0.839
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 21,
+              "bbox": [
+                0.113,
+                0.812,
+                0.123,
+                0.839
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.128,
+            0.812,
+            0.261,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 23,
+          "bbox": [
+            0.283,
+            0.773,
+            0.304,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 23,
+              "bbox": [
+                0.283,
+                0.773,
+                0.304,
+                0.803
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.3,
+            0.774,
+            0.33,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SELF HELP"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.299,
+            0.788,
+            0.432,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 26,
+          "bbox": [
+            0.276,
+            0.812,
+            0.294,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 26,
+              "bbox": [
+                0.276,
+                0.812,
+                0.294,
+                0.837
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.3,
+            0.813,
+            0.419,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 28,
+          "bbox": [
+            0.482,
+            0.767,
+            0.491,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:July/26/AP"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.529,
+            0.086,
+            0.607,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.616,
+            0.085,
+            0.696,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.616,
+            0.111,
+            0.689,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 32,
+          "bbox": [
+            0.529,
+            0.266,
+            0.953,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "student explorē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 33,
+          "bbox": [
+            0.532,
+            0.449,
+            0.94,
+            0.543
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "International Travel & Health Insurance for students"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 34,
+          "bbox": [
+            0.645,
+            0.614,
+            0.825,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 34,
+              "bbox": [
+                0.645,
+                0.614,
+                0.825,
+                0.927
+              ],
+              "content": "Icon of a globe with a graduation cap and open book, set against a solid yellow background (no text or symbols)"
+            }
+          ],
+          "sub_type": "natural_image"
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.23,
+            0.008,
+            0.31,
+            0.028
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Inside cover"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.71,
+            0.008,
+            0.755,
+            0.031
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 1"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.178,
+            0.377,
+            0.356,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.178,
+                0.377,
+                0.356,
+                0.69
+              ],
+              "content": "Blue icon of a globe with a graduation cap and open book, symbolizing education or knowledge (no text or symbols present)"
+            }
+          ],
+          "sub_type": "natural_image"
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.676,
+            0.128,
+            0.774,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.676,
+                0.128,
+                0.774,
+                0.222
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.532,
+            0.291,
+            0.917,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To 'explore' another country as a student is one of life's most defining experiences. From preparing for grueling entrance exams and applying to the best universities to arranging for finances, you leave no stone unturned in making sure you get the best education possible."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.531,
+            0.354,
+            0.917,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While there are some challenges that are simply unavoidable, there are others that can be kept at bay. For instance, if there is any health related situation that requires medical treatment. At Care Health Insurance, your happiness and comfort is our priority. Which is why, we don’t just take care of your medical needs while you're studying abroad, but go beyond."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.531,
+            0.436,
+            0.918,
+            0.527
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- International Travel & Health Insurance for students brings you a world of new-age benefits and services. Right from all your medical expenses to the loss of your laptop or tablet, takes care of it all. We not only cater comprehensively to your medical as well as non-medical needs, but do it at significantly economical premiums than that of the plans offered at universities abroad."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.531,
+            0.538,
+            0.917,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "So all you need to do is focus on your studies and make those back home feel proud. Rest assured, with, you'll only bring back happy memories."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.532,
+            0.625,
+            0.692,
+            0.644
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Key features of"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "list",
+          "index": 9,
+          "bbox": [
+            0.532,
+            0.656,
+            0.844,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 10,
+              "bbox": [
+                0.532,
+                0.656,
+                0.753,
+                0.672
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• 4 plans to suit your International student insurance needs"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 11,
+              "bbox": [
+                0.532,
+                0.685,
+                0.765,
+                0.7
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Comprehensive list of medical, travel & non-medical features"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 12,
+              "bbox": [
+                0.532,
+                0.713,
+                0.844,
+                0.73
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Advantage of Optional Covers to match your university’s mandatory requirements"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 13,
+              "bbox": [
+                0.532,
+                0.742,
+                0.726,
+                0.758
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Need based coverage tenure - 1 month to 3 years"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 14,
+              "bbox": [
+                0.532,
+                0.771,
+                0.752,
+                0.787
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Flexibility to choose your geographical scope of coverage"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 16,
+              "bbox": [
+                0.532,
+                0.842,
+                0.661,
+                0.858
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• No pre-policy medical check-up"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 17,
+              "bbox": [
+                0.532,
+                0.871,
+                0.813,
+                0.887
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Extended coverage in country of residence and coverage at home country"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.532,
+            0.799,
+            0.929,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Host of new-age features like Loss of Laptop/Tablet, Sponsor Protection, Bail Bond, Accidental Benefits to name a few"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 18,
+          "bbox": [
+            0.839,
+            0.659,
+            0.926,
+            0.727
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 18,
+              "bbox": [
+                0.839,
+                0.659,
+                0.926,
+                0.727
+              ],
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.246,
+            0.006,
+            0.292,
+            0.03
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 2"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.702,
+            0.006,
+            0.747,
+            0.03
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.08,
+            0.159,
+            0.464,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This is a summary of select features of Student Explore. For complete details, please refer to the prospectus cum sales literature uploaded on www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.082,
+            0.214,
+            0.462,
+            0.847
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.086,
+                0.195,
+                0.148,
+                0.212
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Options"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.082,
+                0.214,
+                0.462,
+                0.847
+              ],
+              "content": "<table><tr><td>Benefit</td><td>Deductible</td><td>Explore Start</td><td>Explore Plus</td><td>Explore Super</td><td>Explore Ultra</td></tr><tr><td>Medical Expenses</td><td>US $ 100</td><td>-</td><td>US $50,000 / US $ 100,000</td><td>US $ 50,000 / US $ 100,000 / US $ 300,000 / US $ 500,000</td><td>US $ 50,000 / US $ 100,000 / US $ 300,000 / US $ 500,000 / US $ 1,000,000</td></tr><tr><td>In-patient Care</td><td>US $ 100</td><td>-</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td></tr><tr><td>Pre-Existing Disease Cover in Life Threatening Medical Condition</td><td>US $ 100</td><td>-</td><td>Upto 10% of SI of Medical Expenses</td><td>Upto 10% of SI of Medical Expenses</td><td>Upto 10% of SI of Medical Expenses</td></tr><tr><td>Extended Cover in the Country of Residence</td><td>US $ 100</td><td>-</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td></tr><tr><td>Out-patient Care</td><td>US $ 100</td><td>-</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td></tr><tr><td>Repatriation of Mortal Remains (Part of Medical Expenses)</td><td>-</td><td>-</td><td>US $ 7,500</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td></tr><tr><td>Medical Evacuation (Part of Medical Expenses)</td><td>-</td><td>-</td><td>US $ 7,500</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td></tr><tr><td>Dental Expenses</td><td>US $ 50</td><td>-</td><td>US $ 250</td><td>US $ 500</td><td>US $ 750</td></tr><tr><td>Daily Allowance</td><td>3 days</td><td>-</td><td>-</td><td>-</td><td>US $ 50 per day, max 7 days</td></tr><tr><td>Accidental Death</td><td>-</td><td>US $ 30,000</td><td>US $ 15,000</td><td>US $ 30,000</td><td>US $ 30,000</td></tr><tr><td>Permanent Total Disablement</td><td>-</td><td>US $ 30,000</td><td>US $ 15,000</td><td>US $ 30,000</td><td>US $ 30,000</td></tr><tr><td>Permanent Partial Disablement</td><td>-</td><td>US $ 30,000</td><td>US $ 15,000</td><td>US $ 30,000</td><td>US $ 30,000</td></tr><tr><td>Compassionate Visit</td><td>-</td><td>US $ 5,000</td><td>-</td><td>US $ 5,000</td><td>US $ 7,500</td></tr><tr><td>Loss of Checked-in Baggage</td><td>-</td><td>US $ 1,000</td><td>US $ 500</td><td>US $ 1,000</td><td>US $ 2,000</td></tr><tr><td>Delay of Checked-in Baggage</td><td>12 Hours</td><td>US $ 150</td><td>-</td><td>US $ 150</td><td>US $ 150</td></tr><tr><td>Loss of Passport</td><td>US $ 50</td><td>US $ 150</td><td>US $ 150</td><td>US $ 150</td><td>US $ 200</td></tr><tr><td>Loss of International Driving License</td><td>US $ 50</td><td>US $ 100</td><td>-</td><td>US $ 100</td><td>US $ 150</td></tr><tr><td>Personal Liability</td><td>US $ 200</td><td>US $ 100,000</td><td>US $ 100,000</td><td>US $ 100,000</td><td>US $ 100,000</td></tr><tr><td>Study Interruption</td><td>-</td><td>US $ 10,000</td><td>US $ 7,500</td><td>US $ 10,000</td><td>US $ 15,000</td></tr><tr><td>Sponsor Protection</td><td>-</td><td>US $ 15,000</td><td>US $ 10,000</td><td>US $ 15,000</td><td>US $ 15,000</td></tr><tr><td>Bail Bond</td><td>-</td><td>US $ 5,000</td><td>US $ 500</td><td>US $ 5,000</td><td>US $ 5,000</td></tr><tr><td>University Insolvency</td><td>-</td><td>-</td><td>-</td><td>-</td><td>US $ 7,500</td></tr><tr><td>Trip Delay</td><td>12 Hours</td><td>-</td><td>-</td><td>-</td><td>US $ 200</td></tr><tr><td>Loss of Laptop/Tablet</td><td>-</td><td>-</td><td>-</td><td>-</td><td>US $ 250</td></tr><tr><td>Emergency Cash Advance</td><td>-</td><td>-</td><td>-</td><td>-</td><td>US $ 1,000</td></tr><tr><td>Coverage at Home Country</td><td>US $ 100</td><td>-</td><td>Upto 5% of SI of Medical Expenses</td><td>Upto 5% of SI of Medical Expenses</td><td>Upto 5% of SI of Medical Expenses</td></tr><tr><td>Treatment for Mental and Nervous Disorders (Part of Medical Expenses)</td><td>-</td><td>-</td><td>-</td><td>US $ 1,500</td><td>US $ 3,000</td></tr><tr><td>Treatment for Alcoholism and Drug Dependency (Part of Medical Expenses)</td><td>-</td><td>-</td><td>-</td><td>US $ 1,500</td><td>US $ 3,000</td></tr><tr><td>Cancer screening and Mammographic Examination (Part of Medical Expenses)</td><td>-</td><td>-</td><td>-</td><td>US $ 2,000</td><td>US $ 4,000</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.08,
+                0.849,
+                0.231,
+                0.861
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "\"Explore - Start\" plan doesn't cover Medical Expenses benefits."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 6,
+          "bbox": [
+            0.073,
+            0.864,
+            0.121,
+            0.959
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 7,
+          "bbox": [
+            0.392,
+            0.869,
+            0.457,
+            0.963
+          ],
+          "content": []
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.547,
+            0.16,
+            0.787,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Please check your university mandatory coverage before buying this policy."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 10,
+          "bbox": [
+            0.55,
+            0.204,
+            0.932,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 9,
+              "bbox": [
+                0.556,
+                0.186,
+                0.633,
+                0.201
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Optional Covers"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 10,
+              "bbox": [
+                0.55,
+                0.204,
+                0.932,
+                0.416
+              ],
+              "content": "<table><tr><td>Benefit</td><td>Deductible</td><td>Explore Start</td><td>Explore Plus</td><td>Explore Super</td><td>Explore Ultra</td></tr><tr><td>Self-inflicted Injury</td><td>US $ 100</td><td>-</td><td>US $ 7,500</td><td>US $ 7,500</td><td>US $ 7,500</td></tr><tr><td>HIV / AIDS Cover</td><td>US $ 100</td><td>-</td><td>US $ 7,500</td><td>US $ 7,500</td><td>US $ 7,500</td></tr><tr><td>Adventure Sports Injury</td><td>US $ 100</td><td>-</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td></tr><tr><td>Vision Care (co-payment of 50%)</td><td>US $ 100</td><td>-</td><td>US $ 200</td><td>US $ 200</td><td>US $ 200</td></tr><tr><td>Maternity &amp; New Born Cover (wait period of 10 months. Co-payment of 20%) (max. upto SI of Medical Expenses) New Born Cover restricted to US $ 500</td><td>US $ 100</td><td>-</td><td>US $ 1,000 / US $ 5,000</td><td>US $ 1,000 / US $ 5,000</td><td>US $ 1,000 / US $ 5,000</td></tr><tr><td>Complete Pre-Existing Disease Cover in Life Threatening Medical Condition</td><td>US $ 100</td><td>-</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td><td>Upto SI of Medical Expenses</td></tr><tr><td colspan=\"6\">Special Conditions</td></tr><tr><td>Additional Services</td><td>-</td><td>This is a service feature</td><td>This is a service feature</td><td>This is a service feature</td><td>This is a service feature</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 11,
+              "bbox": [
+                0.547,
+                0.432,
+                0.932,
+                0.464
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Optional Covers - Self-inflicted Injury, HIV/AIDS Cover, Vision Care, Maternity and New Born Cover and Complete PED Cover are only available if mandated by the university by paying additional premium. To know the premium for Optional Covers, kindly get in touch with our representative. For complete set of Optional Covers, please visit our website."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 12,
+              "bbox": [
+                0.548,
+                0.468,
+                0.568,
+                0.477
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Notes:"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 13,
+              "bbox": [
+                0.548,
+                0.481,
+                0.698,
+                0.491
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "i. All the Sum Insured mentioned are on a Policy Year basis."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 14,
+              "bbox": [
+                0.548,
+                0.491,
+                0.932,
+                0.51
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "ii. Specified Deductible and/or Co-payment amount (if applicable) shall be borne by the Insured Person on each Claim or the specified timeframe for which the Medical Expenses or other costs and expenses incurred in respect of the Insured Person for that timeframe shall be borne by the Insured Person on each Claim."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 15,
+              "bbox": [
+                0.548,
+                0.51,
+                0.933,
+                0.547
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "iii. The maximum liability of the Company for an Insured Person for any and all Claims incurring under this Policy for an insured event or occurrence that occurs during the Period of Insurance in relation to that Insured Person shall not exceed the Sum Insured per Policy Year specifically mentioned against each & every Benefit or Optional Cover. All Claims shall be payable subject to the terms, conditions and exclusions of the Policy and subject to availability of the Sum Insured."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 16,
+              "bbox": [
+                0.548,
+                0.547,
+                0.854,
+                0.557
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "iv. Optional Cover is available on payment of additional premium. For complete set of optional covers please visit our website."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 19,
+          "bbox": [
+            0.551,
+            0.623,
+            0.932,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 18,
+              "bbox": [
+                0.556,
+                0.603,
+                0.617,
+                0.62
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Policy Terms"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 19,
+              "bbox": [
+                0.551,
+                0.623,
+                0.932,
+                0.728
+              ],
+              "content": "<table><tr><td>Geographical Scope</td><td>Worldwide excluding IndiaWorldwide excluding US, Canada and India (not available under Explore Start)However, coverage is extended to India in case of below benefits :-Benefit 1- ‘Extended Cover in the Country of Residence’Benefit 22 - ‘Coverage At Home Country’</td></tr><tr><td>Policy Duration</td><td>1 month to 36 months (in multiple of 1 month)</td></tr><tr><td>Entry Age</td><td>Minimum 12 years &amp; Maximum 40 years</td></tr><tr><td>Cover Type</td><td>Individual</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 20,
+              "bbox": [
+                0.551,
+                0.731,
+                0.699,
+                0.742
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "The coverage under this product will commence only when:-"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 21,
+              "bbox": [
+                0.551,
+                0.745,
+                0.895,
+                0.755
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "a) The Insured Person crosses the international border of the Country of Residence to leave that country on a Common Carrier; And"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 22,
+              "bbox": [
+                0.551,
+                0.755,
+                0.681,
+                0.765
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "b) The travel commences within the Policy Period."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.547,
+            0.789,
+            0.647,
+            0.806
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review your decision"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.546,
+            0.813,
+            0.932,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We have your best interests at heart and at the same time recognise that you know your needs best. Hence, after purchasing the policy, if you find it unsuitable, you can cancel and return the policy to us."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.546,
+            0.851,
+            0.933,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our policies come with a free-look period of 15 days from the date of receipt of policy. If no Claim has been made under the Policy, we will refund the premium received after deducting proportionate risk premium for the period of cover, expenses for medical examination & stamp duty charges."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.546,
+            0.905,
+            0.916,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This clause shall be applicable only for the policies which are issued for a period of atleast 12 months."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.239,
+            0.008,
+            0.284,
+            0.031
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 4"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.7,
+            0.008,
+            0.745,
+            0.031
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Page 5"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.084,
+            0.177,
+            0.462,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.088,
+                0.156,
+                0.159,
+                0.172
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Premium Table"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.084,
+                0.177,
+                0.462,
+                0.351
+              ],
+              "content": "<table><tr><td colspan=\"8\">WORLDWIDE EXCLUDING INDIA</td></tr><tr><td rowspan=\"2\">Policy Term</td><td rowspan=\"2\">Explore Start</td><td colspan=\"2\">Explore Plus</td><td colspan=\"4\">Explore Super</td></tr><tr><td>$50,000</td><td>$1,00,000</td><td>$50,000</td><td>$1,00,000</td><td>$3,00,000</td><td>$5,00,000</td></tr><tr><td>1 Month</td><td>₹ 612</td><td>₹ 1,376</td><td>₹ 1,622</td><td>₹ 1,957</td><td>₹ 2,264</td><td>₹ 2,720</td><td>₹ 3,478</td></tr><tr><td>3 Month</td><td>₹ 1,182</td><td>₹ 3,552</td><td>₹ 4,301</td><td>₹ 4,743</td><td>₹ 5,680</td><td>₹ 7,209</td><td>₹ 9,522</td></tr><tr><td>6 Month</td><td>₹ 1,867</td><td>₹ 5,701</td><td>₹ 6,962</td><td>₹ 7,222</td><td>₹ 8,746</td><td>₹ 11,289</td><td>₹ 15,052</td></tr><tr><td>9 Month</td><td>₹ 2,681</td><td>₹ 8,638</td><td>₹ 10,579</td><td>₹ 10,097</td><td>₹ 12,282</td><td>₹ 15,954</td><td>₹ 21,345</td></tr><tr><td>12 Months</td><td>₹ 3,512</td><td>₹ 11,063</td><td>₹ 13,570</td><td>₹ 12,883</td><td>₹ 15,704</td><td>₹ 20,463</td><td>₹ 27,424</td></tr><tr><td>15 Month</td><td>₹ 5,351</td><td>₹ 14,914</td><td>₹ 18,274</td><td>₹ 17,483</td><td>₹ 21,262</td><td>₹ 27,614</td><td>₹ 36,941</td></tr><tr><td>18 Month</td><td>₹ 6,149</td><td>₹ 16,717</td><td>₹ 20,497</td><td>₹ 19,551</td><td>₹ 23,804</td><td>₹ 30,964</td><td>₹ 41,459</td></tr><tr><td>24 Months</td><td>₹ 8,027</td><td>₹ 20,111</td><td>₹ 24,685</td><td>₹ 26,124</td><td>₹ 31,859</td><td>₹ 41,540</td><td>₹ 55,691</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.084,
+            0.38,
+            0.462,
+            0.538
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.179,
+                0.365,
+                0.368,
+                0.378
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "WORLDWIDE EXCLUDING US, CANADA AND INDIA"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.084,
+                0.38,
+                0.462,
+                0.538
+              ],
+              "content": "<table><tr><td rowspan=\"2\">Policy Term</td><td>Explore Start</td><td colspan=\"2\">Explore Plus</td><td colspan=\"4\">Explore Super</td></tr><tr><td></td><td>$50,000</td><td>$1,00,000</td><td>$50,000</td><td>$1,00,000</td><td>$3,00,000</td><td>$5,00,000</td></tr><tr><td>1 Month</td><td>NA</td><td>₹ 815</td><td>₹ 914</td><td>₹ 1,243</td><td>₹ 1,367</td><td>₹ 1,551</td><td>₹ 1,911</td></tr><tr><td>3 Month</td><td>NA</td><td>₹ 1,876</td><td>₹ 2,180</td><td>₹ 2,629</td><td>₹ 3,008</td><td>₹ 3,699</td><td>₹ 4,797</td></tr><tr><td>6 Month</td><td>NA</td><td>₹ 2,900</td><td>₹ 3,411</td><td>₹ 3,808</td><td>₹ 4,426</td><td>₹ 5,602</td><td>₹ 7,387</td></tr><tr><td>9 Month</td><td>NA</td><td>₹ 4,330</td><td>₹ 5,117</td><td>₹ 5,220</td><td>₹ 6,105</td><td>₹ 7,816</td><td>₹ 10,374</td></tr><tr><td>12 Months</td><td>NA</td><td>₹ 5,506</td><td>₹ 6,521</td><td>₹ 6,593</td><td>₹ 7,735</td><td>₹ 9,962</td><td>₹ 13,265</td></tr><tr><td>15 Month</td><td>NA</td><td>₹ 7,457</td><td>₹ 8,818</td><td>₹ 9,036</td><td>₹ 10,567</td><td>₹ 13,528</td><td>₹ 17,954</td></tr><tr><td>18 Month</td><td>NA</td><td>₹ 8,330</td><td>₹ 9,862</td><td>₹ 10,054</td><td>₹ 11,777</td><td>₹ 15,121</td><td>₹ 20,101</td></tr><tr><td>24 Months</td><td>NA</td><td>₹ 9,973</td><td>₹ 11,826</td><td>₹ 13,334</td><td>₹ 15,657</td><td>₹ 20,191</td><td>₹ 26,906</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 6,
+              "bbox": [
+                0.087,
+                0.541,
+                0.132,
+                0.551
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "*1 Month = 30 Days"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.081,
+            0.574,
+            0.383,
+            0.594
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No matter which part of the world you are, we’re just a call away!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.081,
+            0.601,
+            0.257,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of Claim, notify us immediately on any of the below touch-points for hassle free processing and speedy settlements."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.082,
+            0.651,
+            0.242,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Assistance Service Provider: Mayfair We Care"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.084,
+            0.667,
+            0.154,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USA & Canada:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.096,
+            0.684,
+            0.221,
+            0.696
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+1 703 865 2890 / +1 514 587 9095"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.095,
+            0.705,
+            0.226,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Any other country: +91 80 61173700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.096,
+            0.72,
+            0.16,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Call Back Facility)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.083,
+            0.737,
+            0.221,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "mayfairassist@mayfairwecare.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.281,
+            0.601,
+            0.462,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of reimbursement of claims, reach us at the below touch-points"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.28,
+            0.65,
+            0.393,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.28,
+            0.666,
+            0.459,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vipul Tech Square, Tower C, 3rd Floor, Golf Course"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.28,
+            0.683,
+            0.436,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Road, Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.281,
+            0.715,
+            0.384,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.283,
+            0.734,
+            0.439,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "claims@careinsurance.com (for claims)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.08,
+            0.807,
+            0.465,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be it cashless settlement or reimbursement of medical expenses, we deliver on our promise of worry-free experience!"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 22,
+          "bbox": [
+            0.078,
+            0.891,
+            0.113,
+            0.953
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 23,
+          "bbox": [
+            0.379,
+            0.901,
+            0.465,
+            0.952
+          ],
+          "content": []
+        },
+        {
+          "type": "table",
+          "index": 25,
+          "bbox": [
+            0.536,
+            0.174,
+            0.916,
+            0.349
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 24,
+              "bbox": [
+                0.543,
+                0.155,
+                0.614,
+                0.171
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Premium Table"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 25,
+              "bbox": [
+                0.536,
+                0.174,
+                0.916,
+                0.349
+              ],
+              "content": "<table><tr><td colspan=\"6\">WORLDWIDE EXCLUDING INDIA</td></tr><tr><td rowspan=\"2\">Policy Term</td><td colspan=\"5\">Explore Ultra</td></tr><tr><td>$50,000</td><td>$1,00,000</td><td>$3,00,000</td><td>$5,00,000</td><td>$10,00,000</td></tr><tr><td>1 Month</td><td>₹ 2,172</td><td>₹ 2,485</td><td>₹ 2,931</td><td>₹ 3,704</td><td>₹ 4,306</td></tr><tr><td>3 Month</td><td>₹ 5,060</td><td>₹ 6,016</td><td>₹ 7,551</td><td>₹ 9,910</td><td>₹ 11,748</td></tr><tr><td>6 Month</td><td>₹ 8,197</td><td>₹ 9,874</td><td>₹ 12,644</td><td>₹ 16,782</td><td>₹ 20,008</td></tr><tr><td>9 Month</td><td>₹ 12,529</td><td>₹ 15,169</td><td>₹ 19,572</td><td>₹ 26,088</td><td>₹ 31,167</td></tr><tr><td>12 Months</td><td>₹ 17,069</td><td>₹ 20,719</td><td>₹ 26,833</td><td>₹ 35,842</td><td>₹ 42,863</td></tr><tr><td>15 Month</td><td>₹ 21,266</td><td>₹ 25,737</td><td>₹ 33,184</td><td>₹ 44,216</td><td>₹ 52,815</td></tr><tr><td>18 Month</td><td>₹ 24,536</td><td>₹ 29,733</td><td>₹ 38,413</td><td>₹ 51,241</td><td>₹ 61,238</td></tr><tr><td>24 Months</td><td>₹ 31,824</td><td>₹ 38,643</td><td>₹ 50,072</td><td>₹ 66,900</td><td>₹ 80,016</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 27,
+          "bbox": [
+            0.536,
+            0.377,
+            0.916,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 26,
+              "bbox": [
+                0.631,
+                0.362,
+                0.819,
+                0.375
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "WORLDWIDE EXCLUDING US, CANADA AND INDIA"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 27,
+              "bbox": [
+                0.536,
+                0.377,
+                0.916,
+                0.537
+              ],
+              "content": "<table><tr><td rowspan=\"2\">Policy Term</td><td colspan=\"5\">Explore Ultra</td></tr><tr><td>$50,000</td><td>$1,00,000</td><td>$3,00,000</td><td>$5,00,000</td><td>$10,00,000</td></tr><tr><td>1 Month</td><td>₹ 1,427</td><td>₹ 1,554</td><td>₹ 1,724</td><td>₹ 2,091</td><td>₹ 2,377</td></tr><tr><td>3 Month</td><td>₹ 2,883</td><td>₹ 3,270</td><td>₹ 3,952</td><td>₹ 5,072</td><td>₹ 5,944</td></tr><tr><td>6 Month</td><td>₹ 4,419</td><td>₹ 5,098</td><td>₹ 6,366</td><td>₹ 8,330</td><td>₹ 9,861</td></tr><tr><td>9 Month</td><td>₹ 6,602</td><td>₹ 7,672</td><td>₹ 9,708</td><td>₹ 12,800</td><td>₹ 15,210</td></tr><tr><td>12 Months</td><td>₹ 8,890</td><td>₹ 10,369</td><td>₹ 13,211</td><td>₹ 17,485</td><td>₹ 20,817</td></tr><tr><td>15 Month</td><td>₹ 11,220</td><td>₹ 13,031</td><td>₹ 16,474</td><td>₹ 21,709</td><td>₹ 25,789</td></tr><tr><td>18 Month</td><td>₹ 12,868</td><td>₹ 14,973</td><td>₹ 18,996</td><td>₹ 25,083</td><td>₹ 29,827</td></tr><tr><td>24 Months</td><td>₹ 16,542</td><td>₹ 19,304</td><td>₹ 24,619</td><td>₹ 32,605</td><td>₹ 38,829</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 28,
+              "bbox": [
+                0.543,
+                0.539,
+                0.588,
+                0.549
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "*1 Month = 30 Days"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 29,
+              "bbox": [
+                0.533,
+                0.553,
+                0.899,
+                0.566
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "To know the premium for other Policy Term duration and Optional Covers, kindly get in touch with our representative or visit www.careinsurance.com"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 30,
+          "bbox": [
+            0.533,
+            0.588,
+            0.674,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.532,
+            0.609,
+            0.898,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer offering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the effective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.532,
+            0.728,
+            0.897,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 33,
+          "bbox": [
+            0.537,
+            0.882,
+            0.593,
+            0.95
+          ],
+          "content": []
+        },
+        {
+          "type": "footer",
+          "index": 34,
+          "bbox": [
+            0.865,
+            0.863,
+            0.93,
+            0.95
+          ],
+          "content": []
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

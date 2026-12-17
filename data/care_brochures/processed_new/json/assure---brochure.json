@@ -1,0 +1,2399 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "RETAIL ASSURE BROCHURE",
+      "authors": [
+        "Madhur Mangal"
+      ],
+      "created_at": "2024-10-28T10:26:08+06:30",
+      "modified_at": "2024-10-28T10:42:00+05:30",
+      "creator_application": "Adobe Illustrator 28.7 (Windows)",
+      "producer_application": "Adobe PDF library 17.00",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 268,
+          "height_pt": 611
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 265,
+          "height_pt": 614
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 267,
+          "height_pt": 617
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 529,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 264,
+          "height_pt": 611
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 265,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 264,
+          "height_pt": 613
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.109,
+            0.035,
+            0.504,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.564,
+            0.036,
+            0.938,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.564,
+            0.078,
+            0.939,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.088,
+            0.244,
+            0.9,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "assurē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.093,
+            0.477,
+            0.891,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Critical Illness"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.093,
+            0.547,
+            0.697,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "& Personal"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.091,
+            0.617,
+            0.596,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Accident"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.097,
+            0.686,
+            0.448,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cover"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "footer",
+          "index": 8,
+          "bbox": [
+            0.13,
+            0.858,
+            0.447,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BEST"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 9,
+          "bbox": [
+            0.131,
+            0.909,
+            0.446,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH INSURANCE COMPANY IN RURAL SECTOR"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 10,
+          "bbox": [
+            0.553,
+            0.855,
+            0.865,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CLAIMS"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 11,
+          "bbox": [
+            0.555,
+            0.888,
+            0.865,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SERVICE"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 12,
+          "bbox": [
+            0.554,
+            0.918,
+            0.863,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "LEADER OF THE YEAR"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 13,
+          "bbox": [
+            0.129,
+            0.947,
+            0.863,
+            0.96
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I N D I A I N S U R A N C E S U M M I T & A W A R D S 2 0 2 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.091,
+            0.058,
+            0.71,
+            0.075
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Assurance. When You Need It The Most."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.09,
+            0.091,
+            0.901,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Gone are the days when Critical Illnesses were seldom heard of. Today’s changing lifestyle has put us at greater risk; and as much as we would want to ignore it, it has become commonplace."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.089,
+            0.159,
+            0.902,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At Care Health Insurance, we don’t want a sudden unexpected bend to burn a hole in your pocket of hard earned savings. Neither do we want your world to come crushing down due to lack of su cient finances."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.089,
+            0.247,
+            0.905,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Which is why, we have designed - a comprehensive cover for as many as 20 Critical Illnesses along with Personal Accident cover, to take care and o er total peace of mind for you and your loved ones. You get a lump-sum benefit to pay o  expenses as you deem appropriate."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.091,
+            0.381,
+            0.331,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our Philosophy"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.09,
+            0.416,
+            0.9,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Life’s uncertainties are inevitable. And that’s the case with health too. No one can assure you that you will always be in the pink of health."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.089,
+            0.462,
+            0.902,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We can, however, assure you that while you are unwell, we’ll stand by you and your family so that you can be totally worry-free. With by your side, you can rest all your financial worries, responsibilities and liabilities with us."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.091,
+            0.578,
+            0.613,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- No more worrying in life!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.089,
+            0.611,
+            0.902,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In addition to Critical Illness & Personal Accident coverage, we believe you deserve distinct benefits for choosing , and they come your way in the form of certain thoughtfully designed product and service features:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 9,
+          "bbox": [
+            0.091,
+            0.695,
+            0.9,
+            0.833
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 10,
+              "bbox": [
+                0.094,
+                0.699,
+                0.479,
+                0.715
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Flexible Sum Insured options"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 11,
+              "bbox": [
+                0.094,
+                0.719,
+                0.56,
+                0.734
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Lump sum payment of Sum Insured"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 12,
+              "bbox": [
+                0.094,
+                0.738,
+                0.76,
+                0.755
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Hassle free claim settlement directly by the company"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 13,
+              "bbox": [
+                0.095,
+                0.758,
+                0.512,
+                0.773
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• 20 major critical illness covered"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 14,
+              "bbox": [
+                0.094,
+                0.777,
+                0.895,
+                0.793
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Permanent Total Disability Cover in addition to Accidental Death"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 15,
+              "bbox": [
+                0.095,
+                0.797,
+                0.426,
+                0.813
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Zero day survival period"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 16,
+              "bbox": [
+                0.095,
+                0.817,
+                0.411,
+                0.831
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Child Education Cover."
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.097,
+            0.055,
+            0.372,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Highlights"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "list",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.087,
+            0.361,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 1,
+              "bbox": [
+                0.098,
+                0.087,
+                0.361,
+                0.102
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• 20 Critical Illnesses"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 2,
+              "bbox": [
+                0.098,
+                0.112,
+                0.349,
+                0.126
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Personal Accident"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 3,
+              "bbox": [
+                0.098,
+                0.136,
+                0.27,
+                0.15
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Tax Benefit"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "list",
+          "index": 8,
+          "bbox": [
+            0.486,
+            0.087,
+            0.815,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 5,
+              "bbox": [
+                0.486,
+                0.087,
+                0.815,
+                0.104
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Annual Health Check-up"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 6,
+              "bbox": [
+                0.486,
+                0.112,
+                0.715,
+                0.127
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Second Opinion"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 7,
+              "bbox": [
+                0.486,
+                0.136,
+                0.792,
+                0.15
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Child Education Cover"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.095,
+            0.2,
+            0.631,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comprehensive Coverage, Assured!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.094,
+            0.232,
+            0.787,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Critical Illness, Surgical Procedures, Medical Events – We cover them all"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.095,
+            0.276,
+            0.902,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "While an indemnity health cover is a reimbursement plan, critical illness cover is a benefit plan where you get a lump sum amount when diagnosed or operated for any of the below specified critical illness."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 12,
+          "bbox": [
+            0.098,
+            0.363,
+            0.71,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 13,
+              "bbox": [
+                0.1,
+                0.364,
+                0.242,
+                0.378
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1. Cancer"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 14,
+              "bbox": [
+                0.098,
+                0.383,
+                0.429,
+                0.399
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. End Stage Renal Failure"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 15,
+              "bbox": [
+                0.098,
+                0.403,
+                0.357,
+                0.418
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "3. Multiple Sclerosis"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 16,
+              "bbox": [
+                0.098,
+                0.422,
+                0.385,
+                0.438
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "4. Benign Brain Tumor"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 17,
+              "bbox": [
+                0.098,
+                0.442,
+                0.46,
+                0.456
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "5. Motor Neurone Disorder"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 18,
+              "bbox": [
+                0.098,
+                0.461,
+                0.434,
+                0.477
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "6. End Stage Lung Disease"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 19,
+              "bbox": [
+                0.098,
+                0.481,
+                0.432,
+                0.496
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "7. Major Organ Transplant"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 20,
+              "bbox": [
+                0.098,
+                0.5,
+                0.453,
+                0.516
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "8. Heart Valve Replacement"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 21,
+              "bbox": [
+                0.098,
+                0.519,
+                0.513,
+                0.536
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "9. Coronary Artery Bypass Graft"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 22,
+              "bbox": [
+                0.102,
+                0.539,
+                0.232,
+                0.553
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "10. Stroke"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 23,
+              "bbox": [
+                0.102,
+                0.558,
+                0.251,
+                0.574
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "11. Paralysis"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 24,
+              "bbox": [
+                0.102,
+                0.578,
+                0.398,
+                0.593
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "12. Myocardial Infarction"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 25,
+              "bbox": [
+                0.102,
+                0.597,
+                0.298,
+                0.613
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "13. Major Burns"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 26,
+              "bbox": [
+                0.102,
+                0.617,
+                0.228,
+                0.631
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "14. Coma"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 27,
+              "bbox": [
+                0.102,
+                0.636,
+                0.262,
+                0.65
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "15. Blindness"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 28,
+              "bbox": [
+                0.102,
+                0.655,
+                0.701,
+                0.672
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "16. Parkinson’s Disease before the age of 50 years"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 29,
+              "bbox": [
+                0.102,
+                0.675,
+                0.708,
+                0.691
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "17. Alzheimer’s Disease before the age of 50 years"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 30,
+              "bbox": [
+                0.102,
+                0.695,
+                0.434,
+                0.71
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "18. End Stage Liver Disease"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 31,
+              "bbox": [
+                0.102,
+                0.714,
+                0.38,
+                0.73
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "19. Bacterial Meningitis"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 32,
+              "bbox": [
+                0.098,
+                0.734,
+                0.344,
+                0.749
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "20. Aplastic Anemia"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 33,
+          "bbox": [
+            0.098,
+            0.781,
+            0.434,
+            0.797
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Personal Accident Cover"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.098,
+            0.812,
+            0.905,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our assurance towards your family’s wellbeing and financial independence! We will pay a lump sum amount equal to the Sum Insured in the event of Accidental Death or Permanent Total Disablement of the insured."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.038,
+            0.055,
+            0.218,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Child Education Benefit"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.037,
+            0.088,
+            0.294,
+            0.103
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our assurance comes with no boundaries!"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.037,
+            0.107,
+            0.445,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No matter what, your children won’t need to compromise. In case you ever su er from any of the specified Critical Illnesses or unfortunate accident leading to death or permanent total disablement, we pay an additional lump sum amount (10% of the Sum Insured) towards the education of your children."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.038,
+            0.259,
+            0.179,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "and More!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.038,
+            0.289,
+            0.447,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We are committed to your healthcare needs. Your total well-being is our concern. So we go that extra mile for you."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.038,
+            0.349,
+            0.157,
+            0.366
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Health Check-up"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.037,
+            0.377,
+            0.447,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our concern is your good health. This we make sure by providing a health check-up, once in a policy year, for you to stay healthy….hamesha."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.038,
+            0.463,
+            0.249,
+            0.481
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Entitlement to Second Opinion"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.037,
+            0.488,
+            0.447,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you are su ering with a critical illness and wish to get a second opinion of an expert/doctor, we arrange one for you."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.543,
+            0.057,
+            0.745,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "You can review your decision"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.541,
+            0.077,
+            0.955,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We have your best interests at heart and at the same time recognize that you know your needs best. Hence, after purchasing the policy, if you find it unsuitable, you can cancel and return the policy to us. Our policies come with a free-look period of 30 days from the date of receipt of policy."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.543,
+            0.172,
+            0.671,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Enjoy Tax Benefit#"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.541,
+            0.197,
+            0.951,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "You can avail of a tax benefit on the premiums you pay towards your health insurance, as per the prevailing tax laws of the Income Tax Act, 1961 (u/s 80D)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 14,
+          "bbox": [
+            0.546,
+            0.288,
+            0.952,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 13,
+              "bbox": [
+                0.543,
+                0.265,
+                0.643,
+                0.284
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Options"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 14,
+              "bbox": [
+                0.546,
+                0.288,
+                0.952,
+                0.546
+              ],
+              "content": "<table><tr><td>Sum Insured (in Rs.)*</td><td>5 Lacs, 10 Lacs, 15 Lacs, 20 Lacs,30 Lacs, 50 Lacs, 75 Lacs &amp; 1 Cr.</td></tr><tr><td>No. of Critical Illness covered</td><td>20</td></tr><tr><td>Critical Illness, Medical Events and Surgical Procedures</td><td>100 % of Sum Insured</td></tr><tr><td>Personal Accident (Accidental Death &amp; Permanent Total Disablement)</td><td>100 % of Sum Insured</td></tr><tr><td>Child Education Cover</td><td>10% of Additional Sum Insured</td></tr><tr><td>Health Check-up</td><td>Yes</td></tr><tr><td>Second Opinion</td><td>Yes</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 15,
+              "bbox": [
+                0.559,
+                0.547,
+                0.72,
+                0.556
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "*Other Sum Insured options also available."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 16,
+              "bbox": [
+                0.561,
+                0.557,
+                0.965,
+                0.574
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "#Tax Benefits under the policy will be as per the prevailing Income Tax laws and are subject to amendments from time to time. For tax related queries, contact your independent tax advisor."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.108,
+            0.055,
+            0.304,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Policy Terms"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.104,
+            0.088,
+            0.919,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.104,
+                0.088,
+                0.919,
+                0.219
+              ],
+              "content": "<table><tr><td>Minimum Entry Age</td><td>18 years</td></tr><tr><td>Maximum Entry Age</td><td>65 years</td></tr><tr><td>Waiting Period</td><td>90 days (except personal accident)</td></tr><tr><td>Grace Period</td><td>30 days from the date of expiry to renew the policy.</td></tr><tr><td>Policy Tenure</td><td>1 year / 2 years / 3 years</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.107,
+            0.269,
+            0.37,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim Settlement"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.107,
+            0.3,
+            0.518,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "File your claim directly with us!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.105,
+            0.33,
+            0.876,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We believe in the old adage, “The proof of the pudding is in the eating.” So we back up our promise with an enduringly simple claims procedure, which involves just you and us. All you need to do is notify us immediately about the claim."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.106,
+            0.408,
+            0.794,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Call us directly, send us the specified documents and we’ll process your claim."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.105,
+            0.457,
+            0.88,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since you interact directly with us, we can be doubly sure that you are satisfied. And when you are satisfied, we feel satisfied too."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.107,
+            0.506,
+            0.36,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Points to remember:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 8,
+          "bbox": [
+            0.109,
+            0.535,
+            0.87,
+            0.652
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 9,
+              "bbox": [
+                0.11,
+                0.535,
+                0.867,
+                0.605
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Claim under Critical Illness, Accidental Death & Permanent Total Disablement are mutually exclusive. Policy shall discontinue in case claim is admissible under any of these benefits with the company."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 10,
+              "bbox": [
+                0.11,
+                0.618,
+                0.879,
+                0.652
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Claims would be processed on a fixed payout basis for Critical Illness, Personal Accident and Child Education Benefit."
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.107,
+            0.699,
+            0.559,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pre - Policy Medical Check-up"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.104,
+            0.733,
+            0.881,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We would like you to undergo certain medical tests (as per the following grid) that will enable us to get a better understanding of your current and future health needs, and help us in ensuring your sustained good health. The cost of these tests will be borne by us if your proposal is accepted."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 13,
+          "bbox": [
+            0.111,
+            0.845,
+            0.88,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 13,
+              "bbox": [
+                0.111,
+                0.845,
+                0.88,
+                0.921
+              ],
+              "content": "<table><tr><td>Age / Sum Insured</td><td>Up to 10 Lacs</td><td>Above 10 Lacs</td></tr><tr><td>Up to 45 years</td><td>No</td><td>Yes</td></tr><tr><td>46 years and above</td><td>Yes</td><td>Yes</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.09,
+            0.055,
+            0.426,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What is not covered ?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "list",
+          "index": 1,
+          "bbox": [
+            0.094,
+            0.087,
+            0.864,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 2,
+              "bbox": [
+                0.094,
+                0.087,
+                0.408,
+                0.103
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Any pre-existing illness"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 3,
+              "bbox": [
+                0.093,
+                0.106,
+                0.861,
+                0.161
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Any diagnosis of diseases / undergoing of surgery / occurrence of event, whose signs or symptoms first occur within 90 days of Policy Period Start date"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 4,
+              "bbox": [
+                0.093,
+                0.165,
+                0.83,
+                0.201
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Expenses attributable to self-inflicted injury (resulting from suicide, attempted suicide)"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 5,
+              "bbox": [
+                0.093,
+                0.205,
+                0.831,
+                0.239
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Expenses arising out of or attributable to alcohol or drug use / misuse / abuse"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 6,
+              "bbox": [
+                0.094,
+                0.244,
+                0.725,
+                0.259
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Medical expenses incurred for treatment of AIDS"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 7,
+              "bbox": [
+                0.094,
+                0.264,
+                0.773,
+                0.299
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Treatment arising from or traceable to pregnancy and childbirth, miscarriage, abortion and its consequences"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 8,
+              "bbox": [
+                0.094,
+                0.303,
+                0.356,
+                0.318
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Congenital disease"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 9,
+              "bbox": [
+                0.093,
+                0.322,
+                0.808,
+                0.337
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• War, riot, strike, nuclear weapons induced hospitalisation"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.09,
+            0.349,
+            0.668,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This is only an indicative list. For complete list log on to www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.09,
+            0.419,
+            0.547,
+            0.436
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.09,
+            0.452,
+            0.867,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer o ering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the e ective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.09,
+            0.65,
+            0.867,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance was conferred with ‘Claims Service Leader of the Year’ & ‘Best Health Insurance Company in Rural Sector awards at the India Insurance Summit & Awards 2024; it was recognized for ‘Excellence in Patient Service Delivery’ at the FICCI Healthcare Excellence Awards 2023 and received the ‘Smart Insurer’ & ‘Amiable Insurer’ awards in the domain of Health Insurance at the 10th Annual Insurance Summit & Awards 2023. Care Health was awarded ‘Best Health Insurance Company of the Year’ at India Insurance Summit & Awards 2023 and ‘Smart Insurer of the Year’ and ‘Sales Champion of the Year’ at The Economic Times Insurance Summit & Awards 2022. The Company was recipient of the ‘Best Health Insurance Product’ and ‘Best Health Insurance Agents’ awards at the Insurance Alertss Awards, 2021, and received the ‘Best Health Insurance Product’ award at FICCI Healthcare Excellence Awards 2019."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 14,
+          "bbox": [
+            0.235,
+            0.922,
+            0.72,
+            0.988
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "人"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.036,
+            0.517,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.576,
+            0.036,
+            0.958,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.576,
+            0.078,
+            0.958,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.064,
+            0.175,
+            0.452,
+            0.19
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.064,
+            0.194,
+            0.296,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Registered Office:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.212,
+            0.581,
+            0.229
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5th Floor, 19 Chawla House, Nehru Place,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.064,
+            0.231,
+            0.299,
+            0.247
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.064,
+            0.269,
+            0.364,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence Office:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.064,
+            0.288,
+            0.787,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.064,
+            0.307,
+            0.563,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.065,
+            0.345,
+            0.487,
+            0.361
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.065,
+            0.425,
+            0.213,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.063,
+            0.444,
+            0.845,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This is only summary of selective features of product (assure 4). For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification. Insurance is a subject matter of solicitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.064,
+            0.576,
+            0.478,
+            0.592
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CIN:U66000DL2007PLC161503"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.064,
+            0.595,
+            0.267,
+            0.61
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UAN:24106409"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.064,
+            0.613,
+            0.442,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN:RHIHLIP21375V022021"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.064,
+            0.652,
+            0.789,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "is a trademark of Care Health Insurance Limited."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.065,
+            0.674,
+            0.598,
+            0.694
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.205,
+            0.742,
+            0.77,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.22,
+            0.775,
+            0.439,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.629,
+            0.775,
+            0.815,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.22,
+            0.801,
+            0.431,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.629,
+            0.801,
+            0.776,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 27,
+          "bbox": [
+            0.402,
+            0.844,
+            0.578,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.102,
+            0.909,
+            0.235,
+            0.931
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health-Customer App"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.281,
+            0.909,
+            0.401,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.447,
+            0.88,
+            0.871,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Self Help Portal: www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.447,
+            0.913,
+            0.828,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 34,
+          "bbox": [
+            0.946,
+            0.726,
+            0.969,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:oct/24/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

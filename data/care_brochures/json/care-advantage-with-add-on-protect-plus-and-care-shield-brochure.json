@@ -1,0 +1,1403 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Care Advantage & Protect Plus Brochure",
+      "created_at": "2026-07-21T15:57:38+05:30",
+      "modified_at": "2026-09-16T12:29:41+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 419,
+          "height_pt": 598
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.051,
+            0.036,
+            0.231,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.257,
+            0.036,
+            0.445,
+            0.064
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.257,
+            0.068,
+            0.429,
+            0.087
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.059,
+            0.156,
+            0.511,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Get quality healthcare anywhere in the world"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.599,
+            0.15,
+            0.958,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.599,
+                0.15,
+                0.958,
+                0.405
+              ],
+              "content": "Blue shield icon over a yellow globe, representing global protection or protection (no text or symbols)"
+            }
+          ],
+          "sub_type": "natural_image"
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.376,
+            0.469,
+            0.607,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Introducing"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.278,
+            0.513,
+            0.715,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Advantage with"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.111,
+            0.558,
+            0.891,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GL BAL COVERAGE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.158,
+            0.615,
+            0.822,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "under add-on policy Protect Plus."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.036,
+            0.697,
+            0.23,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Key Highlights"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.125,
+            0.759,
+            0.222,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.125,
+                0.759,
+                0.222,
+                0.816
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.066,
+            0.822,
+            0.28,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wider coverage on pre & post hospitalization",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 12,
+          "bbox": [
+            0.439,
+            0.754,
+            0.511,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 12,
+              "bbox": [
+                0.439,
+                0.754,
+                0.511,
+                0.816
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.349,
+            0.821,
+            0.602,
+            0.868
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "High sum insured option of",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " `"
+            },
+            {
+              "type": "text",
+              "content": "6 crore**",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 14,
+          "bbox": [
+            0.765,
+            0.759,
+            0.844,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 14,
+              "bbox": [
+                0.765,
+                0.759,
+                0.844,
+                0.816
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.642,
+            0.821,
+            0.966,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unlimited e-consultation with general physician in our network#",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 16,
+          "bbox": [
+            0.026,
+            0.94,
+            0.958,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*With Protect Plus add-on cover against payment of additional premium. **Other SI options are also available. #This is an Optional Cover available on payment of additional premium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.068,
+            0.04,
+            0.934,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.067,
+                0.019,
+                0.21,
+                0.037
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan details:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.068,
+                0.04,
+                0.934,
+                0.513
+              ],
+              "content": "<table><tr><td colspan=\"3\">Care advantage</td></tr><tr><td>Sum Insured - on Annual basis (in ₹)</td><td>25L/ 50L/ 100L</td><td>200L/ 300L/ 600L</td></tr><tr><td>Room rent/ room category</td><td>No sub-limit</td><td>No sub-limit</td></tr><tr><td>ICU charges</td><td>No sub-limit</td><td>No sub-limit</td></tr><tr><td>In-patient care</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>Day care treatment</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>Ambulance cover</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>Organ donor cover</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>No claims bonus (NCB)</td><td>10% increase in SI per policy year in case of claim-free year; max up to 50% of SI (10% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCB)</td><td>10% increase in SI per policy year in case of claim-free year; max up to 50% of SI (10% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCB)</td></tr><tr><td>AYUSH treatment</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>Health services</td><td>Health portal - healthy tips reminder, etc. Discount Connect - discounts on services such as consultations, diagnostics, maternity etc at our network</td><td>Health portal - healthy tips reminder, etc. Discount Connect - discounts on services such as consultations, diagnostics, maternity etc at our network</td></tr><tr><td>Pre-hospitalization medical expenses and post-hospitalization medical expenses</td><td>Pre-hospitalization for 30 days &amp; post-hospitalization for 60 days; Maximum up to SI</td><td>Pre-hospitalization for 30 days &amp; post-hospitalization for 60 days; Maximum up to SI</td></tr><tr><td>Automatic recharge</td><td>Up to SI and available for unrelated or same illness</td><td>Up to SI and available for unrelated or same illness</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.067,
+            0.542,
+            0.934,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.079,
+                0.523,
+                0.403,
+                0.54
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Care advantage-optional covers*"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.067,
+                0.542,
+                0.934,
+                0.885
+              ],
+              "content": "<table><tr><td>No claims bonus super (NCBS)</td><td>50% increase in SI per policy year in case of claim-free year; max up to 100% of SI(50% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCBS)</td></tr><tr><td>Air ambulance cover</td><td>Up to ₹5 lacs</td></tr><tr><td>Smart select</td><td>For listed hospitals: Up to SI;Other hospitals: Up to SI with an additional co-payment of 20% per claim</td></tr><tr><td>Reduction in PED wait period</td><td>Applicable ped wait period of 3 years, will be reduced to 2 years</td></tr><tr><td>Annual health check-up</td><td>Annual</td></tr><tr><td>Room rent modification</td><td>Single private room category</td></tr><tr><td>Unlimited automatic recharge</td><td>Up to SI and available unlimited times for unrelated or same illness</td></tr><tr><td>Unlimited e-consultations</td><td>Available for consultations with general physicians in our network</td></tr><tr><td>Pre-hospitalization medical expenses and post-hospitalization medical expenses</td><td>Pre-hospitalization for 60 days &amp; post-hospitalization for 180 days; Maximum up to SI</td></tr><tr><td>Co-payment**</td><td>20% co-payment per claim</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.076,
+                0.89,
+                0.859,
+                0.903
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "*Optional covers will not applicable to benefits offered under add-on policy Protect Plus **This benefit is available for age 61 and above"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.03,
+            0.378,
+            0.047
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Benefits offer under care OPD##"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.067,
+            0.059,
+            0.908,
+            0.077
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Max. 4 physical consultations with general physician, up to `500 per consultation per Insured in a policy year"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.067,
+            0.082,
+            0.862,
+            0.114
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Max. 4 physical consultations with 14 specified specialists, up to `500 per consultation per Insured in a policy year"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.059,
+            0.117,
+            0.501,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "##Care OPD is an add-on policy and available on payment of additional premium."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.06,
+            0.162,
+            0.921,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.068,
+                0.138,
+                0.414,
+                0.155
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Benefits offer under care advanced"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.06,
+                0.162,
+                0.921,
+                0.308
+              ],
+              "content": "<table><tr><td>Care Shield Plus^^</td><td>Claim Shield: Covers expenses incurred on non-payable items as per List 1, 2, 3, 4 in Annexure 1 of the Policy T&amp;CsNCB Shield: No loss of No Claim Bonus/ No Claim Bonus Super on renewal in case the claim amount is &lt;25% of Base SIInflation Shield: Increase in policy SI on renewal as per CPI (Consumer Price Index) inflation in the previous policy year</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 6,
+              "bbox": [
+                0.059,
+                0.311,
+                0.722,
+                0.323
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "^^Care Shield Plus is an optional benefit under add-on policy Care Advanced available on payment of additional premium."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.062,
+            0.35,
+            0.93,
+            0.61
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.068,
+                0.328,
+                0.197,
+                0.345
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Wait periods"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.062,
+                0.35,
+                0.93,
+                0.61
+              ],
+              "content": "<table><tr><td>30 days initial waiting period</td><td>Yes</td></tr><tr><td>24 months specific diseases waiting period</td><td>Yes</td></tr><tr><td>36 months pre-existing diseases waiting period</td><td>Yes</td></tr><tr><td>Pricing zones</td><td>Zone 1 - Delhi NCR, Surat, Mathura, AligarhZone 2 - TelanganaZone 3 - Mumbai (incl. MMR), IndoreZone 4 - NashikZone 5 - Pune, Bengaluru Urban, Rest of GujaratZone 6 - Howrah, Kolkata, Chennai, Ernakulam,VishakapatnamZone 7 - Rest of IndiaNote:1. Cities above means adjoining cities also2. Delhi-NCR, Mumbai (MMR), is as defined by government</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 9,
+              "bbox": [
+                0.06,
+                0.619,
+                0.925,
+                0.644
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: in case of portability policy, Insured is required to serve full waiting period under Protect Plus add-on policy. waiting period will be Applicable on the benefits offered under Care Advantage and add-on policy Protect Plus."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.059,
+            0.673,
+            0.925,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 10,
+              "bbox": [
+                0.068,
+                0.652,
+                0.464,
+                0.671
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Add-on protect plus with global cover**"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.059,
+                0.673,
+                0.925,
+                0.962
+              ],
+              "content": "<table><tr><td rowspan=\"2\">Global coverage#</td><td>Optional</td><td>1. World wide excluding USA, Canada, India</td></tr><tr><td>1. World wide excluding India; or 2. World wide excluding USA, Canada, India</td><td>2. Option to opt for world wide excluding India</td></tr><tr><td>Coverage</td><td>Only planned hospitalization is covered</td><td>All planned hospitalization + Emergency hospitalization</td></tr><tr><td>In-patient hospitalization</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>Advance technology methods</td><td>Up to 10% of SI</td><td>Up to SI</td></tr><tr><td>Organ donor cover</td><td>N/A</td><td>Up to SI</td></tr><tr><td>Room rent/ ICU</td><td>No limit</td><td>No limit</td></tr><tr><td>Pre-hospitalization medical Expenses and post-hospitalization Medical expenses</td><td>30 days and 60 days respectively; Covered up to SI</td><td>60 days and 120 days respectively; Covered up to SI</td></tr><tr><td>Local road ambulance</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>Air ambulance</td><td>N/A</td><td>Up to SI</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.049,
+            0.044,
+            0.917,
+            0.102
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.049,
+                0.044,
+                0.917,
+                0.102
+              ],
+              "content": "<table><tr><td>Repatriation of mortal remains</td><td>N/A</td><td>Upto ₹5 lacs</td></tr><tr><td>Compassionate visit</td><td>N/A</td><td>Up to SI; Min. hospitalization required is 5 days</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 1,
+              "bbox": [
+                0.048,
+                0.105,
+                0.886,
+                0.13
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "**With Protect Plus add-on policy against payment of additional premium. Sum Insured offered under protect plus shall be part of base policy sum insured. #Not available to the person with following status NRI/PIO/OCI/dual citizenship/foreign national/persons employed or studying abroad etc."
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.049,
+            0.167,
+            0.145,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ABOUT US"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.049,
+            0.193,
+            0.334,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CARE HEALTH INSURANCE LIMITED"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.047,
+            0.218,
+            0.95,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer offering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the effective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.048,
+            0.34,
+            0.948,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.091,
+            0.401,
+            0.415,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.091,
+            0.436,
+            0.114,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.091,
+                0.436,
+                0.114,
+                0.451
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.121,
+            0.438,
+            0.228,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 9,
+          "bbox": [
+            0.291,
+            0.436,
+            0.315,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 9,
+              "bbox": [
+                0.291,
+                0.436,
+                0.315,
+                0.451
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.321,
+            0.438,
+            0.411,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.091,
+            0.459,
+            0.114,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.091,
+                0.459,
+                0.114,
+                0.474
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.121,
+            0.461,
+            0.223,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.291,
+            0.459,
+            0.315,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.291,
+                0.459,
+                0.315,
+                0.474
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.321,
+            0.461,
+            0.393,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.08,
+            0.535,
+            0.258,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.282,
+            0.535,
+            0.469,
+            0.561
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.282,
+            0.565,
+            0.452,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.049,
+            0.628,
+            0.351,
+            0.644
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.049,
+            0.646,
+            0.638,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Regd. Office: 5th Floor, 19 Chawla House, Nehru Place, New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.05,
+            0.663,
+            0.633,
+            0.678
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Corresp. Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.051,
+            0.679,
+            0.363,
+            0.694
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.051,
+            0.695,
+            0.314,
+            0.709
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.046,
+            0.716,
+            0.964,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product and add-on policies ,, . For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.047,
+            0.781,
+            0.384,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.047,
+            0.797,
+            0.843,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CIN:U66000DL2007PLC161503 UAN:26077637 UIN:CHIHLIP27062V052627 (Care Advantage)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.049,
+            0.814,
+            0.741,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN:CHIHLIA25045V022425 (Protect Plus) UIN:CHIHLIA23060V012223 (Care OPD)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.049,
+            0.83,
+            0.423,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN:CHIHLIA27059V022627 (Care Advanced)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.048,
+            0.847,
+            0.381,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 29,
+          "bbox": [
+            0.304,
+            0.891,
+            0.387,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 30,
+          "bbox": [
+            0.073,
+            0.916,
+            0.096,
+            0.933
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 30,
+              "bbox": [
+                0.073,
+                0.916,
+                0.096,
+                0.933
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.101,
+            0.917,
+            0.261,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 32,
+          "bbox": [
+            0.074,
+            0.947,
+            0.095,
+            0.97
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 32,
+              "bbox": [
+                0.074,
+                0.947,
+                0.095,
+                0.97
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.101,
+            0.947,
+            0.335,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 34,
+          "bbox": [
+            0.371,
+            0.912,
+            0.453,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SELF HELP"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.401,
+            0.925,
+            0.631,
+            0.935
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 36,
+          "bbox": [
+            0.359,
+            0.947,
+            0.392,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 36,
+              "bbox": [
+                0.359,
+                0.947,
+                0.392,
+                0.968
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.4,
+            0.948,
+            0.607,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 38,
+          "bbox": [
+            0.964,
+            0.912,
+            0.983,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:July/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

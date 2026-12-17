@@ -1,0 +1,1009 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Ultimate Joy Brochure Final",
+      "created_at": "2026-10-26T13:44:33+05:30",
+      "modified_at": "2026-10-26T13:46:13+05:30",
+      "creator_application": "Adobe Illustrator 30.5 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 5,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 420,
+          "height_pt": 595
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.047,
+            0.033,
+            0.209,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.23,
+            0.032,
+            0.397,
+            0.057
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.23,
+            0.06,
+            0.383,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.089,
+            0.163,
+            0.775,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ultimatē joy"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.089,
+            0.284,
+            0.867,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Health Insurance, Reimagined For Motherhood"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.091,
+            0.412,
+            0.719,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A Plan that not only offers Maternity & New Born cover but also covers your health comprehensively."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.072,
+            0.048,
+            0.431,
+            0.086
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Why ?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.793,
+            0.021,
+            0.844,
+            0.077
+          ],
+          "content": []
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.071,
+            0.102,
+            0.923,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Motherhood changes everything. Your priorities. Your plans. Your future. Your health insurance should keep up."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.071,
+            0.151,
+            0.926,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Meet a plan that celebrates your journey to parenthood and protects your health long after. This isn’t just maternity cover. It’s comprehensive health insurance designed for your new chapter - with worldwide maternity benefits up to `3 Lac^ for normal & C-section delivery, pre & post-natal care and newborn cover. Plus, you get the full strength of a complete health plan: hospitalization cover, modern treatments, unlimited e-consultations, wellness rewards and bonuses that grow even if you claim."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.072,
+            0.301,
+            0.926,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Because starting a family is a milestone. And milestones deserve protection that doesn’t stop at maternity - it’s there for every stage that follows."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.081,
+            0.388,
+            0.795,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What do you get with ?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.184,
+            0.455,
+            0.529,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mother & New Born Baby Care"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.182,
+            0.476,
+            0.859,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For the moment you’ve waited for. Up to ₹3 Lac^ for delivery expenses, pre & post-natal care and newborn baby cover"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.183,
+            0.536,
+            0.388,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wellness Discount"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.183,
+            0.558,
+            0.735,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Enjoy up to a 30% discount on renewal premiums with healthy days program on Care Health – Customer App"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.184,
+            0.618,
+            0.348,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Infinity Bonus*"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.182,
+            0.64,
+            0.772,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This benefit doesn’t limit the cumulative bonus, providing a 100% bonus of base Sum Insured every year, irrespective of claims made - unlimited times"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.183,
+            0.709,
+            0.383,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vintage Discount#"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.183,
+            0.731,
+            0.562,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Up to 15% discount on premium for new policy buyers"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.183,
+            0.79,
+            0.461,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unlimited E-Consultation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.182,
+            0.812,
+            0.711,
+            0.827
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Available for Consultations with General Physicians and Specified Specialists"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 21,
+          "bbox": [
+            0.073,
+            0.959,
+            0.948,
+            0.979
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "**This is an optional benefit that is available on payment of additional premium #Discounts on premium are available only for the first 2 years - 15% discount in first year and 10% discount in second year. ^3% of SI per year upto 4 times, maximum upto 3 Lac available through Mother & New Born Baby Care Modification optional benefit, on payment of additional premium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.06,
+            0.043,
+            0.592,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How does this plan work?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.061,
+            0.092,
+            0.704,
+            0.114
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Built for your journey — from motherhood to lifelong health."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.062,
+            0.15,
+            0.943,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.063,
+                0.124,
+                0.269,
+                0.145
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Eligibility Criteria"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.062,
+                0.15,
+                0.943,
+                0.531
+              ],
+              "content": "<table><tr><td>Age of Proposer</td><td>18 Years or above</td></tr><tr><td>Entry Age – Minimum</td><td>Individual: 91 DaysFloater: 91 Days with at least 1 member of age 18 years or above</td></tr><tr><td>Entry Age – Maximum</td><td>Adult: Lifelong Child: 24 Years</td></tr><tr><td>Exit Age</td><td>Adult: Lifelong Child: 25 Years</td></tr><tr><td>Cover Type</td><td>Individual: Maximum up to 6 PersonsFloater: 1A1C/ 1A2C / 2A / 2A1C / 2A2C</td></tr><tr><td>Zonal pricing</td><td>Zone 1 - Delhi NCR, Surat, Mathura, Alwar, Aligarh, Bharatpur, Hisar;Zone 2 - Telangana (incl. Hyderabad), Trivandrum;Zone 3 - Mumbai Metropolitan Region, Ahmedabad, Nashik, Vadodara, Indore, Kolkata, Howrah, Asansol, Pune, Ahmednagar;Zone 4 - Rest of Gujarat, Bangalore Urban, Ludhiana, Jaipur, Dehradun, Jalgaon;Zone 5 - Rest of IndiaNote 1. Cities above means adjoining cities also2. Delhi- NCR, Mumbai (MMR), is as defined by Government</td></tr><tr><td>Who are covered(Relationship with respect to the Proposer)</td><td>Self, Legally married spouse, son, daughter, father, mother, mother-in-law, father-in law and as per insurable interest</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.062,
+            0.591,
+            0.943,
+            0.931
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.064,
+                0.567,
+                0.204,
+                0.585
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Details"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.062,
+                0.591,
+                0.943,
+                0.931
+              ],
+              "content": "<table><tr><td>Sum Insured (SI)</td><td>₹7L/ ₹10L/ ₹15L/ ₹20L/ ₹25L/ ₹50L/ ₹75L/ ₹100L</td></tr><tr><td>In-Patient Care</td><td>Up to SI</td></tr><tr><td>Day Care Treatments</td><td>All Day Care procedures, up to SI</td></tr><tr><td>Advance Technology Methods</td><td>Up to SI</td></tr><tr><td>Pre &amp; Post Hospitalization Medical Expenses</td><td>Up to 60 days &amp; up to 180 days respectively</td></tr><tr><td>Ambulance Cover</td><td>Up to SI, any mode of transport such as Road/ Air/ Train/ Boat etc.</td></tr><tr><td>Organ Donor Cover</td><td>Up to SI</td></tr><tr><td>Domiciliary Hospitalization</td><td>Up to SI</td></tr><tr><td>Unlimited Automatic Recharge</td><td>Up to SI (unlimited times, applicable for same illness as well)</td></tr><tr><td>AYUSH Treatments</td><td>Up to SI</td></tr><tr><td>Cumulative Bonus</td><td>50% increase in SI per Policy Year; maximum up to 500% SINote: Shall not reduce in case of claim</td></tr><tr><td>Unlimited E-Consultation</td><td>Available for Consultations with General Physicians and Specialist</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.059,
+            0.042,
+            0.938,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.059,
+                0.042,
+                0.938,
+                0.395
+              ],
+              "content": "<table><tr><td rowspan=\"2\">Health Services</td><td colspan=\"4\">Health Portal – Healthy tips reminder, Digital locker for medical records, etc.</td></tr><tr><td colspan=\"4\">Discount Connect – Discounts on various services at our network</td></tr><tr><td rowspan=\"4\">Mother &amp; New Born Baby Care(Available only for Insured Person of age 18 to 45 years)Note: Coverage under this benefit is available worldwide.</td><td>Bronze</td><td>Gold</td><td colspan=\"2\">Titanium</td></tr><tr><td colspan=\"2\">1% of SI per year maximum up to ₹1 Lac, Coverage amount can accumulate up to 4 times if no claim made under this benefit.</td><td colspan=\"2\">2% of SI per year maximum up to ₹2 Lac, Coverage amount can accumulate up to 4 times if no claim made under this benefit.</td></tr><tr><td colspan=\"2\">Pre &amp; Post-Natal also covered within the maternity limit.</td><td colspan=\"2\">Pre &amp; Post-Natal also covered within the maternity limit.</td></tr><tr><td colspan=\"2\">Coverage for New born is part of maternity Sum Insured</td><td colspan=\"2\">Coverage for New born is part of maternity Sum Insured</td></tr><tr><td>Room Rent</td><td colspan=\"4\">Up to Sum Insured</td></tr><tr><td>ICU Charges</td><td colspan=\"4\">No Limit</td></tr><tr><td>Wellness Benefit</td><td colspan=\"4\">Discount on renewal premium based on healthy days achieved. Online fitness Coaching/ Counselling session from Wellness Coaches</td></tr><tr><td rowspan=\"2\">Vintage Discount</td><td>Policy Year</td><td><eq>1^{st}</eq></td><td><eq>2^{nd}</eq></td><td><eq>3^{rd}</eq>&amp; Above</td></tr><tr><td>Discount</td><td>15%</td><td>10%</td><td>0%</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.06,
+            0.434,
+            0.938,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.061,
+                0.41,
+                0.283,
+                0.431
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Optional Benefits##"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.06,
+                0.434,
+                0.938,
+                0.873
+              ],
+              "content": "<table><tr><td>Oocyte Care^^</td><td>Covers up to ₹1 Lac Hospitalization Expenses related to complications arising due to Oocyte retrieval of Oocyte donor</td></tr><tr><td>Surrogacy Care^^^</td><td>Covers up to ₹1 Lac Hospitalization Expenses related to complications arising during pregnancy &amp; post-partum delivery for the Surrogate Mother</td></tr><tr><td>Child Adoption</td><td>Covers adoption charges up to ₹50,000 as per Central Adoption Resource Authority (CARA) and up to ₹10,000 for child&#x27;s medical tests at the time of adoption</td></tr><tr><td>Room Rent Modification</td><td>Single Private Room</td></tr><tr><td>Infinity Bonus</td><td>100% bonus of Base SI per year, irrespective of claim made - unlimited times on continuous policy renewalNote: Shall not reduce in case of claim</td></tr><tr><td>Spouse Care</td><td>On addition, your spouse gets the benefit of the accrued Cumulative Bonus and continuity of all waiting periods already served. To avail, please intimate us within 180 days of marriage.</td></tr><tr><td>Mother &amp; New Born Baby Care Modification (Applicalbe for Titanium Plan)</td><td>3% of SI per year maximum up to ₹3 Lac - waiting period 12 months4% of SI per year maximum up to ₹3 Lac - waiting period 12 months5% of SI per year maximum up to ₹3 Lac - waiting period 12 monthsNote: Coverage amount can accumulate up to 4 times.</td></tr><tr><td>Assisted Reproductive Treatment</td><td>Covered up to ₹2 Lac</td></tr><tr><td>Claim Shield+</td><td>List of items as per Annexure I (list I, II, III and IV) of Policy T&amp;C that are non-payable shall be covered up to Sum Insured</td></tr><tr><td>PED Wait Period Modification</td><td>PED wait period will be modified to 1 or 2 years as opted</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.059,
+            0.96,
+            0.943,
+            0.988
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "##Optional benefits are available on payment of additional premium. ^^For the Oocyte Donor Cover, the policy tenure will be 1 year. The entry age for the proposer is 21 to 55 years for males and 21 to 50 years for females. The entry age for the Oocyte Donor is 23 to 35 years. ^^^For the Surrogacy Cover, the policy tenure will be 3 years. The entry age for the proposer intending couple is 26 to 55 years for male and 23 to 50 years for female and for intending woman is 35 to 45 years. The entry age for the Surrogate Mother is 25 to 35 years"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.06,
+            0.084,
+            0.938,
+            0.299
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.061,
+                0.061,
+                0.212,
+                0.079
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Wait Periods"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.06,
+                0.084,
+                0.938,
+                0.299
+              ],
+              "content": "<table><tr><td>Initial Wait Period(not applicable on accident cases)</td><td colspan=\"3\">30 Days</td></tr><tr><td>Named Ailment</td><td colspan=\"3\">24 Months</td></tr><tr><td>Child Adoption</td><td colspan=\"3\">24 Months</td></tr><tr><td>Pre-Existing Diseases</td><td colspan=\"3\">36 Months</td></tr><tr><td rowspan=\"2\">Maternity Wait Period</td><td>Bronze</td><td>Gold</td><td>Titanium</td></tr><tr><td>48 Months</td><td>12 Months</td><td>12 Months</td></tr><tr><td>Assisted Reproductive Treatment</td><td colspan=\"3\">24 Months</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.059,
+            0.327,
+            0.192,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "About Us"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.057,
+            0.353,
+            0.94,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer offering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the effective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.058,
+            0.471,
+            0.938,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.641,
+            0.233,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.253,
+            0.64,
+            0.412,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH F"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.254,
+            0.666,
+            0.398,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.059,
+            0.712,
+            0.93,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Registered Office: 5th Floor, 19 Chawla House, Nehru Place, New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.061,
+            0.729,
+            0.908,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road, Sector-43, Gurugram-122009"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.062,
+            0.743,
+            0.406,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Haryana) Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.061,
+            0.757,
+            0.933,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product . For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.062,
+            0.8,
+            0.668,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation. CIN:U66000DL2007PLC161503"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.062,
+            0.814,
+            0.302,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN: CHIHLIP27060V012627"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.062,
+            0.827,
+            0.523,
+            0.843
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UAN: 26107928 IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.369,
+            0.865,
+            0.47,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.124,
+            0.896,
+            0.352,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "+91 8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.125,
+            0.933,
+            0.406,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.486,
+            0.906,
+            0.766,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.487,
+            0.934,
+            0.736,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 24,
+          "bbox": [
+            0.966,
+            0.916,
+            0.987,
+            0.971
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10/26/As"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

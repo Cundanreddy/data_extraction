@@ -1,0 +1,2149 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "Ultimate Care Base Brochure",
+      "created_at": "2026-09-07T14:19:01+05:30",
+      "modified_at": "2026-09-07T14:20:04+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 6,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 420,
+          "height_pt": 595
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 420,
+          "height_pt": 595
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.047,
+            0.035,
+            0.216,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.237,
+            0.035,
+            0.412,
+            0.061
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH°"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.238,
+            0.064,
+            0.396,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.172,
+            0.214,
+            0.856,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ultimate carē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.267,
+            0.578,
+            0.728,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FUT"
+            },
+            {
+              "type": "text",
+              "content": "URE",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " THE N"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.202,
+            0.623,
+            0.79,
+            0.709
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURA EA"
+            },
+            {
+              "type": "text",
+              "content": "LTH",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " SUM INS"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.08,
+            0.666,
+            0.911,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NLIMITED "
+            },
+            {
+              "type": "text",
+              "content": "ENEF",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "I THAT O "
+            },
+            {
+              "type": "text",
+              "content": "REM",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "IUM",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " PA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.077,
+            0.08,
+            0.406,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Why ?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.077,
+            0.143,
+            0.912,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "You live every moment with the assurance that your health insurance will always have your back. That is and should be a certainty you live with. But what does the future of health insurance hold?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.077,
+            0.282,
+            0.912,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In today's world, many people hesitate buying health insurance as they often feel that their hard-earned money is not utilized wisely when they don't make a claim on their health insurance. That's why Care Health Insurance presents - the ultimate evolution in health Insurance. It not only secures you financially from treatment costs of medical exigencies but also pays back your base premium if you don't make a claim for 5 consecutive years. Moreover, it offers loyalty rewards for staying healthy in the long term."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.078,
+            0.558,
+            0.707,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Future of Health Insurance awaits you today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.078,
+            0.08,
+            0.666,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What do you get with ?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.212,
+            0.176,
+            0.441,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Premium Payback*"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.212,
+            0.199,
+            0.918,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Get rewarded for staying healthy! No claims for 5 consecutive policy years? We’ll refund your first year base premium after every 5 claim-free years"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.212,
+            0.285,
+            0.388,
+            0.307
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loyalty Boost#"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.212,
+            0.308,
+            0.889,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Additional 100% of SI as bonus - equivalent to first policy year's SI, after 7 claim-free years"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.212,
+            0.38,
+            0.446,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wellness Discount**"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.212,
+            0.403,
+            0.811,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Enjoy up to a 30% discount on renewal premiums with healthy days program on Care Health – Customer App"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.212,
+            0.49,
+            0.447,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Welcome Discount^"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.212,
+            0.513,
+            0.617,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Upto 30% discount on premium for new policy buyers"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.212,
+            0.578,
+            0.396,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Infinity Bonus^^"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.212,
+            0.599,
+            0.885,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This benefit doesn’t limit the cumulative bonus, providing a 100% bonus of the Sum Insured every year, irrespective of claims made - unlimited times"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.212,
+            0.695,
+            0.438,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tenure Multiplier##"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.212,
+            0.717,
+            0.842,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Combine annual Sum Insured of multi-year policy for a single claim in a policy tenure"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.212,
+            0.784,
+            0.386,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MediVouchers"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.212,
+            0.805,
+            0.871,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ease out-of-pocket expenses with two pharmacy vouchers worth `250 each will be provided upon the first policy renewal, making your medical expenses even more affordable"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 22,
+          "bbox": [
+            0.075,
+            0.896,
+            0.974,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*This is an Optional Benefit available on payment of additional premium. In case no hospitalisation related claim is made for the preceding 5 consecutive Policy Years, then 1st Policy Year premium of base plan shall be refunded in every block of 5 years subject to subsequent renewal of Policy. Base premium is the premium excluding optional benefits. ^^This is an optional benefit available on payment of additional premium. #Provided no hospitalisation related claim has been made in 7 preceding policy years. Waiting Period shall be waived off for this additional Sum Insured. If there is an increase in Sum Insured, the original Sum Insured at the policy's inception will be considered and in case of decrease in sum insured, the reduced sum insured will be considered. **This is an optional benefit (wellness benefit) available on payment of additional premium. ##This is an optional benefit available on payment of additional premium with multi tenure policies and only one claim is payable in the entire policy term under this benefit. ^Discounts on premium are available only for the first 3 years - 30% discount in first year, 20% discount in second year and 10% discount in 3rd year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.079,
+            0.066,
+            0.49,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How Does This Plan Work?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.078,
+            0.143,
+            0.387,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.079,
+                0.119,
+                0.283,
+                0.14
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Eligibility Criteria"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.078,
+                0.143,
+                0.387,
+                0.409
+              ],
+              "content": "<table><tr><td>Sum Insured (SI) – on annual basis (in ₹)</td></tr><tr><td>Age of Proposer</td></tr><tr><td>Entry Age – Minimum</td></tr><tr><td>Entry Age – Maximum</td></tr><tr><td>Exit Age</td></tr><tr><td>Cover Type</td></tr><tr><td>Tenure Options</td></tr><tr><td>Pricing</td></tr><tr><td>Who are covered (Relationship with respect to the proposer having Insurable Interest)</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.396,
+            0.146,
+            0.704,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5L/ 7L/ 10L/ 15L/ 20L/ 25L/ 50L/ 1Cr/ Unlimited#"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.398,
+            0.164,
+            0.513,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18 years or above"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.397,
+            0.181,
+            0.593,
+            0.194
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Adult: 18 years Child: 91 days"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.397,
+            0.197,
+            0.687,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Adult: Lifelong Child: 24 years (last birthday)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.397,
+            0.214,
+            0.597,
+            0.228
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Adult: lifelong Child: 25 years"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.397,
+            0.231,
+            0.843,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Individual: Maximum up to 6 persons Floater: Maximum up to 2A2C"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.398,
+            0.248,
+            0.513,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1/ 2/ 3/ 4/ 5 years"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.397,
+            0.265,
+            0.68,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Zone 1 - Delhi NCR, Surat, Mathura, Aligarh"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.397,
+            0.282,
+            0.831,
+            0.295
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Zone 2 - Telangana, Mumbai (MMR), Ahmedabad, Vadodra, Nashik"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.397,
+            0.299,
+            0.759,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Zone 3 - Pune, Indore, Bengaluru Urban, Rest of Gujarat"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.397,
+            0.315,
+            0.538,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Zone 4 - Rest of India"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.397,
+            0.332,
+            0.712,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note -1. Cities above means adjoining cities also"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.397,
+            0.349,
+            0.781,
+            0.362
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Delhi-NCR, Mumbai (MMR), is as defined by Government"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.396,
+            0.372,
+            0.907,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Self, Spouse/ Live-in partner/ Same sex partner, Son, Daughter, Father, Mother, Mother-in-law, Father-in-law, Grand-Father, Grand-Mother."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 18,
+          "bbox": [
+            0.078,
+            0.446,
+            0.387,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 17,
+              "bbox": [
+                0.079,
+                0.424,
+                0.218,
+                0.442
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Details"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 18,
+              "bbox": [
+                0.078,
+                0.446,
+                0.387,
+                0.948
+              ],
+              "content": "<table><tr><td>In-Patient Care</td></tr><tr><td>Day Care Treatment</td></tr><tr><td>Advance Technology Methods</td></tr><tr><td>Pre-Hospitalization Medical Expenses</td></tr><tr><td>Post-Hospitalization Medical Expenses</td></tr><tr><td>AYUSH Treatment</td></tr><tr><td>Domiciliary Hospitalization</td></tr><tr><td>Organ Donor Cover</td></tr><tr><td>Ambulance Cover</td></tr><tr><td>Cumulative Bonus</td></tr><tr><td>Unlimited Automatic Recharge</td></tr><tr><td>Health Services</td></tr><tr><td>Loyalty Boost</td></tr><tr><td>New Born - Wait Period Benefit</td></tr><tr><td>MediVoucher</td></tr><tr><td>Room Rent</td></tr><tr><td>Room Rent Modification###</td></tr><tr><td>ICU Cover</td></tr><tr><td>Durable Medical Equipment##</td></tr><tr><td>Sub-Limit on Specified Diseases**</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 19,
+          "bbox": [
+            0.394,
+            0.453,
+            0.966,
+            0.941
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 19,
+              "bbox": [
+                0.394,
+                0.453,
+                0.966,
+                0.941
+              ],
+              "content": "<table><tr><td>Up to SI</td></tr><tr><td>All day care procedures</td></tr><tr><td>Up to SI</td></tr><tr><td>Up to SI, Pre-hospitalization expenses cover for 60 days prior to hospitalization</td></tr><tr><td>Up to SI, Post-hospitalization expenses cover for 90 days after discharge</td></tr><tr><td>Up to SI</td></tr><tr><td>Up to SI</td></tr><tr><td>Up to SI</td></tr><tr><td>Up to SI</td></tr><tr><td>Any mode of transport such as Road/ Air/ Train/ Boat etc.</td></tr><tr><td>50% of Base SI per year irrespective of claim, maximum up to 100%</td></tr><tr><td>Note: Shall not reduce in case of claim</td></tr><tr><td>Available for unlimited times for unrelated or same illness from subsequent claim</td></tr><tr><td>Health Portal - Doctor on chat, Healthy tips reminder, etc.</td></tr><tr><td>Discount Connect - Discounts on services such as consultations, diagnostics, maternity etc at our network</td></tr><tr><td>An additional 100% of the SI as bonus - equivalent to the first policy year&#x27;s sum insured will be added to the policy coverage after 7 consecutive claim-free years, once in a policy lifetime</td></tr><tr><td>Wait Period as per current policy will be applicable to the new born if added within 90 days of birth</td></tr><tr><td>2 pharmacy vouchers of ₹250 each per policy shall be provided on <eq>1^{st}</eq> renewal with the Company</td></tr><tr><td>Up to SI</td></tr><tr><td>Room category modified to single private room</td></tr><tr><td>Up to SI</td></tr><tr><td>Up to ₹50,000 to procure medical equipment prescribed by a medical practitioner at the time of discharge such as a standard wheelchair, stoma, etc.</td></tr><tr><td>Applicable</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.096,
+            0.951,
+            0.942,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "**This is optional benefit provided under add on policy extra care, kindly refer to policy term and conditions for the list of specified disease. ##This is an optional benefit and available on payment of additional premium. ###This is an optional benefit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.08,
+            0.028,
+            0.49,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "How Does This Plan Work?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.084,
+            0.092,
+            0.183,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Infinity Bonus*"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.087,
+            0.123,
+            0.21,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Premium Payback*"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.087,
+            0.152,
+            0.191,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unlimited Care^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.087,
+            0.175,
+            0.262,
+            0.188
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unlimited E-Consultations*"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.087,
+            0.221,
+            0.188,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Instant cover^^^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.087,
+            0.268,
+            0.175,
+            0.28
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim Shield^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.087,
+            0.29,
+            0.285,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PED Wait Period Modification^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.086,
+            0.501,
+            0.208,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Wellness benefit**"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.087,
+            0.759,
+            0.212,
+            0.771
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be-Fit Plus Benefit"
+            },
+            {
+              "type": "text",
+              "content": "*",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.087,
+            0.785,
+            0.243,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Grace Period Coverage"
+            },
+            {
+              "type": "text",
+              "content": "*",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.087,
+            0.814,
+            0.25,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Annual Health Check up^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.087,
+            0.841,
+            0.21,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tenure Multiplier^^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.087,
+            0.869,
+            0.259,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Out-patient Consultations"
+            },
+            {
+              "type": "text",
+              "content": "*",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.087,
+            0.895,
+            0.261,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Physical Consultations with General Physicians^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.087,
+            0.93,
+            0.261,
+            0.956
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Physical Consultations with Specialist Doctors^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.327,
+            0.088,
+            0.9,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "100% of Base Sum Insured per year irrespective of claim for unlimited times on continuous renewal of policy. Note: Shall not reduce in case of claim"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.327,
+            0.118,
+            0.893,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case no hospitalization related claim for the preceding 5 consecutive policy years, then 1"
+            },
+            {
+              "type": "text",
+              "content": "st",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " policy year base premium shall be refunded in every block of 5 years"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.327,
+            0.152,
+            0.918,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Any one claim during the lifetime of the policy payable without any limit on base sum insured"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.327,
+            0.175,
+            0.737,
+            0.188
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Available for consultations with general physicians and specialist"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.327,
+            0.201,
+            0.984,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If insured person has pre-existing diseases (Diabetes/ Hypertension/ Hyperlipidemia/ Asthma/ Obesity/ Hypothyroidism/ Coronary Artery Disease (PTCA prior 1 year) at the time of issuance of first policy with us, the applicable PED wait period shall be waived off. Coverage shall start from the 31st day of policy start date after serving initial wait period of 30 days."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.327,
+            0.265,
+            0.968,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Specified list of items (list I, II, III and IV) that are non-payable shall be covered up to the sum insured"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.327,
+            0.288,
+            0.657,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PED wait period shall be modified to 1 year/ 2 years"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.33,
+            0.312,
+            0.96,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Recording 10,000 steps (8000 steps for Insured Person of age 60 years and above) or more in a day through tracking apps, devices, etc."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 24,
+          "bbox": [
+            0.387,
+            0.339,
+            0.657,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 24,
+              "bbox": [
+                0.387,
+                0.339,
+                0.657,
+                0.444
+              ],
+              "content": "<table><tr><td>No. of days in a year</td><td>Renewal Discount</td></tr><tr><td>270</td><td>30%</td></tr><tr><td>240</td><td>20%</td></tr><tr><td>180</td><td>15%</td></tr><tr><td>120</td><td>10%</td></tr><tr><td>Less than 120</td><td>0%</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.386,
+            0.449,
+            0.964,
+            0.473
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This benefit will be applicable on an individual basis. In case of a floater, the average of the number of healthy days as attained by all the Insured shall be considered"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.386,
+            0.483,
+            0.837,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Responsibility of mapping device with CHIL system is of the Insured"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.386,
+            0.506,
+            0.974,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No. of days completing 10,000 steps (8,000 steps for an Insured person of age 60 years and above) or more that are accumulated in last 2 months of the policy period would not be considered for discount on renewal premium. The same shall carry forward and will be considered in the next policy period"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.386,
+            0.563,
+            0.964,
+            0.587
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of multi-tenure, average of the number of healthy days over policy tenure will be considered for discount"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.386,
+            0.597,
+            0.952,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of an installment premium mode is opted, then a discount shall be considered only post payment of first 6 months of premium"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.386,
+            0.631,
+            0.97,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medical vouchers of value equivalent to renewal discount amount can also be provided to Insured in case he/she does not wish for a discount on renewal premium Note: The above section of benefit are available only for Insured covered as Adults aged 18 and above in the policy and discount calculated shall be applicable on total premium of the policy"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.327,
+            0.695,
+            0.61,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Access to Digital Fitness Coaching"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.327,
+            0.711,
+            0.581,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Access to AI Fitness Coaching"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.327,
+            0.725,
+            0.635,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Access to Nutritionist/ Wellness Coach"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.327,
+            0.741,
+            0.858,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note: Benefit (b, c & d) shall be available for Insured members aged above 12 years"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.327,
+            0.759,
+            0.9,
+            0.772
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unlimited access to Fitness centres can be availed by Insured Person aged above 12 years"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.327,
+            0.778,
+            0.972,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Your policy will remain active, ensuring continuous protection during the grace period (only coverage under the hospitalization expenses benefit shall be provided)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.327,
+            0.815,
+            0.522,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Available once in a policy year"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.327,
+            0.841,
+            0.867,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Combine annual Sum Insured of multi-year policy for a single claim in a policy tenure"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 39,
+          "bbox": [
+            0.327,
+            0.862,
+            0.93,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "General Physicians & Specialists physical consultations: up to `5,000 per insured, with a limit of `500 per consultation"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.327,
+            0.895,
+            0.936,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Maximum 4 physical consultations per Insured per policy year with general physicians subject to maximum `500 per consultation in policy year"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 41,
+          "bbox": [
+            0.327,
+            0.93,
+            0.951,
+            0.958
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Maximum 4 physical consultations per Insured per policy year with listed specialist doctors subject to maximum `500 per consultation in a policy year"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 42,
+          "bbox": [
+            0.075,
+            0.963,
+            0.964,
+            0.992
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*This is an optional benefit and available on payment of additional premium. ^This is an optional benefit that is available on payment of additional premium #Cumulative bonus, unlimited automatic recharge, loyalty boost, Infinity bonus, unlimited care & tenure multiplier benefit will not applicable with unlimited Sum Insured option ^^This is an optional benefit available on payment of additional premium with multi tenure policies and only one claim is payable in the entire policy term under this benefit. ^^^Instant Cover is an optional benefit to modify the wait period, customer can opt either Instant Cover Benefit or Modification of PED Wait Period Benefit on payment of additional premium. **This is an optional benefit (wellness benefit) available on payment of additional premium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.103,
+            0.07,
+            0.221,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Premium Freeze"
+            },
+            {
+              "type": "text",
+              "content": "***",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.103,
+            0.102,
+            0.28,
+            0.114
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Parent Accommodation^^^^"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.337,
+            0.062,
+            0.89,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insured Person age will be locked at entry when a policy is purchased 1st time with the Company until a claim is paid"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.337,
+            0.093,
+            0.967,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reimbursement up to `10,000 towards accommodation expenses incurred by a parent during the hospitalization of an insured child for a covered injury or illness during the policy period, where the hospital does not have facility for the parent to stay with the child."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.337,
+            0.137,
+            0.985,
+            0.167
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note: Min. 3 consecutive days of hospitalization required. Age of child should be less than 12 years at the time of admission."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.1,
+            0.178,
+            0.955,
+            0.204
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "***This is an Optional Benefit available on payment of additional premium. ^^^^Parent Accommodation is an optional benefit under Add-on policy Care Advanced and available on payment of additional premium"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.102,
+            0.205,
+            0.511,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Note: Only one OPD benefit can be selected from the above 2 options"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.079,
+            0.269,
+            0.538,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.138,
+                0.243,
+                0.3,
+                0.26
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Waiting Periods"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.079,
+                0.269,
+                0.538,
+                0.35
+              ],
+              "content": "<table><tr><td>1</td><td>Initial waiting period(not applicable on accident cases)</td><td>30 days</td></tr><tr><td>2</td><td>Named ailment waiting period</td><td>24 months</td></tr><tr><td>3</td><td>Pre-existing diseases waiting period</td><td>36 months</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.102,
+            0.406,
+            0.242,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "About us"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.076,
+            0.451,
+            0.968,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer offering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the effective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.076,
+            0.574,
+            0.968,
+            0.607
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.101,
+            0.638,
+            0.262,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.282,
+            0.637,
+            0.45,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH®"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.282,
+            0.665,
+            0.435,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.076,
+            0.707,
+            0.974,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Registered Office: 5th Floor, 19 Chawla House, Nehru Place, New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.078,
+            0.723,
+            0.972,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road, Sector-43, Gurugram-122009 (Haryana) Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.078,
+            0.751,
+            0.972,
+            0.807
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product , add-on policy and. For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.078,
+            0.808,
+            0.972,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation. CIN:U66000DL2007PLC161503 UIN:CHIHLIP26058V022526"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.078,
+            0.823,
+            0.972,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ultimate Care) UIN:CHIHLIA24167V012324 (Extra Care) UIN:CHIHLIA27059V022627 (Care Advanced)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.078,
+            0.837,
+            0.517,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UAN:26097790 IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 21,
+          "bbox": [
+            0.388,
+            0.875,
+            0.488,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.141,
+            0.906,
+            0.371,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "+91 8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.142,
+            0.943,
+            0.424,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.493,
+            0.901,
+            0.567,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SELF HELP"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.504,
+            0.915,
+            0.784,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.504,
+            0.943,
+            0.755,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 30,
+          "bbox": [
+            0.957,
+            0.907,
+            0.977,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:Aug/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

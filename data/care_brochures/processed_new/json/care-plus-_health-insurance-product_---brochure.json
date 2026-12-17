@@ -1,0 +1,962 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "CARE PLUS  - COMPLETE HEALTH INSURANCE PLAN BROCHURE",
+      "created_at": "2026-07-21T16:01:33+05:30",
+      "modified_at": "2026-09-16T12:31:28+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 419,
+          "height_pt": 598
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.047,
+            0.033,
+            0.201,
+            0.077
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.219,
+            0.032,
+            0.379,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.22,
+            0.057,
+            0.365,
+            0.075
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.289,
+            0.251,
+            0.771,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NOW, GET THE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.291,
+            0.303,
+            0.77,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "COMPLETE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.291,
+            0.384,
+            0.769,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "FAMILY"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.291,
+            0.465,
+            0.77,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH INSURANCE PLAN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.062,
+            0.628,
+            0.938,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "With ‘ - Complete Health Insurance Plan’ get a wide-range of new-age benefits that make your coverage comprehensive and keep you fully secured."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.058,
+            0.844,
+            0.207,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unlimited recharge of Sum Insured that can be utilized by same person for same illness"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.255,
+            0.844,
+            0.38,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Up to 200% increase in base Sum Insured*"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.424,
+            0.846,
+            0.567,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Inflation adjusted increase in Sum Insured every year"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.599,
+            0.847,
+            0.763,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Personal accident coverage for primary insured member"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.803,
+            0.848,
+            0.93,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay fit and earn reward points through earn & burn program"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.059,
+            0.937,
+            0.893,
+            0.965
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*For 4 consecutive claim free years or if claim amount payable is <25% of the applicable Sum Insured, subsequent decrease in the accrued Cumulative Bonus if the total claim amount is >=25% of the applicable Sum Insured in a policy year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.059,
+            0.072,
+            0.941,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.061,
+                0.041,
+                0.21,
+                0.06
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Details:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.059,
+                0.072,
+                0.941,
+                0.294
+              ],
+              "content": "<table><tr><td>Plan Name</td><td>Care Plus</td></tr><tr><td>Sum Insured** (SI) - on annual basis (in ₹.)</td><td>3L/ 5L/ 7L/ 10L/ 25L</td></tr><tr><td>Entry age - minimum</td><td>Individual : 5 years (Benefit: Earn &amp; Burn shall be available for member of 18 years or above)Floater : 91 days with at least 1 member of age 18 years or above</td></tr><tr><td>Entry age - maximum</td><td>Adult: Lifelong | Child: 24 years</td></tr><tr><td>Exit age</td><td>Adult: Lifelong | Child: 25 years</td></tr><tr><td>Cover type</td><td>Individual: Maximum up to 6 personsFloater: 1A1C / 1A2C / 1A3C / 1A4C / 2A / 2A1C / 2A2C / 2A3C / 2A4C</td></tr><tr><td>Tenure options</td><td>1/ 2/ 3 years</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.058,
+                0.297,
+                0.327,
+                0.31
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "**other sum inusred options also available"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.058,
+            0.326,
+            0.941,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.058,
+                0.326,
+                0.941,
+                0.943
+              ],
+              "content": "<table><tr><td colspan=\"2\">Base Benefits</td></tr><tr><td colspan=\"2\">Hospitalization Expenses</td></tr><tr><td>- In-Patient Care</td><td>Up to SI</td></tr><tr><td>- Day Care Treatments</td><td>All Day Care Procedures, up to SI</td></tr><tr><td>- Advance Technology Methods</td><td>Up to SI</td></tr><tr><td>Pre-Hospitalization Medical Expenses and Post-Hospitalization Medical Expenses</td><td>Pre-Hospitalization expense cover for 60 days prior to hospitalization &amp;Post-Hospitalization expense cover for 90 days after discharge; Maximum up to SI</td></tr><tr><td>Ambulance Cover</td><td>Up to ₹2,000 per hospitalization</td></tr><tr><td>Organ Donor Cover</td><td>Up to SI</td></tr><tr><td>Domiciliary Hospitalization</td><td>Up to SI</td></tr><tr><td>Second Opinion</td><td>Once in a policy year (per member)</td></tr><tr><td>Annual Health Check-up</td><td>Available for adult members</td></tr><tr><td>Unlimited Automatic Recharge</td><td>Yes</td></tr><tr><td>AYUSH Treatments</td><td>Up to SI</td></tr><tr><td>Air Ambulance Cover</td><td>Up to SI or maximum of 5 Lacs per policy year, whichever is lower</td></tr><tr><td>No Claim Bonus Protect</td><td>50% increase in SI per policy year in case of claim free year; maximum up to 200% SI50% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCBNo reduction in NCB in subsequent year, if total claim amount &lt;25% of applicable SI in a policy year.</td></tr><tr><td>Room rent and ICU eligibility</td><td>1% of SI per day (SI&lt;₹5L), Single Private AC Room (SI=&gt;₹5L)ICU Charges – 2% of SI per day (SI&lt;₹5L), No Limit (SI&gt;=₹5L)</td></tr><tr><td>OPD Coverage</td><td></td></tr><tr><td>a. Out-patient Consultations</td><td>Up to ₹1,500 (SI=₹5L-₹7L)Up to ₹2,500 (SI=₹10L-₹25L)Limit per consultation is ₹350/-</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.049,
+            0.068,
+            0.933,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.049,
+                0.068,
+                0.933,
+                0.405
+              ],
+              "content": "<table><tr><td>b. Out-patient Dental and Ophthalmic Treatments</td><td>Up to ₹1,500 (SI=₹5L-₹7L)Up to ₹2,500 (SI=₹10L-₹25L)</td></tr><tr><td>Personal Accident Cover (AD &amp; PTD)</td><td>Accidental Death – 100% of SIPermanent Total Disablement – up to 100% of SI</td></tr><tr><td>Inflation Shield</td><td>The base policy SI will be increased on cumulative basis at each renewal on the basis of inflation rate in previous year. In case inflation rate of previous year is not available at renewal, then the inflation rate available for penultimate calendar year shall be considered. Inflation rate is calculated by considering average CPI of the calendar year published by National Statistical Office (NSO), Ministry of Statistics and Programme Implementation.</td></tr><tr><td>Unlimited E-Consultation</td><td>Available for consultations with general physicians</td></tr><tr><td>Earn and Burn</td><td>Wellness program that allows the customer to Earn and Burn the reward points.</td></tr><tr><td>Health Services</td><td>Health Portal- Doctor on chat, healthy tips reminder, Digital locker for medical records, etc.Discount Connect – Discounts on services at our network.</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.049,
+            0.434,
+            0.933,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.049,
+                0.434,
+                0.933,
+                0.626
+              ],
+              "content": "<table><tr><td colspan=\"2\">Optional Benefits^:</td></tr><tr><td>Maternity &amp; New Born Cover(Available only under Floater combination of 2A &amp; 2A1C for all Insured Persons of age 18 years or above with a wait period of 24 months)</td><td>₹15000 (SI &lt;=₹5L) | ₹25000 (SI &gt;₹5L)Coverage for new born is part of maternitySum Insured</td></tr><tr><td>International Second Opinion</td><td>Once per major illness / Injury per policy year</td></tr><tr><td>Smart Select</td><td>15% discount (Discount will be applicable on base benefit premium and optional Benefit: Maternity and new born cover premium)Note: In case treatment is taken in non smart select network hospital, co payment of 20% per claim will be applicable.</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.049,
+                0.629,
+                0.324,
+                0.641
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "^Available against payment of additional premium"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.049,
+            0.652,
+            0.933,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.049,
+                0.652,
+                0.933,
+                0.778
+              ],
+              "content": "<table><tr><td colspan=\"2\">Wait Periods:</td></tr><tr><td>Initial Wait Period(not applicable on accident cases)</td><td>30 days</td></tr><tr><td>Named Ailment</td><td>24 months</td></tr><tr><td>Pre-Existing Diseases</td><td>36 months</td></tr><tr><td>Maternity &amp; New Born Cover (if Opted)</td><td>24 months</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.045,
+            0.052,
+            0.148,
+            0.067
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ABOUT US"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.044,
+            0.078,
+            0.377,
+            0.093
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CARE HEALTH INSURANCE LIMITED"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.103,
+            0.946,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer offering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the effective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.043,
+            0.226,
+            0.943,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.085,
+            0.411,
+            0.408,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.115,
+            0.447,
+            0.223,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.315,
+            0.447,
+            0.409,
+            0.458
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.115,
+            0.47,
+            0.22,
+            0.482
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.316,
+            0.47,
+            0.39,
+            0.481
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.075,
+            0.554,
+            0.285,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "doc_title",
+          "index": 14,
+          "bbox": [
+            0.315,
+            0.552,
+            0.536,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 15,
+          "bbox": [
+            0.315,
+            0.588,
+            0.515,
+            0.61
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.044,
+            0.655,
+            0.345,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.044,
+            0.673,
+            0.632,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Regd. Office: 5th Floor, 19 Chawla House, Nehru Place, New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.045,
+            0.689,
+            0.628,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Corresp. Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.046,
+            0.706,
+            0.357,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.046,
+            0.722,
+            0.309,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.044,
+            0.761,
+            0.646,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.044,
+            0.778,
+            0.929,
+            0.793
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.045,
+            0.794,
+            0.834,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Please seek the advice of your insurance advisor if you require any further information or clarification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.046,
+            0.81,
+            0.381,
+            0.824
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.046,
+            0.825,
+            0.695,
+            0.84
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CIN:U66000DL2007PLC161503 UAN:26077642 UIN:CHIHLIP22047V012122"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.045,
+            0.859,
+            0.38,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IRDAI Registration Number - 148"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 27,
+          "bbox": [
+            0.301,
+            0.892,
+            0.383,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.097,
+            0.918,
+            0.258,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.098,
+            0.948,
+            0.331,
+            0.969
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.397,
+            0.914,
+            0.45,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ELF HELP"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.398,
+            0.926,
+            0.629,
+            0.936
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.397,
+            0.949,
+            0.604,
+            0.969
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 37,
+          "bbox": [
+            0.953,
+            0.914,
+            0.974,
+            0.987
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:July/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

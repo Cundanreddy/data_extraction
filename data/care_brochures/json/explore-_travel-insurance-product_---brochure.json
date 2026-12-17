@@ -1,0 +1,2615 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "EXPLORE BROCHURE PIANO FOLD",
+      "authors": [
+        "Madhur Mangal"
+      ],
+      "created_at": "2026-09-16T12:16:32+05:30",
+      "modified_at": "2026-09-16T12:36:43+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 270,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 268,
+          "height_pt": 612
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 271,
+          "height_pt": 610
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 261,
+          "height_pt": 615
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 532,
+          "height_pt": 613
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 552,
+          "height_pt": 613
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 260,
+          "height_pt": 613
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 264,
+          "height_pt": 614
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.149,
+            0.048,
+            0.49,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.54,
+            0.048,
+            0.896,
+            0.081
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.541,
+            0.086,
+            0.866,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.099,
+            0.262,
+            0.955,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "大explorē"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.102,
+            0.62,
+            0.89,
+            0.727
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "International Travel Insurance"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.101,
+            0.06,
+            0.666,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the world without a worry!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.1,
+            0.094,
+            0.907,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To ‘explore’ the world is one of life’s most delightful experiences - one that you wish to make the most of. From visa formalities to hand-picking the choicest tour package, you leave no stone unturned in ensuring your trip is perfect in every way."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.1,
+            0.182,
+            0.907,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "You sure don’t wish that an unforeseen situation, especially pertaining to your health, should ruin your trip. At Care Health Insurance, your happiness and comfort is our priority. Which is why, we don’t just take care of your medical needs while travelling overseas, but go beyond. - International Travel Insurance from Care Health Insurance brings you a world of new-age benefits & services. Right from trip cancellation to hospitalization and compensating for lost baggage too...! All you need to do is pack your bags, plan the trip of your choice, and you’re ready to go! Rest assured, with , all you’ll take back home will be happy memories."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 3,
+          "bbox": [
+            0.101,
+            0.384,
+            0.902,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 4,
+              "bbox": [
+                0.104,
+                0.387,
+                0.408,
+                0.403
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Travel insurance plans"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 5,
+              "bbox": [
+                0.104,
+                0.407,
+                0.605,
+                0.423
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Region specific plans to suit your needs"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 6,
+              "bbox": [
+                0.104,
+                0.426,
+                0.59,
+                0.442
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Schengen approved Travel Insurance#"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 7,
+              "bbox": [
+                0.104,
+                0.446,
+                0.899,
+                0.462
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Complete support in case of medical or non-medical emergency"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 8,
+              "bbox": [
+                0.105,
+                0.466,
+                0.613,
+                0.482
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Exclusive features and coverage options"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 9,
+              "bbox": [
+                0.105,
+                0.486,
+                0.301,
+                0.501
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Instant Policy"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.104,
+            0.509,
+            0.469,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "# Available for plans with no sub limit"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.099,
+            0.551,
+            0.452,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- a snapshot!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.103,
+            0.582,
+            0.531,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Key Coverage for Medical needs"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "list",
+          "index": 13,
+          "bbox": [
+            0.101,
+            0.6,
+            0.903,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 14,
+              "bbox": [
+                0.104,
+                0.603,
+                0.9,
+                0.619
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Hospitalisation Cover – In-patient & Out-patient (in case of emergency)"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 15,
+              "bbox": [
+                0.105,
+                0.622,
+                0.831,
+                0.653
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Pre-Existing Disease Coverage (in case of Life Threatening Conditions)"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 16,
+              "bbox": [
+                0.105,
+                0.657,
+                0.801,
+                0.673
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Treatment in Home Country As a part of Inpatient care"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 17,
+              "bbox": [
+                0.105,
+                0.677,
+                0.564,
+                0.691
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Common Carrier Accidental Death"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 18,
+              "bbox": [
+                0.106,
+                0.697,
+                0.344,
+                0.712
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Dental Expenses"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 19,
+              "bbox": [
+                0.105,
+                0.716,
+                0.558,
+                0.731
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Daily Allowance for Hospitalization"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 20,
+              "bbox": [
+                0.106,
+                0.736,
+                0.464,
+                0.751
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• 2-way Compassionate Visit"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 21,
+              "bbox": [
+                0.105,
+                0.755,
+                0.667,
+                0.771
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Accidental Death/Permanent Total Disability"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 22,
+          "bbox": [
+            0.103,
+            0.787,
+            0.781,
+            0.804
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "... and key Coverage for Non-medical needs as well!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "list",
+          "index": 23,
+          "bbox": [
+            0.101,
+            0.805,
+            0.614,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 24,
+              "bbox": [
+                0.104,
+                0.807,
+                0.611,
+                0.823
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Trip Delay, Cancellation or Interruption"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 25,
+              "bbox": [
+                0.105,
+                0.827,
+                0.548,
+                0.843
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Loss/Delay of Checked-In baggage"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 26,
+              "bbox": [
+                0.106,
+                0.847,
+                0.341,
+                0.862
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Loss of Passport"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 27,
+              "bbox": [
+                0.106,
+                0.866,
+                0.343,
+                0.882
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Personal Liability"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 28,
+              "bbox": [
+                0.106,
+                0.886,
+                0.411,
+                0.9
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Return of Minor Child"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 29,
+              "bbox": [
+                0.105,
+                0.905,
+                0.514,
+                0.921
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Up-gradation To Business Class"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.092,
+            0.057,
+            0.492,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "medical coverage!"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.091,
+            0.091,
+            0.843,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you contracted severe infection during your trip ?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.091,
+            0.112,
+            0.887,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medical Cover: Covers your emergency hospitalization or treatment if during your travel you are diagnosed with an illness, or any Life Threatening Previous illness. In case you require further treatment even after your return, expenses for the same will be covered up to a period of 30 days or upto policy end date, whichever is earlier."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.091,
+            0.216,
+            0.885,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you have a medical emergency during your trip and there is no hospital in the near vicinity?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.091,
+            0.253,
+            0.885,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Medical Evacuation"
+            },
+            {
+              "type": "text",
+              "content": "*",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": Covers costs incurred for any emergency transportation and evacuation services, to transfer you to an appropriate medical facility within our network."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.091,
+            0.318,
+            0.882,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if the vehicle you are traveling in met with an accident?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.091,
+            0.339,
+            0.882,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Personal Accident: Covers any unfortunate situation arising out of an accident, death or permanent total disability, while you’re traveling abroad."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.091,
+            0.384,
+            0.874,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if the aircraft you’re traveling in is involved in a mid-air mishap?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.091,
+            0.404,
+            0.885,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Common Carrier Accidental Death: Lumpsum payment of Sum Insured in case of accidental death as a passenger on a common carrier/transport. Even covers mounting and unmounting during your trip."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.091,
+            0.469,
+            0.885,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you have a painful fall during your trip and end up with missing teeth?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.091,
+            0.506,
+            0.885,
+            0.543
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dental Expenses: Covers dental expenses incurred in connection with any injury while on your trip."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.093,
+            0.551,
+            0.673,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*This is an optional benefit available on payment of additional premium."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.091,
+            0.601,
+            0.627,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "benefits beyond medical!"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.09,
+            0.637,
+            0.773,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you cancelled your trip because of a storm?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.09,
+            0.657,
+            0.885,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trip Cancellation & Interruption: We cover financial loss incurred out of cancellation of your trip due to an unforeseen event arising due to specified manmade or natural situations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.09,
+            0.722,
+            0.879,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if an unforseen event caused your flight to be delayed?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.09,
+            0.743,
+            0.888,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trip Delay: If your departure is delayed we will pay a fixed amount for each block of 4 consecutive hours of delay from the scheduled departure due to earthquake, flood, rains, strom, cyclone or tempest; or terrorism."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.09,
+            0.804,
+            0.885,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if regaining your Checked-in Baggage becomes a concern?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.09,
+            0.842,
+            0.883,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loss of Checked-in Baggage: Covers expenses for your checked-in baggage that you lost while in custody of the Common Carrier."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.09,
+            0.881,
+            0.883,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Delay of Checked-in Baggage: Covers expenses in case of a delay in receipt of the checked-in baggage beyond 12 consecutive hours."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.091,
+            0.926,
+            0.572,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you can’t find your passport?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.091,
+            0.947,
+            0.449,
+            0.962
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Worry not! We even cover this."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.09,
+            0.967,
+            0.885,
+            0.999
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loss of Passport: Covers expenses for the issue of a new or duplicate passport."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.076,
+            0.058,
+            0.902,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you dropped your heavy suitcase fracturing an old woman’s foot?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.076,
+            0.078,
+            0.9,
+            0.114
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Personal Liability: Covers expenses against legal liability for bodily injury or property damage that occurred accidentally to third parties during your trip."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.076,
+            0.13,
+            0.9,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if your Visa is rejected? Refund of Visa Fee#: We will pay for re-imbursement of Visa fee if , if the Visa got rejected for no fault or negligence of the Insured Person."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.077,
+            0.194,
+            0.681,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "#This is an optional benefit available on payment of additional premium"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.075,
+            0.241,
+            0.655,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the world of added privileges"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.075,
+            0.267,
+            0.898,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you wish to make a phone call to your spouse often while hospitalized?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.076,
+            0.307,
+            0.9,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Daily Allowance in case of Hospitalization: Pays a specified amount per day of stay at the hospital to meet numerous allied expenses such as attendant’s meals, transportation and communication incurred, in case of hospitalization for over two consecutive days, for a period of maximum 5 consecutive days."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.076,
+            0.393,
+            0.879,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you want your mom to visit you while hospitalized?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.076,
+            0.416,
+            0.898,
+            0.447
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2-way Compassionate Visit: Covers transportation expenses for one immediate family member to travel to the insured’s current location."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.076,
+            0.455,
+            0.898,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you fractured your back/spine and can’t travel economy class?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.076,
+            0.497,
+            0.898,
+            0.544
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Up-gradation To Business Class: Compensates for up-gradation to business class for return air travel, in case of hospitalization for over five consecutive days, due to injury sustained whilst on a trip."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.076,
+            0.551,
+            0.898,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you’re down with severe malaria but your son has to return to school?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.076,
+            0.592,
+            0.898,
+            0.639
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Return of Minor Child: Covers the return cost of your minor child to your home location, in case you’re hospitalized and travelling alone with your child/children."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.075,
+            0.667,
+            0.724,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "well-thought-through provisions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.073,
+            0.7,
+            0.598,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you are a FREQUENT FLYER?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.073,
+            0.721,
+            0.908,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "You can opt for multi trip policy if you are a frequent flyer. There are maximum trip duration option 15 or 21 or 30 or 45 or 60 or 90 days"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.073,
+            0.774,
+            0.711,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Choose your policy duration as per your needs"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.072,
+            0.794,
+            0.902,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of single trip, you can opt for a policy period up to a maximum of 365 days. In case of a multi trip, you can opt for a maximum trip duration as specified under each plan. Also, if you wish to extend your policy, you can do it for a maximum duration of 365 days by logging on to our website - www.careinsurance.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.038,
+            0.092,
+            0.937,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.038,
+                0.067,
+                0.141,
+                0.086
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Highlights"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.038,
+                0.092,
+                0.937,
+                0.662
+              ],
+              "content": "<table><tr><td>SL.No.</td><td>Description</td><td>Explore Asia(Plan 1)</td><td>Explore ANZ(Plan 2)</td><td>Explore Africa(Plan 3)</td><td>Explore Europe(Plan 4)</td><td>Explore Canada+(Plan 5)</td><td>Explore Silver(Plan 6)</td><td>Explore Gold(Plan 7)</td><td>Explore Platinum(Plan 8)</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">Sum Insured#</td><td rowspan=\"2\">US $ 10K, 25K, 50K, 100K, 250K &amp; 500K</td><td rowspan=\"2\">US $ 25K, 50K &amp; 100K</td><td rowspan=\"2\">US $ 25K, 50K &amp; 100K</td><td>€ 30K, 50K, 100K, 250K &amp; 500K</td><td rowspan=\"2\">US $ 50K &amp; 100K</td><td rowspan=\"2\">US $ 25K, 50K &amp; 100K, 200K</td><td rowspan=\"2\">US $ 50K, 100K, 200K, 250K, 300K &amp; 500K</td><td rowspan=\"2\">US $ 50K, 100K, 250K, 300K, 500K</td></tr><tr><td>$ 30K, 50K, 100K, 250K &amp; 500K</td></tr><tr><td>2</td><td>Geographical Scope</td><td>Asia</td><td>Australia &amp; New Zealand</td><td>Africa</td><td>Europe &amp; UK</td><td>Worldwide excluding US</td><td colspan=\"3\">Worldwide Including US &amp; Canada / Worldwide excluding US &amp; Canada</td></tr><tr><td rowspan=\"3\">3</td><td>Trip Options</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Single Trip</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>Multi-trip (Policy will be on annual basis)</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td rowspan=\"3\">4</td><td>Trip Duration (in days) – Single Trip</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Minimum</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Maximum</td><td>365</td><td>365</td><td>365</td><td>365</td><td>365</td><td>365</td><td>365</td><td>365</td></tr><tr><td>5</td><td>Trip Duration (in days) – Multi-trip Maximum Trip Duration</td><td>15or 21 or 30 or 45 or 60 or 90 days</td><td>N.A.</td><td>N.A.</td><td>N.A.</td><td>N.A.</td><td>15or 21 or 30 or 45 or 60 or 90 days</td><td>15or 21 or 30 or 45 or 60 or 90 days</td><td>15or 21 or 30 or 45 or 60 or 90 days</td></tr><tr><td rowspan=\"3\">6</td><td>Entry Age – Single Trip</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Minimum</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td></tr><tr><td>Maximum</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td></tr><tr><td rowspan=\"3\">7</td><td rowspan=\"2\">Entry Age – Multi-trip Minimum</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>Child: 1 day Adult: 18 Years</td><td>N.A.</td><td>N.A.</td><td>N.A.</td><td>N.A.</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td><td>Child: 1 day Adult: 18 Years</td></tr><tr><td>Maximum</td><td>Child: 24 Years Adult: Lifelong</td><td>N.A.</td><td>N.A.</td><td>N.A.</td><td>N.A.</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td><td>Child: 24 Years Adult: Lifelong</td></tr><tr><td>8</td><td>Family Option* (Available only for Single Trip Policies).</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.037,
+                0.664,
+                0.424,
+                0.679
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "#Sum Insured will be available as per the insured member’s age band."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 3,
+              "bbox": [
+                0.037,
+                0.678,
+                0.767,
+                0.693
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "* Family Option means covering more than one member of a family under the same Policy for same sum insured on individual basis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.037,
+            0.698,
+            0.251,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What if you cut short your trip?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.037,
+            0.719,
+            0.258,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No worries we can take care of that."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 7,
+          "bbox": [
+            0.038,
+            0.738,
+            0.425,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 8,
+              "bbox": [
+                0.038,
+                0.738,
+                0.425,
+                0.773
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Your policy can be cancelled and premium will be refunded as per terms and conditions of the Policy"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 9,
+              "bbox": [
+                0.038,
+                0.777,
+                0.424,
+                0.813
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• No cancellation will be allowed if a Claim is filed on the policy. subject to policy terms and conditions"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.038,
+            0.827,
+            0.36,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review your decision (only if policy is for 1 year)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.037,
+            0.848,
+            0.445,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We have your best interests at heart and at the same time recognise that you know your needs best. Hence, after purchasing the policy, if you find it unsuitable, you can cancel and return the policy to us. Our policies come with a free-look period of 30 days from the date of receipt of policy."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.541,
+            0.698,
+            0.704,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What is not covered?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "list",
+          "index": 13,
+          "bbox": [
+            0.542,
+            0.731,
+            0.899,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 14,
+              "bbox": [
+                0.542,
+                0.731,
+                0.899,
+                0.759
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Expenses arising out of or attributable to alcohol or drug use/misuse/abuse"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 15,
+              "bbox": [
+                0.542,
+                0.764,
+                0.856,
+                0.78
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• War and Nuclear perils or consequences thereof"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 16,
+              "bbox": [
+                0.542,
+                0.784,
+                0.885,
+                0.8
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Any intentional self-injury, suicide or attempted suicide"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 17,
+              "bbox": [
+                0.542,
+                0.804,
+                0.803,
+                0.819
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Any claim relating to hazardous activities"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 18,
+              "bbox": [
+                0.542,
+                0.823,
+                0.825,
+                0.838
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• The insured being involved in Breach of Law"
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.54,
+            0.856,
+            0.895,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For a detailed set of exclusions, please log on to www.careinsurance.com."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.047,
+            0.051,
+            0.933,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.055,
+                0.032,
+                0.15,
+                0.05
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Options"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.047,
+                0.051,
+                0.933,
+                0.974
+              ],
+              "content": "<table><tr><td colspan=\"2\">Plan Detail</td><td>Explore Asia</td><td>Explore Anz</td><td>Explore Africa</td><td>Explore Europe</td><td>Explore Canada+</td><td>Explore Silver</td><td>Explore Gold</td><td>Explore Platinum</td></tr><tr><td colspan=\"2\">Sub-limits applicable for In-patient Care</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>No sub-limits restriction under this plan by default</td></tr><tr><td colspan=\"2\">Benefit Deductible/ TimeExcess</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Hospitalization Expenses-In-patient Care</td><td>US $ 100 / €75</td><td>✓Up to SI</td><td>✓Up to SI</td><td>✓Up to SI</td><td>✓Up to SI</td><td>✓Up to SI</td><td>✓Up to SI</td><td>✓Up to SI</td><td>✓Up to SI</td></tr><tr><td>Out-patient Treatment</td><td>US $ 100 / €75</td><td>Up to SI</td><td>Up to SI</td><td>Up to SI</td><td>Up to SI</td><td>Up to SI</td><td>Up to SI</td><td>Up to SI</td><td>Up to SI</td></tr><tr><td>Daily Allowance</td><td>2 days</td><td>US $ 25 per day, max 5 consecutive days</td><td>US $ 25 per day, max 5 consecutive days</td><td>US $ 25 per day, max 5 consecutive days</td><td>€/$ 25 per day, max 5 consecutive days</td><td>US $ 25 per day, max 5 consecutive days</td><td>✘</td><td>US $ 25 per day, max 5 consecutive days</td><td>US $ 25 per day, max consecutive 5 days</td></tr><tr><td>Compassionate Visit</td><td>N.A.</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>Up to US $ 5,000</td></tr><tr><td>Return of Minor Child</td><td>N.A.</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>Up to US $ 2,000</td></tr><tr><td>Up-gradation to Business Class</td><td>N.A.</td><td>Up to US $ 1,000</td><td>Up to US $ 1,000</td><td>Up to US $ 1,000</td><td>Up to €/$ 750</td><td>Up to US $ 1,000</td><td>✘</td><td>Up to US $ 1,000</td><td>Up to US $ 1,000</td></tr><tr><td>Dental Treatment</td><td>US $ 100 / €75</td><td>Up to US $ 300</td><td>Up to US $ 300</td><td>Up to US $ 300</td><td>Up to €/$ 300</td><td>Up to US $ 300</td><td>Up to US $ 300</td><td>Up to US $ 400</td><td>Up to US $ 500</td></tr><tr><td>Personal Accident</td><td>N.A.</td><td>US $ 15,000</td><td>US $ 15,000</td><td>US $ 15,000</td><td>€/$ 10,000</td><td>US $ 15,000</td><td>US $ 15,000</td><td>US $ 20,000</td><td>US $ 25,000</td></tr><tr><td>Common Carrier Accidental Death and Disability</td><td>N.A.</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>✘</td><td>US $ 5,000</td></tr><tr><td>Repatriation of Mortal Remains</td><td>N.A.</td><td>Up to US $ 10,000</td><td>Up to US $ 25,000</td><td>Up to US $ 10,000</td><td>Up to €/$ 30,000</td><td>Up to US $ 50,000</td><td>Up to US $ 50,000</td><td>Up to US $ 50,000</td><td>Up to US $ 50,000</td></tr><tr><td>Trip Cancellation</td><td>N.A.</td><td>Up to US $ 1,000</td><td>Up to US $ 1,000</td><td>Up to US $ 1,000</td><td>Up to €/$ 750</td><td>Up to US $ 1,000</td><td>N.A.</td><td>Up to US $ 1,000</td><td>Up to US $ 1,000</td></tr><tr><td>Trip Interruption</td><td>N.A.</td><td>Up to US $ 500</td><td>Up to US $ 500</td><td>Up to US $ 500</td><td>Up to €/$ 300</td><td>Up to US $ 500</td><td>N.A.</td><td>Up to US $ 500</td><td>Up to US $ 500</td></tr><tr><td>Trip Delay</td><td></td><td>$25 per each set of 4 hours delay; Up to 150 $</td><td>$25 per each set of 4 hours delay; Up to 150 $</td><td>$25 per each set of 4 hours delay; Up to 150 $</td><td>€/$ 20 per each set of 4 hours delay; Up to €/$120</td><td>$25 per each set of 4 hours delay; Up to 150 $</td><td>N.A.</td><td>$25 per each set of 4 hours delay; Up to 150 $</td><td>$25 per each set of 4 hours delay; Up to 150 $</td></tr><tr><td>Loss of Checked-in Baggage</td><td>$50/€30</td><td>Up to US $500</td><td>Up to US $ 500</td><td>Up to US $ 500</td><td>Up to €/$ 300</td><td>Up to US $ 500</td><td>N.A</td><td>Up to US $ 750</td><td>Up to US $ 1000</td></tr><tr><td>Delay of Checked-in Baggage</td><td>12 hours</td><td>US $ 100</td><td>US $ 100</td><td>US $ 100</td><td>€/$ 100</td><td>US $ 100</td><td>N.A.</td><td>US $ 100</td><td>US $ 100</td></tr><tr><td>Loss of Passport and/or International Driving License</td><td>N.A.</td><td>US $ 300; Max. US $ 100 in case of loss of IDL</td><td>US $ 300; Max. US $ 100 in case of loss of IDL</td><td>US $ 300; Max. US $ 100 in case of loss of IDL</td><td>€/$ 200; Max. €/$ 75 in case of loss of IDL</td><td>US $ 300; Max. US $ 100 in case of loss of IDL</td><td>N.A</td><td>US $ 300; Max. US $ 100 in case of loss of IDL</td><td>US $ 300; Max. US $ 100 in case of loss of IDL</td></tr><tr><td>Personal Liability</td><td>US $ 100 / €75</td><td>Up to US $ 100,000</td><td>Up to US $ 100,000</td><td>Up to US $ 100,000</td><td>Up to €/$75,000</td><td>Up to US $ 100,000</td><td>N.A.</td><td>Up to US $ 100,000</td><td>Up to US $ 100,000</td></tr><tr><td>Hijack Distress Allowance</td><td>N.A.</td><td>$100 per day for max. 5 consecutive days</td><td>$100 per day for max. 5 consecutive 5 days</td><td>$100 per day for max. 5 consecutive days</td><td>€/$ 75 per day for max. 5 consecutive days</td><td>$100 per day for max. 5 consecutive days</td><td>N.A.</td><td>$100 per day for max. 5 consecutive days</td><td>$100 per day for max. 5 consecutive days</td></tr><tr><td>Missed Flight Connection</td><td>6 hours</td><td>Up to $300</td><td>Up to $300</td><td>Up to $300</td><td>Up to €/$200</td><td>Up to $300</td><td>N.A.</td><td>Up to $300</td><td>Up to $300</td></tr><tr><td>Automatic Trip Extension</td><td>as applicable under Benefit I</td><td>Up to 7 consecutive days</td><td>Up to 7 consecutive days</td><td>Up to 7 consecutive days</td><td>Up to 7 consecutive days</td><td>Up to 7 consecutive days</td><td>Up to 7 consecutive days</td><td>Up to 7 consecutive days</td><td>Up to 7 consecutive days</td></tr></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.033,
+            0.048,
+            0.245,
+            0.062
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Optional Benefit -"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.032,
+            0.062,
+            0.94,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Life Threatening Condition due to PED, Luggage Tracking, Medical Evacuation, Anyone Illness/ Injury cover, OPD Modification, Waiver of Sub-limit, Refund of visa fee and Adventure Sports Cover"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.033,
+            0.119,
+            0.832,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No matter which part of the world you are, we’re just a call away!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.033,
+            0.14,
+            0.862,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of Claim, notify us immediately on any of the below touch-points for hassle free processing and speedy settlements."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.035,
+            0.179,
+            0.676,
+            0.194
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Falck Global Assistance (Assistance Service Provider)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.04,
+            0.197,
+            0.878,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C USA & Canada: +1 844 301 3135 | +1 844 301 3146 (Toll Free)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.096,
+            0.218,
+            0.86,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Any other country: +91 124 4498760 (Call Back Facility)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.04,
+            0.238,
+            0.535,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "travelassistance@careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.038,
+            0.264,
+            0.872,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of reimbursement of claims, reach us at the below touch points Care Health Insurance Limited - Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road, Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.041,
+            0.312,
+            0.408,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "白 www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.047,
+            0.332,
+            0.682,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "travelassistance@careinsurance.com (for claims)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.038,
+            0.357,
+            0.918,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be it cashless settlement or reimbursement of medical expenses, we deliver on our promise of worry free experience!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.049,
+            0.393,
+            0.201,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sub-limits"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 13,
+          "bbox": [
+            0.046,
+            0.415,
+            0.87,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 13,
+              "bbox": [
+                0.046,
+                0.415,
+                0.87,
+                0.632
+              ],
+              "content": "<table><tr><td>Medical Expense</td><td>Sub-limit</td></tr><tr><td>Room Rent including boarding and lodging</td><td>1.5% of the Sum Insured subject to a maximum of US $ 2,000 per day / € 1,500 per day</td></tr><tr><td>ICU Charges</td><td>2% of the Sum Insured subject to a maximum of US $ 3,000 per day / € 2,250 per day</td></tr><tr><td>Operation Theatre charges (including Surgeon Charges)</td><td>10% of the Sum Insured subject to a maximum of US $ 20,000 per Claim / € 15,000 per Claim</td></tr><tr><td>Anestesia</td><td>25% of the surgery cost payable</td></tr><tr><td>Ambulance Services</td><td>US $ 500 per Claim / € 375 per Claim</td></tr><tr><td>Diagnostics and Radiology Services</td><td>US $ 1,000 per Claim / € 750 per Claim</td></tr><tr><td>Medical Practitioners visit fees</td><td>US $ 100 per visit / € 75 per visit subject to maximum of 10 visits per Claim</td></tr><tr><td>Miscellaneous Expenses</td><td>US $ 1,000 per Claim / € 750 per Claim</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.04,
+            0.636,
+            0.54,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For the purpose of application of the above limits :"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 15,
+          "bbox": [
+            0.04,
+            0.654,
+            0.87,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 16,
+              "bbox": [
+                0.04,
+                0.654,
+                0.87,
+                0.68
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(i) Surgery includes operation theatre charges, surgeon fees, implant charges and all other associated charges."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 17,
+              "bbox": [
+                0.04,
+                0.684,
+                0.862,
+                0.709
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(ii) Ambulance Services include cost of transportation of the Insured Person to the nearest Hospital and paramedic services."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 18,
+              "bbox": [
+                0.04,
+                0.714,
+                0.87,
+                0.776
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(iii) Miscellaneous Expenses includes but not limited to the cost of medicines, pharmacy or drugs supplies, nursing charges, external medical appliances as prescribed by a registered Medical Practitioner as necessary and essential as part of the treatment on actuals, blood storage and processing charges and any other services which are not specified above."
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.04,
+            0.784,
+            0.505,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.038,
+            0.802,
+            0.877,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer o\u001dering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the e\u001dective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.038,
+            0.912,
+            0.877,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.157,
+            0.047,
+            0.504,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.559,
+            0.046,
+            0.922,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH®"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.56,
+            0.083,
+            0.891,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.108,
+            0.234,
+            0.523,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.108,
+            0.249,
+            0.86,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Registered Office: 5th Floor, 19 Chawla House, Nehru Place, New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.108,
+            0.28,
+            0.9,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road, Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.11,
+            0.313,
+            0.53,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.106,
+            0.336,
+            0.922,
+            0.414
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product. For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.108,
+            0.423,
+            0.641,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.11,
+            0.439,
+            0.753,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CIN:U66000DL2007PLC161503 UAN:26077645"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.11,
+            0.455,
+            0.493,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN: CHITIOP26051V042526"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.108,
+            0.487,
+            0.637,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.236,
+            0.63,
+            0.799,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 13,
+          "bbox": [
+            0.191,
+            0.661,
+            0.236,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 13,
+              "bbox": [
+                0.191,
+                0.661,
+                0.236,
+                0.68
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.251,
+            0.664,
+            0.469,
+            0.678
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 15,
+          "bbox": [
+            0.603,
+            0.661,
+            0.648,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 15,
+              "bbox": [
+                0.603,
+                0.661,
+                0.648,
+                0.68
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.661,
+            0.664,
+            0.845,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 17,
+          "bbox": [
+            0.192,
+            0.686,
+            0.236,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 17,
+              "bbox": [
+                0.192,
+                0.686,
+                0.236,
+                0.705
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.252,
+            0.689,
+            0.461,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 19,
+          "bbox": [
+            0.603,
+            0.686,
+            0.648,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 19,
+              "bbox": [
+                0.603,
+                0.686,
+                0.648,
+                0.705
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.661,
+            0.689,
+            0.806,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 21,
+          "bbox": [
+            0.463,
+            0.736,
+            0.577,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.142,
+            0.757,
+            0.175,
+            0.771
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.142,
+                0.757,
+                0.175,
+                0.771
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.182,
+            0.757,
+            0.404,
+            0.768
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.146,
+            0.783,
+            0.173,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.146,
+                0.783,
+                0.173,
+                0.803
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.182,
+            0.783,
+            0.505,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 26,
+          "bbox": [
+            0.557,
+            0.753,
+            0.669,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 26,
+              "bbox": [
+                0.557,
+                0.753,
+                0.669,
+                0.776
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.596,
+            0.764,
+            0.916,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "image",
+          "index": 28,
+          "bbox": [
+            0.54,
+            0.784,
+            0.585,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 28,
+              "bbox": [
+                0.54,
+                0.784,
+                0.585,
+                0.802
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.597,
+            0.784,
+            0.882,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 30,
+          "bbox": [
+            0.957,
+            0.766,
+            0.982,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:July/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

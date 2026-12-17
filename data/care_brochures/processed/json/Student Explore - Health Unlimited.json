@@ -1,0 +1,1222 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "STUDENT EXPLORE - HEALTH UNLIMITED BROCHURE",
+      "created_at": "2026-07-21T16:09:41+05:30",
+      "modified_at": "2026-09-16T12:33:12+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 8,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 421,
+          "height_pt": 599
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 421,
+          "height_pt": 599
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 421,
+          "height_pt": 599
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 422,
+          "height_pt": 599
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 422,
+          "height_pt": 599
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 421,
+          "height_pt": 599
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 421,
+          "height_pt": 599
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 421,
+          "height_pt": 599
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.054,
+            0.039,
+            0.212,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.232,
+            0.039,
+            0.397,
+            0.064
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH R"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.232,
+            0.066,
+            0.383,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.232,
+            0.172,
+            0.764,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "student explorē health unlimited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.102,
+            0.34,
+            0.893,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "International Travel & Health Insurance for students"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.06,
+            0.265,
+            0.875,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Exploring another country as a student is a defining experience. Care Health Insurance understands your needs while studying abroad, offering the plan. This comprehensive international travel and health insurance covers medical and non-medical needs in USA and Canada, at economical premiums. Focus on your studies and make happy memories with us."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.064,
+            0.398,
+            0.551,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Key features of"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.047,
+            0.459,
+            0.154,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Meet the university requirements in USA and Canada"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.215,
+            0.459,
+            0.307,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Have unlimited coverage in USA and Canada"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.368,
+            0.459,
+            0.446,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Get maternity coverage"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.521,
+            0.457,
+            0.621,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Self-inflicting injury treatment cover"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.676,
+            0.453,
+            0.783,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Treatment Coverage for Alcohol and substance abuse"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.849,
+            0.458,
+            0.927,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cancer screening coverage"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.064,
+            0.6,
+            0.286,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Non-medical coverage"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.047,
+            0.656,
+            0.129,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trip delay"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.215,
+            0.656,
+            0.301,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loss of checked in baggage"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.368,
+            0.656,
+            0.452,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "University insolvency"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.521,
+            0.655,
+            0.604,
+            0.669
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bail bonds"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.695,
+            0.651,
+            0.764,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loss of laptop & tablet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.09,
+            0.888,
+            0.119
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This is a summary of select features of Student Explore Health Unlimited. For complete details, please refer to the pro"
+            },
+            {
+              "type": "text",
+              "content": "spectus cum sales literature uploaded on www.careinsurance.com",
+              "styles": [
+                "underline"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.072,
+            0.149,
+            0.885,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.084,
+                0.128,
+                0.2,
+                0.144
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Details"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.072,
+                0.149,
+                0.885,
+                0.814
+              ],
+              "content": "<table><tr><td colspan=\"4\">Benefit</td></tr><tr><td>Policy Year Maximum</td><td colspan=\"3\">Unlimited</td></tr><tr><td>Per Illness / Injury Maximum Limit</td><td colspan=\"3\">Unlimited</td></tr><tr><td>Area of Cover</td><td colspan=\"3\">USA &amp; Canada</td></tr><tr><td>Maximum Outside Area of Cover Limit per Insured Person per policy year</td><td colspan=\"3\">USD 500</td></tr><tr><td></td><td>USA &amp; Canada (In-Network)</td><td>USA &amp; Canada (Out-of-Network)</td><td>Outside USA &amp; Canada</td></tr><tr><td>Policy Deductible (Per Insured Person per policy year)</td><td>USD 250</td><td>USD 500</td><td>USD 250</td></tr><tr><td>Out of Pocket Maximum Expenses per Insured Person per Policy Year</td><td>USD 6,350</td><td>NA</td><td>NA</td></tr><tr><td colspan=\"4\">In-patient and Day-Care treatment Benefits</td></tr><tr><td>Hospital Room &amp; Board – Single Private Room</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td>Hospital Charges• Diagnostic procedures• Surgical procedures• Operating theatre charges• Nursing care, drugs and dressings• Surgical appliance and surgical implants• Surgeon and anaesthetist charges• Intensive care unit and high dependency unit charges• CT scan, MRI, x-rays and other such proven medical imaging techniques• Chemotherapy and/or radiotherapy• Kidney dialysis</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td>Mental Health (treated as any other eligible medical condition)</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td>Organ Transplant• Expenses for Donor are not covered• No benefits when an Out-of-Network Provider is used</td><td>90%</td><td>No Benefit</td><td>100%</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.389,
+            0.834,
+            0.58,
+            0.988
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.062,
+            0.091,
+            0.877,
+            0.839
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.062,
+                0.091,
+                0.877,
+                0.839
+              ],
+              "content": "<table><tr><td>Injury from Attempted Suicide/Self-inflicted Injury</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td>Alcohol and Substance Abuse</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>AIDS, HIV, and Sexually Transmitted Diseases</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>Coverage at home countryi. In-patient &amp; Day careTreatment Subject to benefit Deductible- USD $100(Policy deductible and coinsurance do not apply to this benefit)</td><td colspan=\"3\">Up to USD $3,000</td></tr><tr><td colspan=\"4\">Out-patient treatment Benefits</td></tr><tr><td>Benefit Deductible per visit by the Insured Person to a General Practitioner who is not from the University Student Centre or Student Health Centre</td><td>USD 25</td><td>USD 50</td><td>USD 25</td></tr><tr><td>Benefit Deductible per visit by the Insured Person to a Specialist who is not from the University Student Centre or Student Health Centre</td><td>USD 50</td><td>USD 100</td><td>USD 50</td></tr><tr><td>Out-patient Treatment• Consultation• Diagnostic procedures• CT Scan, PET Scan, MRI• Radiotherapy and/or Chemotherapy• Kidney dialysis• Out-patient Surgical Procedures</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td>Out-patient Prescription Drugs including Contraception drugs (Benefit Deductible do not apply to this benefit)</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td>Emergency Out-patient Treatment (Benefit Deductible shall be waived off if admitted as an in-patient)</td><td>100%</td><td>100%</td><td>100%</td></tr><tr><td>Therapeutic Services• Occupational Therapy• Physical Therapy• Speech TherapySubject to USD 50 per visit and a maximum of 30 days per Insured Person per policy year</td><td>90%</td><td>60%</td><td>100%</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.0,
+            0.856,
+            0.999,
+            0.999
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 O"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.069,
+            0.093,
+            0.885,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.069,
+                0.093,
+                0.885,
+                0.873
+              ],
+              "content": "<table><tr><td>Mental Health</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td colspan=\"4\">Maternity Benefits</td></tr><tr><td>Maternity Care for covered pregnancyPre- and post-natal routine care,Pre- and post-natal complications andCost of deliveryInvestigation and treatment to the cause of infertility* Dependent daughters are excluded from the coverage* No waiting period on coverage.* Conception must occur after the policy effective date</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>Surgical ContraceptionPolicy deductible and coinsurance do not apply to this benefit)</td><td>100%</td><td>No Benefit</td><td>No Benefit</td></tr><tr><td>AbortionSubject to USD 500 per Insured Person per policy year</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>New born Benefits</td><td></td><td></td><td></td></tr><tr><td>Premature Birth, Congenital conditions, Anomalies of the New born.</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>Routine New born Care</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td>Other Benefits</td><td></td><td></td><td></td></tr><tr><td>Dental Treatment due to accidentSubject to USD 300 per tooth and a maximum of USD 600 per Insured Person per policy year</td><td>90%</td><td>60%</td><td>100%</td></tr><tr><td rowspan=\"2\">Paediatric Dental and Vision (for dependent child &lt; 19 years old)(Policy Deductible do not apply to this benefit)</td><td>100%</td><td>70%</td><td>No Benefit</td></tr><tr><td colspan=\"3\">Out-patient routine dental check-up subject to 2 visits per policy yearVision examination subject to 1 per policy yearEye glasses or contact lens subject to US$ 150 per policy year</td></tr><tr><td>Cancer Screening(Policy deductible and coinsurance do not apply to this benefit)</td><td>100%</td><td>No Benefit</td><td>No Benefit</td></tr><tr><td>Extended Care / Inpatient Clinics /in-patient RehabilitationSubject to maximum of 30 days per Insured Person per policy year</td><td>90%</td><td>60%</td><td>100%</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.376,
+            0.879,
+            0.524,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.058,
+            0.092,
+            0.873,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.058,
+                0.092,
+                0.873,
+                0.622
+              ],
+              "content": "<table><tr><td>Hospice and palliative careSubject to lifetime maximum of 30 days</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>Home Health Nurse / Skilled Nursing / In-Home Nurse / Private Duty NurseSubject to a maximum of 100 days per Insured Person per policy year</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>Intercollegiate, interscholastic, intramural, club sports (shall restrict to IPD, OPD)</td><td>Pays 90% Up to USD 1500 per Insured Person per policy year</td><td>Pays 60% Up to USD 1500 per Insured Person per policy year</td><td>Pays 80% Up to USD 500 per Insured Person per policy year</td></tr><tr><td>Durable Medical Equipment</td><td>90%</td><td>60%</td><td>80%</td></tr><tr><td>Local Road Ambulance</td><td colspan=\"3\">100%</td></tr><tr><td>Pre-Existing Condition</td><td colspan=\"3\">No waiting period</td></tr><tr><td>Non Pre-certification Penalty</td><td colspan=\"3\">Applicable</td></tr><tr><td>Emergency Medical Evacuation and Repatriation</td><td colspan=\"2\">Unlimited</td><td>Upto Outside USA &amp; Canada cover limit</td></tr><tr><td>Repatriation of Mortal Remains</td><td colspan=\"2\">Unlimited</td><td>Upto Outside USA &amp; Canada cover limit</td></tr><tr><td>Emergency Reunion(Policy deductible and coinsurance do not apply to this benefit)</td><td colspan=\"2\">Up to USD 5,000 per Insured Person per policy year maximum of 15 days per Policy5 Days of Minimum hospitalisation required to avail this benefit.</td><td>Upto Outside USA &amp; Canada cover limit</td></tr><tr><td>Accidental Death and Dismemberment (PTD, PPD)Note - Coverage under this benefit shall be available in Home Country as well.</td><td colspan=\"3\">Lifetime MaximumUSD 25,000 (Insured person),USD 10,000 (Spouse),USD 5,000 (Child)</td></tr><tr><td>Value Added Services (VAS)</td><td colspan=\"3\">VAS Services are provided by Assistance Service Provider such as Arrangement of Emergency Medical Evacuation, Medical Service Provider Referral, Psychological Hotline etc.</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.064,
+            0.66,
+            0.877,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.076,
+                0.64,
+                0.259,
+                0.657
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Additional Covers"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.064,
+                0.66,
+                0.877,
+                0.904
+              ],
+              "content": "<table><tr><td>Benefit</td><td>Deductible</td><td>Pay-out Basis</td><td>Description</td></tr><tr><td>Daily Allowance</td><td>3 days</td><td>Benefit</td><td>US $ 50 per day, max 7 days</td></tr><tr><td>Loss of Checked-in Baggage</td><td>N.A.</td><td>Indemnity</td><td>US $ 1000</td></tr><tr><td>Delay of Checked-in Baggage</td><td>12 Hours</td><td>Benefit</td><td>US $ 150</td></tr><tr><td>Loss of Passport</td><td>US $ 50</td><td>Indemnity</td><td>US $ 150</td></tr><tr><td>Loss of International driving license</td><td>US $ 50</td><td>Indemnity</td><td>US $ 100</td></tr><tr><td>Personal Liability</td><td>US $ 200</td><td>Indemnity</td><td>US $ 100,000</td></tr><tr><td>Study interruption</td><td>N.A.</td><td>Indemnity</td><td>US $ 10,000</td></tr><tr><td>Sponsor ProtectionCoverage under this benefit shall be available in Home Country as well.</td><td>N.A.</td><td>Indemnity</td><td>US $ 15,000</td></tr><tr><td>Bail Bond</td><td>N.A.</td><td>Indemnity</td><td>US $ 5,000</td></tr><tr><td>University Insolvency</td><td>N.A.</td><td>Indemnity</td><td>US $ 7,500</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 3,
+              "bbox": [
+                0.072,
+                0.909,
+                0.455,
+                0.92
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note: Fitch has affirmed the \"A+\" rating for Care Health Insurance Ltd"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.075,
+                0.92,
+                0.319,
+                0.931
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "* Available on payment of additional premium"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.092,
+            0.884,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.092,
+                0.884,
+                0.313
+              ],
+              "content": "<table><tr><td>Trip Delay</td><td>12 Hours</td><td>Benefit</td><td>US $ 200</td></tr><tr><td>Loss of Laptop / Tablet</td><td>N.A.</td><td>Indemnity</td><td>US $ 250</td></tr><tr><td>Health Screening /Preventive Care</td><td>N.A.</td><td>Indemnity</td><td>Upto $500Note - Coverage applicable only in USA &amp; Canada ( In Network )</td></tr><tr><td colspan=\"4\">Optional Covers^</td></tr><tr><td>Adventure Sports Injury</td><td>US $ 100</td><td>Indemnity</td><td>US $ 50,000 / US $ 100,000 / US $ 300,000 / US $ 500,000 / US $ 1,000,000</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 1,
+              "bbox": [
+                0.072,
+                0.319,
+                0.321,
+                0.333
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "^ Available on payment of additional premium"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.071,
+            0.361,
+            0.715,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No matter which part of the world you are, we’re just a call away!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.071,
+            0.389,
+            0.445,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of Claim, notify us immediately on any of the below touch-points for hassle free processing and speedy settlements."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.072,
+            0.444,
+            0.414,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Assistance Service Provider: Mayfair We Care"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.075,
+            0.461,
+            0.397,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "USA & Canada: +1 703 865 2890 / +1 514 587 9095"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.101,
+            0.502,
+            0.379,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Any other country: +91 80 61173700 (Call Back Facility)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.074,
+            0.537,
+            0.37,
+            0.553
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "mayfairassist@mayfairwecare.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.498,
+            0.389,
+            0.882,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of reimbursement claims, reach us at the below touch-points"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.495,
+            0.441,
+            0.736,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.494,
+            0.459,
+            0.878,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vipul Tech Square, Tower C, 3"
+            },
+            {
+              "type": "text",
+              "content": "rd",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Floor, Golf Course Road, Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.496,
+            0.512,
+            0.718,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.5,
+            0.533,
+            0.836,
+            0.551
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "claims@careinsurance.com (for claims)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.07,
+            0.612,
+            0.89,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be it cashless settlement or reimbursement of medical expenses, we deliver on our promise of a worry-free experience!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.286,
+            0.216,
+            0.495,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.524,
+            0.216,
+            0.743,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH R"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.524,
+            0.253,
+            0.723,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.068,
+            0.331,
+            0.93,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Registered Office: 5th Floor, 19 Chawla House,Nehru Place,New Delhi-110019 Correspondence Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road, Sector-43, Gurugram-122009 (Haryana) Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.068,
+            0.388,
+            0.931,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product . For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale. If you require any further information or clarification, please seek the advice of your insurance advisor or read prospectus cum sales literature carefully which have been uploaded on our website."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.069,
+            0.462,
+            0.804,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation. CIN:U66000DL2007PLC161503 UAN:26077651"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.07,
+            0.48,
+            0.662,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN: CHITIOP24111V012324 IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.247,
+            0.602,
+            0.747,
+            0.628
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.261,
+            0.651,
+            0.454,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.624,
+            0.651,
+            0.788,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.262,
+            0.688,
+            0.447,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.624,
+            0.688,
+            0.754,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.438,
+            0.751,
+            0.54,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.19,
+            0.782,
+            0.386,
+            0.797
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.557,
+            0.792,
+            0.84,
+            0.806
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.191,
+            0.819,
+            0.476,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.556,
+            0.82,
+            0.811,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 25,
+          "bbox": [
+            0.958,
+            0.775,
+            0.975,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver: April/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

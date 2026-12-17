@@ -1,0 +1,915 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "SENIOR HEALTH ADVANTAGE - BROCHURE",
+      "created_at": "2026-07-21T16:08:09+05:30",
+      "modified_at": "2026-09-16T12:32:22+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 419,
+          "height_pt": 598
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 419,
+          "height_pt": 598
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.047,
+            0.031,
+            0.214,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.236,
+            0.032,
+            0.41,
+            0.057
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH R"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.236,
+            0.06,
+            0.393,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.045,
+            0.218,
+            0.862,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SENIOR HEALTH ADVANTAGE"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.045,
+            0.504,
+            0.432,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Affordable Health Insurance for our beloved elders."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 6,
+          "bbox": [
+            0.047,
+            0.922,
+            0.363,
+            0.952
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "#CareForElders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.068,
+            0.075,
+            0.938,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.066,
+                0.045,
+                0.216,
+                0.064
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Details:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.068,
+                0.075,
+                0.938,
+                0.487
+              ],
+              "content": "<table><tr><td>Sum Insured (SI) – on AnnualBasis (in Rs.)</td><td>5L\\ 10L#</td></tr><tr><td>Pre-hospitalization Medical Expenses</td><td>30 Days*</td></tr><tr><td>Post-hospitalization Medical Expenses</td><td>60 Days*</td></tr><tr><td>Room Rent*</td><td>Twin Sharing Room</td></tr><tr><td>ICU Charges*</td><td>Up to 2% of Sum Insured per day</td></tr><tr><td>In Patient Care Treatment</td><td>Up to Sum Insured</td></tr><tr><td>Day Care Treatments</td><td>All Day Care Procedures</td></tr><tr><td>Sub-Limit on Hospitalization Related Expenses*</td><td>Surgeon, Anaesthetist, Medical Practitioner, Consultants, Specialist Fees subject to a maximum up to 25% of the SI per hospitalisation</td></tr><tr><td>Advance Technology Methods*</td><td>Covered as per applicable Sub-Limits on treatments</td></tr><tr><td>Domiciliary Hospitalization</td><td>Covered Up to Sum Insured, if hospitalization exceeds 3 days.</td></tr><tr><td>Organ Donor Cover</td><td>Covered Up to Sum Insured</td></tr><tr><td>AYUSH Treatment</td><td>Covered Up to Sum Insured</td></tr><tr><td>Road Ambulance Cover</td><td>Up to 1% of SI or Rs.5000 whichever is lower per hospitalisation</td></tr><tr><td>No Claim Bonus*</td><td>10% of SI for every claim free year, Max up to 50% of SI</td></tr><tr><td>Annual Health Check-up</td><td>Available from Day 1 for All Insured Members</td></tr><tr><td>Unlimited E-Consultations</td><td>Consultations with General Physicians on Mobile Application</td></tr><tr><td>Other Value Added Services</td><td>Discount Connect – Discounts on services at our network</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.067,
+            0.557,
+            0.938,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.066,
+                0.527,
+                0.327,
+                0.549
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Boundary Conditions:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.067,
+                0.557,
+                0.938,
+                0.825
+              ],
+              "content": "<table><tr><td>Entry Age – Minimum</td><td>60 Years</td></tr><tr><td>Entry Age – Maximum</td><td>No Upper Age Limit</td></tr><tr><td>Exit Age</td><td>Life Long Renewal</td></tr><tr><td>Cover Type</td><td>Individual – Upto 6 Members with Age &gt;=60 Years Floater – 2 Adults</td></tr><tr><td>Tenure Option</td><td>1/2/3 Years</td></tr><tr><td>Relationship Allowed</td><td>Self, Spouse, Dependent Son, Dependent Daughter, Dependent Parents, Dependent Parents-in-law.</td></tr><tr><td>Co-Payment*</td><td>50% on all claims made till age 70 Years.Additional 10% co-payment on all Claims made after Age &gt;70.</td></tr><tr><td>Initial Wait Period</td><td>30 Days</td></tr><tr><td>Named Ailments Wait Period</td><td>24 Months</td></tr><tr><td>Pre-Existing Disease Wait Period*</td><td>24 Months</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.08,
+            0.849,
+            0.451,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "#Other Sum Insured options are also available."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.082,
+            0.865,
+            0.286,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "*This is an optional cover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.067,
+            0.074,
+            0.932,
+            0.281
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.045,
+                0.47,
+                0.067
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Sub-Limits on Specified Diseases*:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.067,
+                0.074,
+                0.932,
+                0.281
+              ],
+              "content": "<table><tr><td>Disease Name</td><td>5 Lacs</td><td>10 Lacs</td></tr><tr><td>Treatment of Cataract</td><td>Up to Rs.40,000</td><td>Up to Rs.40,000</td></tr><tr><td>Treatment of Total Knee Replacement</td><td>Up to Rs.100,000</td><td>Up to Rs.120,000</td></tr><tr><td>Treatment for each and every Ailment / Procedure mentioned below:-i. Cerebrovascular Accident and Cardiovascular Diseasesii. Cancer (Including Chemotherapy / Radiotherapy)iii. Medical Renal Diseases (Including Dialysis)iv. Treatment of Breakage of Long Bones</td><td>Up to Rs.2,00,000</td><td>Up to Rs.2,50,000</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 2,
+              "bbox": [
+                0.081,
+                0.295,
+                0.136,
+                0.308
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note :"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 3,
+              "bbox": [
+                0.081,
+                0.309,
+                0.834,
+                0.324
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "- Amount specified is the total Amount payable for Specific Disease Treatment in a Policy Year."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.081,
+                0.325,
+                0.95,
+                0.34
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "- Total Amount is inclusive of Pre-Hospitalization, Hospitalization expenses and Post Hospitalization expenses."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.064,
+            0.383,
+            0.365,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Annual Health Check-up:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.067,
+            0.433,
+            0.929,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.065,
+                0.407,
+                0.296,
+                0.425
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "List of Medical Tests"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.067,
+                0.433,
+                0.929,
+                0.591
+              ],
+              "content": "<table><tr><td>Complete Blood Count with ESR</td><td>Urine Routine</td><td>Blood Group</td></tr><tr><td>Fasting Blood Sugar</td><td>Lipid Profile</td><td>Kidney Function Test</td></tr><tr><td>ECG</td><td></td><td></td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 9,
+              "bbox": [
+                0.081,
+                0.607,
+                0.136,
+                0.62
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Note :"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 10,
+              "bbox": [
+                0.081,
+                0.621,
+                0.406,
+                0.635
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "- Available as Cashless on Network Labs"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 11,
+              "bbox": [
+                0.081,
+                0.636,
+                0.779,
+                0.651
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "- Available on Advance booking through Customer Mobile Application or Partner Portal"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 13,
+              "bbox": [
+                0.065,
+                0.686,
+                0.271,
+                0.701
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "*This is an optional cover."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.05,
+            0.053,
+            0.152,
+            0.067
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ABOUT US"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.05,
+            0.079,
+            0.383,
+            0.094
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CARE HEALTH INSURANCE LIMITED"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.047,
+            0.104,
+            0.95,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer offering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the effective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.048,
+            0.227,
+            0.948,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.079,
+            0.431,
+            0.289,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.316,
+            0.431,
+            0.534,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.316,
+            0.467,
+            0.515,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.05,
+            0.561,
+            0.351,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.05,
+            0.579,
+            0.639,
+            0.594
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Regd. Office: 5th Floor, 19 Chawla House, Nehru Place, New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.05,
+            0.595,
+            0.692,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.05,
+            0.612,
+            0.363,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.051,
+            0.628,
+            0.314,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.049,
+            0.667,
+            0.78,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer: This is only summary of selective features of product ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.05,
+            0.684,
+            0.935,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.05,
+            0.7,
+            0.84,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Please seek the advice of your insurance advisor if you require any further information or clarification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.05,
+            0.716,
+            0.387,
+            0.731
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.05,
+            0.731,
+            0.701,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CIN:U66000DL2007PLC161503 UAN:26077649 UIN:CHIHLIP22223V012122"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.05,
+            0.765,
+            0.385,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.366,
+            0.819,
+            0.468,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.115,
+            0.851,
+            0.313,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.116,
+            0.888,
+            0.403,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.485,
+            0.846,
+            0.55,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ELF HELP"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.485,
+            0.86,
+            0.77,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.486,
+            0.889,
+            0.705,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.486,
+            0.903,
+            0.74,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 29,
+          "bbox": [
+            0.964,
+            0.908,
+            0.982,
+            0.985
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver: July/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

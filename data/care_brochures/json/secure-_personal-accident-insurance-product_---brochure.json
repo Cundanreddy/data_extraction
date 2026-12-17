@@ -1,0 +1,2348 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "title": "SECURE V4 - PIANO FOLD BASE BROCHURE",
+      "authors": [
+        "Madhur Mangal"
+      ],
+      "created_at": "2026-09-16T12:14:27+05:30",
+      "modified_at": "2026-09-16T12:37:22+05:30",
+      "creator_application": "Adobe Illustrator 30.6 (Windows)",
+      "producer_application": "Adobe PDF library 18.00",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "advanced",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 270,
+          "height_pt": 611
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 272,
+          "height_pt": 625
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 266,
+          "height_pt": 625
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 529,
+          "height_pt": 627
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 278,
+          "height_pt": 617
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 261,
+          "height_pt": 613
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 258,
+          "height_pt": 615
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.056,
+            0.49,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.544,
+            0.056,
+            0.936,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.544,
+            0.097,
+            0.9,
+            0.121
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.102,
+            0.404,
+            0.955,
+            0.5
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "securē R"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.099,
+            0.592,
+            0.893,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comprehensive Personal Accident Cover"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.107,
+            0.057,
+            0.635,
+            0.074
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Some things are beyond our control"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.106,
+            0.085,
+            0.898,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "You work hard to fulfil your responsibilities and give your family the best that life has to o\u001eer. You make plans.... for your children’s aspirations, your spouse’s dreams, your parents’ comfort, and most importantly, your own peace of mind."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.106,
+            0.172,
+            0.898,
+            0.227
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "However, the journey of life is not always smooth and some things cannot be planned for – such as an unfortunate accident, which can impact you physically, emotionally and financially."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.106,
+            0.24,
+            0.898,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "All the planning you may have done cannot prepare you for such an event and the subsequent consequences. A sudden accident can leave you bedridden and result in absence from work, temporarily or permanently. This can in turn a\u001eect your current and future finances by draining your income, ruining the plans you may have had for your loved ones."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.106,
+            0.365,
+            0.898,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "As you can see, when you su\u001eer an accident, life can turn upside down within moments. Not just yours, but your family’s as well."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.107,
+            0.412,
+            0.769,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "That’s why you need for your tomorrow, today!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.106,
+            0.453,
+            0.52,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Stay in control with"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.106,
+            0.482,
+            0.898,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "At Care Health Insurance (CHI), we believe that health and happiness go hand-in-hand. That’s why we bring you – A Personal Accident Cover that directly addresses every concern which can arise as a result of a serious accident."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.106,
+            0.564,
+            0.898,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "is truly comprehensive from a broad range of features, optional benefits, hassle-free procedures and thoughtful services, it ensures that the road to recovery is worry-free, making getting back to good health your priority."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.106,
+            0.649,
+            0.768,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "With us as your health insurer, it’s truly Health Hamesha!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.106,
+            0.689,
+            0.637,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Security & Stability when you need it"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.106,
+            0.718,
+            0.337,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Accidental Death"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.106,
+            0.74,
+            0.898,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pays the nominated family member the sum insured for the tragic loss and provides for financial support to the family."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.106,
+            0.786,
+            0.592,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Permanent Total Disablement (PTD)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.106,
+            0.808,
+            0.898,
+            0.843
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pays between 50 to 100 percent of the sum insured, based on severity of injury and loss due to the accident."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.109,
+            0.853,
+            0.603,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Permanent Partial Disablement (PPD)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.107,
+            0.877,
+            0.9,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pays a pre-defined percentage of the sum insured, based on severity of loss due to the accident. For a detailed list of payout percentages under PTD & PPD, please log on to www.careinsurance.com."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.083,
+            0.058,
+            0.212,
+            0.073
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Fractures"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.081,
+            0.081,
+            0.893,
+            0.133
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the event of a fracture, Care Health will provide you coverage within the range of 30% to 100% of your sum insured in order to help you recover without any hassles."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.083,
+            0.146,
+            0.166,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Burns"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.081,
+            0.169,
+            0.89,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If you su\u001eer from burns due to accident, get coverage of sum insured in the range 10% to 100% depending on the degree of burn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.081,
+            0.205,
+            0.89,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For a detailed list of payout percentages under Fractures & Burns please log on to www.careinsurance.com."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.08,
+            0.238,
+            0.395,
+            0.256
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reconstructive Surgery"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.079,
+            0.263,
+            0.886,
+            0.299
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Coverage for expenses pertaining to a surgery, advised by your medical practitioner in case of an accident."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.08,
+            0.304,
+            0.654,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A more Today & Tomorrow"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.08,
+            0.335,
+            0.295,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Child Education"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.079,
+            0.358,
+            0.888,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the event of an accident resulting in insured’s demise or PTD, we’ll take care of child’s education, ensuring that their future is not compromised."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.08,
+            0.426,
+            0.399,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Major Diagnostics Tests"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.078,
+            0.452,
+            0.886,
+            0.526
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case injuries caused by an accident require you to undertake any diagnostic tests such as CT scan, MRI, etc. as advised by a Medical Practitioner, you can do so without a worry. Tests should be done within 3 months of occurance of injury"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.08,
+            0.539,
+            0.449,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Domestic Road Ambulance"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.078,
+            0.562,
+            0.885,
+            0.597
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If an accident related injury requires emergency medical evacuation, we’ll reimburse the ambulance expenses incurred."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.08,
+            0.606,
+            0.265,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nursing Care"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.078,
+            0.628,
+            0.886,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "With us, you only need to think about the best for yourself and your health. If your injury (PTD or PPD) requires the care of a Qualified Nurse, we will pay for the expenses incurred, if need for the same is prescribed by a medical practitioner."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.08,
+            0.758,
+            0.352,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Optional Covers"
+            },
+            {
+              "type": "text",
+              "content": "**",
+              "styles": [
+                "superscript"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.08,
+            0.784,
+            0.559,
+            0.801
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Accidental Hospitalization Expenses"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.079,
+            0.803,
+            0.9,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In case of hospitalization due to an accident, get comprehensive coverage of expenses ranging from room charges, nursing expenses, intensive care unit charges to surgeon's fee, doctor's fee, anesthesia, blood, oxygen, operation theater charges, etc up to specified amount."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.08,
+            0.883,
+            0.676,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Permanent Total Disablement Improvement"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.079,
+            0.902,
+            0.897,
+            0.953
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pays between 50 to 100 percent of the sum insured, based on severity of injury and loss due to the accident. This amount is over & above the amount received under Permanent Total Disablement."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.08,
+            0.959,
+            0.676,
+            0.973
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Optional Covers are available on payment of additional premium."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.08,
+            0.973,
+            0.836,
+            0.986
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For complete details on Optional Covers, please log on to www.careinsurance.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.036,
+            0.062,
+            0.141,
+            0.078
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mobility Cover"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.035,
+            0.083,
+            0.444,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If an injury causes PTD and requires you to use prosthetic devices like artificial arms, legs or eyes, orthopaedic braces and medical equipment like wheelchairs or hospital beds, we will reimburse the expenses towards these."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.036,
+            0.171,
+            0.14,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disappearance"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.035,
+            0.192,
+            0.444,
+            0.227
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the event that an accident leaves the insured missing (forced landing, stranding, sinking, wrecking of a Common Carrier.) for more"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.54,
+            0.062,
+            0.947,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "than 1 year and the insured’s demise has been reasonably established, we will pay the sum insured to the nominee."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.541,
+            0.11,
+            0.757,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Repatriation of Mortal Remains"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.54,
+            0.131,
+            0.947,
+            0.167
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We will cover the amount required for transportation of mortal remains to the city of residence, in the event of a fatality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.541,
+            0.18,
+            0.645,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Loyalty Benefit"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.54,
+            0.2,
+            0.947,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For each continuous and completed Policy Year, on subsequent renewal, We will enhance the Coverage amount of AD, PTD, PPD pertaining to last Policy Year by flat 5% of the Sum Insured, on a cumulative basis."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 10,
+          "bbox": [
+            0.038,
+            0.277,
+            0.95,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.036,
+                0.254,
+                0.136,
+                0.272
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Plan Options"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 10,
+              "bbox": [
+                0.038,
+                0.277,
+                0.95,
+                0.699
+              ],
+              "content": "<table><tr><td>Plan Detail</td><td>Secure 1</td><td>Secure 2</td><td>Secure 3</td><td>Secure 4</td></tr><tr><td>Sum Insured (in ₹)#</td><td>10 lac</td><td>15/20/25/30 lac</td><td>50/100/200/300 lac</td><td>Above 3 Cr upto 25 Cr</td></tr><tr><td colspan=\"5\">Benefits</td></tr><tr><td>Accidental Death</td><td>100% of Sum Insured</td><td>100 % of Sum Insured</td><td>100 % of Sum Insured</td><td>100% of Sum Insured</td></tr><tr><td>Permanent Total Disablement</td><td>Upto SI, as per table</td><td>Upto SI, as per table</td><td>Upto SI, as per table</td><td>Upto SI, as per table</td></tr><tr><td>Permanent Partial Disablement</td><td>Upto SI, as per table</td><td>Upto SI, as per table</td><td>Upto SI, as per table</td><td>Upto SI, as per table</td></tr><tr><td>Temporary total Disablement**</td><td>Up to ₹5,000 per week, Max 100 Weeks</td><td>Up to ₹10,000 per week, Max 100 Weeks</td><td>Up to ₹20,000 per week, Max 100 Weeks</td><td>No</td></tr><tr><td>Fractures</td><td>Up to ₹ 50,000 as per table</td><td>Up to ₹ 1,00,000 as per table</td><td>Up to ₹ 2,00,000 as per table</td><td>Up to ₹ 3,00,000 as per table</td></tr><tr><td>Child Education</td><td>No</td><td>10% of Sum Insured</td><td>10% of Sum Insured</td><td>10% of Sum Insured</td></tr><tr><td>Major Diagnostics Tests</td><td>No</td><td>Up to ₹ 15,000</td><td>Up to ₹ 25,000</td><td>Up to ₹ 50,000</td></tr><tr><td>Disappearance</td><td>No</td><td>100% of Sum Insured</td><td>100% of Sum Insured</td><td>100% of Sum Insured</td></tr><tr><td>Mobility Cover</td><td>No</td><td>Up to ₹ 15,000</td><td>Up to ₹ 25,000</td><td>Up to ₹ 50,000</td></tr><tr><td>Burns</td><td>No</td><td>Up to ₹ 10,00,000 as per table</td><td>Up to ₹ 20,00,000 as per table</td><td>Up to ₹ 25,00,000 as per table</td></tr><tr><td>Domestic Road Ambulance</td><td>No</td><td>No</td><td>Up to ₹ 5,000</td><td>Up to ₹ 5,000</td></tr><tr><td>Nursing Care</td><td>No</td><td>No</td><td>₹ 1,000 per day, Max upto 15 days per claim</td><td>₹ 1,500 per day, Max upto 15 days per claim</td></tr><tr><td>Reconstructive Surgery</td><td>No</td><td>No</td><td>Up to ₹ 10,00,000</td><td>Up to ₹ 20,00,000</td></tr><tr><td>Repatriation of Mortal Remains</td><td>No</td><td>No</td><td>2% of the Sum Insured or Max ₹ 1,00,000 ; whichever is lower</td><td>2% of the Sum Insured or Max ₹ 1,00,000 ; whichever is lower</td></tr><tr><td>Loyalty Benefit</td><td>Per policy year 5% increase in SI, Max. increase up to 50% of SI</td><td>Per policy year 5% increase in SI, Max. increase up to 50% of SI</td><td>Per policy year 5% increase in SI, Max. increase up to 50% of SI</td><td>Per policy year 5% increase in SI, Max. increase up to 50% of SI</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 11,
+              "bbox": [
+                0.035,
+                0.703,
+                0.904,
+                0.718
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "# Other Plans/Sum Insured are also available. For complete details please refere to prospectus. **This is an optional benefit available on payment of additional premium."
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 12,
+              "bbox": [
+                0.035,
+                0.73,
+                0.442,
+                0.744
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Please note optional benefits are not available under the Secure 4 plan option."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.035,
+            0.762,
+            0.243,
+            0.779
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Temporary Total Disablement"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.035,
+            0.78,
+            0.447,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "When you su\u001eer from an injury that would confine you to the bed for a temporary basis your medical expenses as well your financial concerns will be taken care o\u001e until you make a full recovery."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.035,
+            0.841,
+            0.343,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Permanent Partial Disablement Improvement"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.035,
+            0.859,
+            0.447,
+            0.909
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pays a pre-defined percentage of the sum insured, based on severity of loss due to the accident. This amount is over & above the amount received under Permanent Partial Disablement."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.035,
+            0.917,
+            0.255,
+            0.933
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Common Carrier Mishap Cover"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.035,
+            0.935,
+            0.447,
+            0.987
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Pays additional upto 100% of sum insured benefit in case of accidental death or Permanent Total Disablement due to mounting into or dismounting from or travelling in common carrier like train, flight etc."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 20,
+          "bbox": [
+            0.543,
+            0.78,
+            0.949,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 19,
+              "bbox": [
+                0.542,
+                0.749,
+                0.641,
+                0.767
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Policy Terms"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 20,
+              "bbox": [
+                0.543,
+                0.78,
+                0.949,
+                0.894
+              ],
+              "content": "<table><tr><td>Minimun entry age</td><td colspan=\"2\">91 days</td></tr><tr><td>Maximum entry age</td><td>Child - 24 years</td><td>Adult - 70 years</td></tr><tr><td>Renewal</td><td colspan=\"2\">Lifelong Renewability, The Policy can be renewed under the then prevailing Health Insurance Product or its nearest substitute approved.</td></tr><tr><td>Age of proposer</td><td colspan=\"2\">18 years or above</td></tr><tr><td>Policy Tenure</td><td colspan=\"2\">1, 2, 3 years</td></tr></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 21,
+              "bbox": [
+                0.548,
+                0.895,
+                0.865,
+                0.91
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Acceptance of proposal is subject to underwriting approvals."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.13,
+            0.063,
+            0.437,
+            0.079
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be sure with"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.129,
+            0.094,
+            0.383,
+            0.112
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Longer Policy Term"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.128,
+            0.118,
+            0.9,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The security of your health and resultant happiness should be your prerogative for life. To make the process of renewing your health insurance more convenient, choose a policy with a term of one, two or three years. What’s more! Avail a discount on your premium if you opt for a longer policy term."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.129,
+            0.228,
+            0.405,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Review your decision"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.128,
+            0.251,
+            0.9,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We have your best interests at heart and at the same time recognise that you know your needs best. Hence, after purchasing the policy, if you find it unsuitable, you can cancel and return the policy to us. Our policies come with a free-look period of 30 days from the date of receipt of policy."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.129,
+            0.361,
+            0.405,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Come join in anytime"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.128,
+            0.384,
+            0.898,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Be a part of the Care family and continue to get uninterrupted coverage with no compromises at all. Get quality service and enhanced product features."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.129,
+            0.455,
+            0.526,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "File your claims directly with us"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.128,
+            0.48,
+            0.898,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We believe in the old adage, “The proof of the pudding is in the eating.” So we back up our promise with an enduringly simple claims procedure, which involves just you and us."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "index": 9,
+          "bbox": [
+            0.131,
+            0.543,
+            0.897,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 10,
+              "bbox": [
+                0.131,
+                0.543,
+                0.897,
+                0.616
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• In case of accidental hospitalisation, all you have to do is present the Care Health Card at our network of more than 22100+ cashless healthcare providers pan India. As an alternate, you can also file for re-imbursement of expenses."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 11,
+              "bbox": [
+                0.131,
+                0.626,
+                0.897,
+                0.68
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• In case of all other claims, reimburse your expenses by simply notifying us. Call us directly, send us the specified documents and we’ll process your claim."
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.128,
+            0.694,
+            0.897,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since you interact directly with us, we can be doubly sure that you are satisfied. And when you are satisfied, we feel satisfied too."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.128,
+            0.752,
+            0.897,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We deliver on our promises. We take pride in o\u001eering hassle-free clearance and speedy settlements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.084,
+            0.067,
+            0.411,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "What is not covered?"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "list",
+          "index": 1,
+          "bbox": [
+            0.087,
+            0.098,
+            0.913,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "index": 2,
+              "bbox": [
+                0.087,
+                0.098,
+                0.549,
+                0.115
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Any pre-existing injury or disability;"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 3,
+              "bbox": [
+                0.087,
+                0.117,
+                0.888,
+                0.173
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Any intentional self-inflicted injury, suicide or attempted suicide, sexually transmitted conditions, mental or nervous conditions, insanity, disorder or depression."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 4,
+              "bbox": [
+                0.087,
+                0.177,
+                0.914,
+                0.212
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• The Insured Person flying in an aircraft other than as a fare paying passenger in a Scheduled Airline."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 5,
+              "bbox": [
+                0.087,
+                0.215,
+                0.91,
+                0.31
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "The Insured Person engaging in sporting activities in so far as they involve the training for or participation in competitions of professional sports, unless declared beforehand and agreed by the Company in writing subject to additional premium being received and incorporated accordingly in the Policy."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 6,
+              "bbox": [
+                0.087,
+                0.314,
+                0.844,
+                0.367
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Insured Person serving in any branch of the military, navy or air-force or any branch of armed Forces or any paramilitary forces."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 7,
+              "bbox": [
+                0.087,
+                0.373,
+                0.628,
+                0.388
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Any claim related to Hazardous Activities."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 8,
+              "bbox": [
+                0.087,
+                0.392,
+                0.901,
+                0.447
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Persons whilst working with in underground mines, explosives, press, activities like racing on wheels or horseback, winter sports, canoeing involving white water rapids, any bodily contact sport."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "index": 9,
+              "bbox": [
+                0.087,
+                0.451,
+                0.861,
+                0.485
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "• Claim arising out of mental illness, psychiatric or psychological disorders."
+                }
+              ]
+            }
+          ],
+          "sub_type": "text"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.084,
+            0.495,
+            0.806,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For a detailed set of exclusions, please log on to www.careinsurance.com."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.082,
+            0.533,
+            0.544,
+            0.55
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.081,
+            0.565,
+            0.902,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance is a specialized health insurer o\u001eering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the e\u001eective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.081,
+            0.769,
+            0.9,
+            0.82
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.127,
+            0.069,
+            0.49,
+            0.127
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "carē"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.547,
+            0.068,
+            0.928,
+            0.1
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HEALTH®"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.547,
+            0.106,
+            0.893,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "INSURANCE"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.063,
+            0.213,
+            0.489,
+            0.228
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health Insurance Limited"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.064,
+            0.232,
+            0.299,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Registered Office:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.063,
+            0.251,
+            0.592,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5th Floor, 19 Chawla House, Nehru Place,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.064,
+            0.27,
+            0.302,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "New Delhi-110019"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.063,
+            0.308,
+            0.369,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence Office:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.063,
+            0.326,
+            0.801,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.064,
+            0.345,
+            0.573,
+            0.362
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sector-43, Gurugram-122009 (Haryana)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.064,
+            0.383,
+            0.493,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website: www.careinsurance.com"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.064,
+            0.43,
+            0.215,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Disclaimer:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.062,
+            0.448,
+            0.875,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This is only summary of selective features of product. For more details on risk factors, terms and conditions please read sales brochure carefully before"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.062,
+            0.505,
+            0.861,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "concluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.064,
+            0.543,
+            0.624,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Insurance is a subject matter of solicitation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.063,
+            0.58,
+            0.484,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CIN:U66000DL2007PLC161503"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.064,
+            0.599,
+            0.271,
+            0.614
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UAN:26077646"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.064,
+            0.618,
+            0.453,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UIN:CHIPAIP25046V042425"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.064,
+            0.64,
+            0.606,
+            0.659
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IRDAI Registration Number - 148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.21,
+            0.739,
+            0.786,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 20,
+          "bbox": [
+            0.165,
+            0.769,
+            0.21,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 20,
+              "bbox": [
+                0.165,
+                0.769,
+                0.21,
+                0.788
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.226,
+            0.772,
+            0.449,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quick quote & buy"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 22,
+          "bbox": [
+            0.585,
+            0.769,
+            0.631,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 22,
+              "bbox": [
+                0.585,
+                0.769,
+                0.631,
+                0.788
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.645,
+            0.772,
+            0.834,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Online renewals"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.165,
+            0.795,
+            0.21,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.165,
+                0.795,
+                0.21,
+                0.813
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.226,
+            0.797,
+            0.441,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Customer support"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 26,
+          "bbox": [
+            0.585,
+            0.794,
+            0.631,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 26,
+              "bbox": [
+                0.585,
+                0.794,
+                0.631,
+                0.813
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.645,
+            0.797,
+            0.794,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Claim centre"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 28,
+          "bbox": [
+            0.443,
+            0.855,
+            0.558,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "REACH US @"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 29,
+          "bbox": [
+            0.114,
+            0.875,
+            0.148,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 29,
+              "bbox": [
+                0.114,
+                0.875,
+                0.148,
+                0.89
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.156,
+            0.876,
+            0.382,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "WhatsApp - "
+            },
+            {
+              "type": "text",
+              "content": "8860402452",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 31,
+          "bbox": [
+            0.118,
+            0.901,
+            0.146,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 31,
+              "bbox": [
+                0.118,
+                0.901,
+                0.146,
+                0.921
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.156,
+            0.902,
+            0.485,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Care Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.564,
+            0.872,
+            0.653,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "SELF HELP"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.586,
+            0.883,
+            0.906,
+            0.892
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "www.careinsurance.com/self-help-portal.html"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 35,
+          "bbox": [
+            0.522,
+            0.902,
+            0.566,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 35,
+              "bbox": [
+                0.522,
+                0.902,
+                0.566,
+                0.92
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.579,
+            0.902,
+            0.871,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Submit Your Queries/Requests: www.careinsurance.com/contact-us.html"
+            }
+          ]
+        },
+        {
+          "type": "aside_text",
+          "index": 37,
+          "bbox": [
+            0.96,
+            0.762,
+            0.984,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ver:July/26/AP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
