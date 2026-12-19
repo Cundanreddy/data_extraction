@@ -1,0 +1,523 @@
+{
+  "document_id": "secure",
+  "title": "Secure",
+  "document_type": "insurance_brochure",
+  "source_markdown": "Secure.md",
+  "source_pdf": null,
+  "source_sha256": "53779dafc6bafbb03612fae6924bc59873d76e7d02773122d9852e992779f318",
+  "processed_at_utc": "2026-12-19T04:18:06.641579+00:00",
+  "page_count": null,
+  "page_mapping_status": "not_available_in_mineru_markdown",
+  "normalization_actions": [],
+  "sections": [
+    {
+      "section_id": "section_001",
+      "title": "securē R",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_002",
+      "title": "Comprehensive Personal Accident Cover",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_003",
+      "title": "Some things are beyond our control",
+      "level": 2,
+      "content": "You work hard to fulfil your responsibilities and give your family the best that life has to o er. You make plans.... for your children’s aspirations, your spouse’s dreams, your parents’ comfort, and most importantly, your own peace of mind.\n\nHowever, the journey of life is not always smooth and some things cannot be planned for – such as an unfortunate accident, which can impact you physically, emotionally and financially.\n\nAll the planning you may have done cannot prepare you for such an event and the subsequent consequences. A sudden accident can leave you bedridden and result in absence from work, temporarily or permanently. This can in turn a ect your current and future finances by draining your income, ruining the plans you may have had for your loved ones.\n\nAs you can see, when you su er an accident, life can turn upside down within moments. Not just yours, but your family’s as well.\n\nThat’s why you need for your tomorrow, today!",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_004",
+      "title": "Stay in control with",
+      "level": 2,
+      "content": "At Care Health Insurance (CHI), we believe that health and happiness go hand-in-hand. That’s why we bring you – A Personal Accident Cover that directly addresses every concern which can arise as a result of a serious accident.\n\nis truly comprehensive from a broad range of features, optional benefits, hassle-free procedures and thoughtful services, it ensures that the road to recovery is worry-free, making getting back to good health your priority.\n\nWith us as your health insurer, it’s truly Health Hamesha!",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_005",
+      "title": "Security & Stability when you need it",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_006",
+      "title": "Accidental Death",
+      "level": 2,
+      "content": "Pays the nominated family member the sum insured for the tragic loss and provides for financial support to the family.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_007",
+      "title": "Permanent Total Disablement (PTD)",
+      "level": 2,
+      "content": "Pays between 50 to 100 percent of the sum insured, based on severity of injury and loss due to the accident.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_008",
+      "title": "Permanent Partial Disablement (PPD)",
+      "level": 2,
+      "content": "Pays a pre-defined percentage of the sum insured, based on severity of loss due to the accident. For a detailed list of payout percentages under PTD & PPD, please log on to www.careinsurance.com.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_009",
+      "title": "Fractures",
+      "level": 2,
+      "content": "In the event of a fracture, Care Health will provide you coverage within the range of 30% to 100% of your sum insured in order to help you recover without any hassles.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_010",
+      "title": "Burns",
+      "level": 2,
+      "content": "If you su er from burns due to accident, get coverage of sum insured in the range 10% to 100% depending on the degree of burn.\n\nFor a detailed list of payout percentages under Fractures & Burns please log on to www.careinsurance.com.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_011",
+      "title": "Reconstructive Surgery",
+      "level": 2,
+      "content": "Coverage for expenses pertaining to a surgery, advised by your medical practitioner in case of an accident.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_012",
+      "title": "A more Today & Tomorrow",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_013",
+      "title": "Child Education",
+      "level": 2,
+      "content": "In the event of an accident resulting in insured’s demise or PTD, we’ll take care of child’s education, ensuring that their future is not compromised.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_014",
+      "title": "Major Diagnostics Tests",
+      "level": 2,
+      "content": "In case injuries caused by an accident require you to undertake any diagnostic tests such as CT scan, MRI, etc. as advised by a Medical Practitioner, you can do so without a worry. Tests should be done within 3 months of occurance of injury",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_015",
+      "title": "Domestic Road Ambulance",
+      "level": 2,
+      "content": "If an accident related injury requires emergency medical evacuation, we’ll reimburse the ambulance expenses incurred.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_016",
+      "title": "Nursing Care",
+      "level": 2,
+      "content": "With us, you only need to think about the best for yourself and your health. If your injury (PTD or PPD) requires the care of a Qualified Nurse, we will pay for the expenses incurred, if need for the same is prescribed by a medical practitioner.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_017",
+      "title": "Optional Covers<sup>\\*\\*</sup>",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_018",
+      "title": "Accidental Hospitalization Expenses",
+      "level": 2,
+      "content": "In case of hospitalization due to an accident, get comprehensive coverage of expenses ranging from room charges, nursing expenses, intensive care unit charges to surgeon's fee, doctor's fee, anesthesia, blood, oxygen, operation theater charges, etc up to specified amount.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_019",
+      "title": "Permanent Total Disablement Improvement",
+      "level": 2,
+      "content": "Pays between 50 to 100 percent of the sum insured, based on severity of injury and loss due to the accident. This amount is over & above the amount received under Permanent Total Disablement.\n\nOptional Covers are available on payment of additional premium.\n\nFor complete details on Optional Covers, please log on to www.careinsurance.com",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_020",
+      "title": "Mobility Cover",
+      "level": 2,
+      "content": "If an injury causes PTD and requires you to use prosthetic devices like artificial arms, legs or eyes, orthopaedic braces and medical equipment like wheelchairs or hospital beds, we will reimburse the expenses towards these.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_021",
+      "title": "Disappearance",
+      "level": 2,
+      "content": "In the event that an accident leaves the insured missing (forced landing, stranding, sinking, wrecking of a Common Carrier.) for more than 1 year and the insured’s demise has been reasonably established, we will pay the sum insured to the nominee.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_022",
+      "title": "Repatriation of Mortal Remains",
+      "level": 2,
+      "content": "We will cover the amount required for transportation of mortal remains to the city of residence, in the event of a fatality.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_023",
+      "title": "Loyalty Benefit",
+      "level": 2,
+      "content": "For each continuous and completed Policy Year, on subsequent renewal, We will enhance the Coverage amount of AD, PTD, PPD pertaining to last Policy Year by flat 5% of the Sum Insured, on a cumulative basis.\n\nPlan Options\n\n<!-- TABLE_EXTRACTED_1 -->",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_024",
+      "title": "Other Plans/Sum Insured are also available. For complete details please refere to prospectus. \\*\\*This is an optional benefit available on payment of additional premium.",
+      "level": 1,
+      "content": "Please note optional benefits are not available under the Secure 4 plan option.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_025",
+      "title": "Temporary Total Disablement",
+      "level": 2,
+      "content": "When you su er from an injury that would confine you to the bed for a temporary basis your medical expenses as well your financial concerns will be taken care o  until you make a full recovery.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_026",
+      "title": "Permanent Partial Disablement Improvement",
+      "level": 2,
+      "content": "Pays a pre-defined percentage of the sum insured, based on severity of loss due to the accident. This amount is over & above the amount received under Permanent Partial Disablement.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_027",
+      "title": "Common Carrier Mishap Cover",
+      "level": 2,
+      "content": "Pays additional upto 100% of sum insured benefit in case of accidental death or Permanent Total Disablement due to mounting into or dismounting from or travelling in common carrier like train, flight etc.\n\nPolicy Terms\n\n<!-- TABLE_EXTRACTED_2 -->\n\nAcceptance of proposal is subject to underwriting approvals.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_028",
+      "title": "Be sure with",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_029",
+      "title": "Longer Policy Term",
+      "level": 2,
+      "content": "The security of your health and resultant happiness should be your prerogative for life. To make the process of renewing your health insurance more convenient, choose a policy with a term of one, two or three years. What’s more! Avail a discount on your premium if you opt for a longer policy term.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_030",
+      "title": "Review your decision",
+      "level": 2,
+      "content": "We have your best interests at heart and at the same time recognise that you know your needs best. Hence, after purchasing the policy, if you find it unsuitable, you can cancel and return the policy to us. Our policies come with a free-look period of 30 days from the date of receipt of policy.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_031",
+      "title": "Come join in anytime",
+      "level": 2,
+      "content": "Be a part of the Care family and continue to get uninterrupted coverage with no compromises at all. Get quality service and enhanced product features.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_032",
+      "title": "File your claims directly with us",
+      "level": 2,
+      "content": "We believe in the old adage, “The proof of the pudding is in the eating.” So we back up our promise with an enduringly simple claims procedure, which involves just you and us.\n\n• In case of accidental hospitalisation, all you have to do is present the Care Health Card at our network of more than 22100+ cashless healthcare providers pan India. As an alternate, you can also file for re-imbursement of expenses.\n• In case of all other claims, reimburse your expenses by simply notifying us. Call us directly, send us the specified documents and we’ll process your claim.\n\nSince you interact directly with us, we can be doubly sure that you are satisfied. And when you are satisfied, we feel satisfied too.\n\nWe deliver on our promises. We take pride in o ering hassle-free clearance and speedy settlements.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_033",
+      "title": "What is not covered?",
+      "level": 2,
+      "content": "• Any pre-existing injury or disability;\n• Any intentional self-inflicted injury, suicide or attempted suicide, sexually transmitted conditions, mental or nervous conditions, insanity, disorder or depression.\n• The Insured Person flying in an aircraft other than as a fare paying passenger in a Scheduled Airline.\nThe Insured Person engaging in sporting activities in so far as they involve the training for or participation in competitions of professional sports, unless declared beforehand and agreed by the Company in writing subject to additional premium being received and incorporated accordingly in the Policy.\n• Insured Person serving in any branch of the military, navy or air-force or any branch of armed Forces or any paramilitary forces.\n• Any claim related to Hazardous Activities.\nPersons whilst working with in underground mines, explosives, press, activities like racing on wheels or horseback, winter sports, canoeing involving white water rapids, any bodily contact sport.\n• Claim arising out of mental illness, psychiatric or psychological disorders.\n\nFor a detailed set of exclusions, please log on to www.careinsurance.com.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_034",
+      "title": "Care Health Insurance Limited",
+      "level": 2,
+      "content": "Care Health Insurance is a specialized health insurer o ering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the e ective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services.\n\nCare Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_035",
+      "title": "carē",
+      "level": 1,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_036",
+      "title": "HEALTH®",
+      "level": 1,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_037",
+      "title": "INSURANCE",
+      "level": 1,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_038",
+      "title": "Care Health Insurance Limited",
+      "level": 2,
+      "content": "Registered Office:\n\n5th Floor, 19 Chawla House, Nehru Place,\n\nNew Delhi-110019",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_039",
+      "title": "Correspondence Office:",
+      "level": 2,
+      "content": "Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road,\n\nSector-43, Gurugram-122009 (Haryana)\n\nWebsite: www.careinsurance.com",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_040",
+      "title": "Disclaimer:",
+      "level": 2,
+      "content": "This is only summary of selective features of product. For more details on risk factors, terms and conditions please read sales brochure carefully before\n\nconcluding a sale. Please seek the advice of your insurance advisor if you require any further information or clarification.\n\nInsurance is a subject matter of solicitation.\n\nCIN:U66000DL2007PLC161503\n\nUAN:26077646\n\nUIN:CHIPAIP25046V042425\n\nIRDAI Registration Number - 148",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_041",
+      "title": "www.careinsurance.com",
+      "level": 2,
+      "content": "Quick quote & buy\n\nOnline renewals\n\nCustomer support\n\nClaim centre",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_042",
+      "title": "REACH US @",
+      "level": 2,
+      "content": "WhatsApp - **8860402452**\n\nCare Health - Customer App: https://careinsurance.app.link/3QB1xwRrNPb\n\nSELF HELP\n\nwww.careinsurance.com/self-help-portal.html\n\nSubmit Your Queries/Requests: www.careinsurance.com/contact-us.html",
+      "page_start": null,
+      "page_end": null
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "pipe_table_1",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "Plan Detail",
+          "Secure 1",
+          "Secure 2",
+          "Secure 3",
+          "Secure 4"
+        ],
+        [
+          "Sum Insured (in ₹)#",
+          "10 lac",
+          "15/20/25/30 lac",
+          "50/100/200/300 lac",
+          "Above 3 Cr upto 25 Cr"
+        ],
+        [
+          "Benefits",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Accidental Death",
+          "100% of Sum Insured",
+          "100 % of Sum Insured",
+          "100 % of Sum Insured",
+          "100% of Sum Insured"
+        ],
+        [
+          "Permanent Total Disablement",
+          "Upto SI, as per table",
+          "Upto SI, as per table",
+          "Upto SI, as per table",
+          "Upto SI, as per table"
+        ],
+        [
+          "Permanent Partial Disablement",
+          "Upto SI, as per table",
+          "Upto SI, as per table",
+          "Upto SI, as per table",
+          "Upto SI, as per table"
+        ],
+        [
+          "Temporary total Disablement**",
+          "Up to ₹5,000 per week, Max 100 Weeks",
+          "Up to ₹10,000 per week, Max 100 Weeks",
+          "Up to ₹20,000 per week, Max 100 Weeks",
+          "No"
+        ],
+        [
+          "Fractures",
+          "Up to ₹ 50,000 as per table",
+          "Up to ₹ 1,00,000 as per table",
+          "Up to ₹ 2,00,000 as per table",
+          "Up to ₹ 3,00,000 as per table"
+        ],
+        [
+          "Child Education",
+          "No",
+          "10% of Sum Insured",
+          "10% of Sum Insured",
+          "10% of Sum Insured"
+        ],
+        [
+          "Major Diagnostics Tests",
+          "No",
+          "Up to ₹ 15,000",
+          "Up to ₹ 25,000",
+          "Up to ₹ 50,000"
+        ],
+        [
+          "Disappearance",
+          "No",
+          "100% of Sum Insured",
+          "100% of Sum Insured",
+          "100% of Sum Insured"
+        ],
+        [
+          "Mobility Cover",
+          "No",
+          "Up to ₹ 15,000",
+          "Up to ₹ 25,000",
+          "Up to ₹ 50,000"
+        ],
+        [
+          "Burns",
+          "No",
+          "Up to ₹ 10,00,000 as per table",
+          "Up to ₹ 20,00,000 as per table",
+          "Up to ₹ 25,00,000 as per table"
+        ],
+        [
+          "Domestic Road Ambulance",
+          "No",
+          "No",
+          "Up to ₹ 5,000",
+          "Up to ₹ 5,000"
+        ],
+        [
+          "Nursing Care",
+          "No",
+          "No",
+          "₹ 1,000 per day, Max upto 15 days per claim",
+          "₹ 1,500 per day, Max upto 15 days per claim"
+        ],
+        [
+          "Reconstructive Surgery",
+          "No",
+          "No",
+          "Up to ₹ 10,00,000",
+          "Up to ₹ 20,00,000"
+        ],
+        [
+          "Repatriation of Mortal Remains",
+          "No",
+          "No",
+          "2% of the Sum Insured or Max ₹ 1,00,000 ; whichever is lower",
+          "2% of the Sum Insured or Max ₹ 1,00,000 ; whichever is lower"
+        ],
+        [
+          "Loyalty Benefit",
+          "Per policy year 5% increase in SI, Max. increase up to 50% of SI",
+          "Per policy year 5% increase in SI, Max. increase up to 50% of SI",
+          "Per policy year 5% increase in SI, Max. increase up to 50% of SI",
+          "Per policy year 5% increase in SI, Max. increase up to 50% of SI"
+        ]
+      ],
+      "page": null,
+      "document_id": "secure",
+      "source_file": "Secure.md",
+      "table_index": 1
+    },
+    {
+      "table_id": "pipe_table_2",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "Minimun entry age",
+          "91 days",
+          ""
+        ],
+        [
+          "Maximum entry age",
+          "Child - 24 years",
+          "Adult - 70 years"
+        ],
+        [
+          "Renewal",
+          "Lifelong Renewability, The Policy can be renewed under the then prevailing Health Insurance Product or its nearest substitute approved.",
+          ""
+        ],
+        [
+          "Age of proposer",
+          "18 years or above",
+          ""
+        ],
+        [
+          "Policy Tenure",
+          "1, 2, 3 years",
+          ""
+        ]
+      ],
+      "page": null,
+      "document_id": "secure",
+      "source_file": "Secure.md",
+      "table_index": 2
+    }
+  ]
+}

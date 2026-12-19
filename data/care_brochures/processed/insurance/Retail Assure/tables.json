@@ -1,0 +1,95 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured (in Rs.)*",
+        "5 Lacs, 10 Lacs, 15 Lacs, 20 Lacs,30 Lacs, 50 Lacs, 75 Lacs & 1 Cr."
+      ],
+      [
+        "No. of Critical Illness covered",
+        "20"
+      ],
+      [
+        "Critical Illness, Medical Events and Surgical Procedures",
+        "100 % of Sum Insured"
+      ],
+      [
+        "Personal Accident (Accidental Death & Permanent Total Disablement)",
+        "100 % of Sum Insured"
+      ],
+      [
+        "Child Education Cover",
+        "10% of Additional Sum Insured"
+      ],
+      [
+        "Health Check-up",
+        "Yes"
+      ],
+      [
+        "Second Opinion",
+        "Yes"
+      ]
+    ],
+    "page": null,
+    "document_id": "retail_assure",
+    "source_file": "Retail Assure.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Minimum Entry Age",
+        "18 years"
+      ],
+      [
+        "Maximum Entry Age",
+        "65 years"
+      ],
+      [
+        "Waiting Period",
+        "90 days (except personal accident)"
+      ],
+      [
+        "Grace Period",
+        "30 days from the date of expiry to renew the policy."
+      ],
+      [
+        "Policy Tenure",
+        "1 year / 2 years / 3 years"
+      ]
+    ],
+    "page": null,
+    "document_id": "retail_assure",
+    "source_file": "Retail Assure.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Age / Sum Insured",
+        "Up to 10 Lacs",
+        "Above 10 Lacs"
+      ],
+      [
+        "Up to 45 years",
+        "No",
+        "Yes"
+      ],
+      [
+        "46 years and above",
+        "Yes",
+        "Yes"
+      ]
+    ],
+    "page": null,
+    "document_id": "retail_assure",
+    "source_file": "Retail Assure.md",
+    "table_index": 3
+  }
+]

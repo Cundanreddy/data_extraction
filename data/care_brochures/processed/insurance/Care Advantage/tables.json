@@ -1,0 +1,148 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Entry Age - Minimum",
+        "Individual : 5 yearsFloater : 91 Days with at least 1 InsuredPerson of age 18 years or above"
+      ],
+      [
+        "Entry Age - Maximum",
+        "Lifelong"
+      ],
+      [
+        "Age of Proposer",
+        "18 Years or above"
+      ],
+      [
+        "Policy Term",
+        "1/2/3 Years"
+      ],
+      [
+        "How can You cover Yourself",
+        "Individual/ Floater"
+      ],
+      [
+        "Initial Wait Period",
+        "30 Days"
+      ],
+      [
+        "Named Ailment wait Period",
+        "24 Months"
+      ],
+      [
+        "Pre-Existing DiseaseWait Period",
+        "36 Months"
+      ],
+      [
+        "Pricing Zones",
+        "Zone 1 - Delhi NCR, Surat, Mathura, AligarhZone 2 - TelanganaZone 3 - Mumbai (incl. MMR), IndoreZone 4 - NashikZone 5 - Pune, Bengaluru Urban, Rest of GujaratZone 6 - Howrah, Kolkata, Chennai, Ernakulam,VishakapatnamZone 7 - Rest of India"
+      ],
+      [
+        "",
+        "Note:1. Cities above means adjoining cities also2. Delhi- NCR, Mumbai (MMR), is as defined by Government"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage",
+    "source_file": "Care Advantage.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured*",
+        "₹25 Lacs, ₹50 Lacs and ₹1 Crore"
+      ],
+      [
+        "Room Rent",
+        "No Sub-Limit"
+      ],
+      [
+        "ICU charges",
+        "No Sub-Limit"
+      ],
+      [
+        "In Patient & Day Care Treatment Expenses",
+        "Up to Sum Insured"
+      ],
+      [
+        "Pre Hospitalisation/Post Hospitalisation",
+        "30 days pre hospitalizationand 60 days post hospitalization"
+      ],
+      [
+        "Automatic Recharge",
+        "Yes, once in a Policy Year"
+      ],
+      [
+        "Ambulance Cover",
+        "Up to Sum Insured"
+      ],
+      [
+        "Organ Donor Expenses",
+        "Up to Sum Insured"
+      ],
+      [
+        "No Claim Bonus (NCB)",
+        "10% increase in SI per Policy Year in case of claim-free year;Max up to 50% of SI"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage",
+    "source_file": "Care Advantage.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "No Claims Bonus Super (NCBS)",
+        "50% increase in SI per Policy Year in case of claim free year; Max up to 100% of SI(50% decrease in SI per Policy Year in case a claim has been paid; Such decrease is only in SI accrued as NCBS)"
+      ],
+      [
+        "Air Ambulance Cover",
+        "Up to ₹ 5 Lacs"
+      ],
+      [
+        "Smart Select",
+        "For hospitals covered under Smart Select Network : upto SIFor Other hospitals not part of Smart Select Network: 20% co-payment on all claimsNote : check the list of hospitals covered under smart select on https://www.careinsurance.com/smart-select-network-locator.html"
+      ],
+      [
+        "Reduction in PED Wait Period",
+        "Applicable PED Wait Period of 3 Years, will be reduced to 2 Years"
+      ],
+      [
+        "Annual Health Check-up",
+        "Annual"
+      ],
+      [
+        "Unlimited automatic recharge",
+        "Up to SI and available unlimited times for unrelated or same illness"
+      ],
+      [
+        "Unlimited e-consultations",
+        "Available for consultations with general physicians in our network"
+      ],
+      [
+        "Room Rent Modification",
+        "Single private room category"
+      ],
+      [
+        "Pre-hospitalization medical expenses and post-hospitalization medical expenses",
+        "Pre-hospitalization for 60 days & post-hospitalization for 180 days; Maximum up to SI"
+      ],
+      [
+        "Co-payment**",
+        "20% co-payment per claim"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage",
+    "source_file": "Care Advantage.md",
+    "table_index": 3
+  }
+]

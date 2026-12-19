@@ -1,0 +1,27 @@
+{
+  "document_id": "retail_assure",
+  "source_file": "Retail Assure.md",
+  "source_pdf": null,
+  "summary": {
+    "sections": 30,
+    "tables": 3,
+    "chunks": 21,
+    "normalization_actions": 0,
+    "issues": 1,
+    "pdf_page_count": null
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "code": "page_mapping_unavailable",
+      "message": "No explicit page markers found. Page references are null, not inferred.",
+      "excerpt": ""
+    }
+  ],
+  "review_required": false,
+  "notes": [
+    "This is extraction QA, not a policy interpretation or coverage determination.",
+    "Verify amounts, waiting periods, exclusions, conditions and footnotes against the source PDF.",
+    "Page numbers are not assigned unless MinerU output contains explicit page markers."
+  ]
+}

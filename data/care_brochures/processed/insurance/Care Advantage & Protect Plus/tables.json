@@ -1,0 +1,232 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured - on Annual basis (in ₹)",
+        "25L/ 50L/ 100L",
+        "200L/ 300L/ 600L"
+      ],
+      [
+        "Room rent/ room category",
+        "No sub-limit",
+        "No sub-limit"
+      ],
+      [
+        "ICU charges",
+        "No sub-limit",
+        "No sub-limit"
+      ],
+      [
+        "In-patient care",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "Day care treatment",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "Ambulance cover",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "Organ donor cover",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "No claims bonus (NCB)",
+        "10% increase in SI per policy year in case of claim-free year; max up to 50% of SI (10% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCB)",
+        "10% increase in SI per policy year in case of claim-free year; max up to 50% of SI (10% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCB)"
+      ],
+      [
+        "AYUSH treatment",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "Health services",
+        "Health portal - healthy tips reminder, etc. Discount Connect - discounts on services such as consultations, diagnostics, maternity etc at our network",
+        "Health portal - healthy tips reminder, etc. Discount Connect - discounts on services such as consultations, diagnostics, maternity etc at our network"
+      ],
+      [
+        "Pre-hospitalization medical expenses and post-hospitalization medical expenses",
+        "Pre-hospitalization for 30 days & post-hospitalization for 60 days; Maximum up to SI",
+        "Pre-hospitalization for 30 days & post-hospitalization for 60 days; Maximum up to SI"
+      ],
+      [
+        "Automatic recharge",
+        "Up to SI and available for unrelated or same illness",
+        "Up to SI and available for unrelated or same illness"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage_protect_plus",
+    "source_file": "Care Advantage & Protect Plus.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "No claims bonus super (NCBS)",
+        "50% increase in SI per policy year in case of claim-free year; max up to 100% of SI(50% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCBS)"
+      ],
+      [
+        "Air ambulance cover",
+        "Up to ₹5 lacs"
+      ],
+      [
+        "Smart select",
+        "For listed hospitals: Up to SI;Other hospitals: Up to SI with an additional co-payment of 20% per claim"
+      ],
+      [
+        "Reduction in PED wait period",
+        "Applicable ped wait period of 3 years, will be reduced to 2 years"
+      ],
+      [
+        "Annual health check-up",
+        "Annual"
+      ],
+      [
+        "Room rent modification",
+        "Single private room category"
+      ],
+      [
+        "Unlimited automatic recharge",
+        "Up to SI and available unlimited times for unrelated or same illness"
+      ],
+      [
+        "Unlimited e-consultations",
+        "Available for consultations with general physicians in our network"
+      ],
+      [
+        "Pre-hospitalization medical expenses and post-hospitalization medical expenses",
+        "Pre-hospitalization for 60 days & post-hospitalization for 180 days; Maximum up to SI"
+      ],
+      [
+        "Co-payment**",
+        "20% co-payment per claim"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage_protect_plus",
+    "source_file": "Care Advantage & Protect Plus.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Care Shield Plus^^",
+        "Claim Shield: Covers expenses incurred on non-payable items as per List 1, 2, 3, 4 in Annexure 1 of the Policy T&CsNCB Shield: No loss of No Claim Bonus/ No Claim Bonus Super on renewal in case the claim amount is <25% of Base SIInflation Shield: Increase in policy SI on renewal as per CPI (Consumer Price Index) inflation in the previous policy year"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage_protect_plus",
+    "source_file": "Care Advantage & Protect Plus.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "30 days initial waiting period",
+        "Yes"
+      ],
+      [
+        "24 months specific diseases waiting period",
+        "Yes"
+      ],
+      [
+        "36 months pre-existing diseases waiting period",
+        "Yes"
+      ],
+      [
+        "Pricing zones",
+        "Zone 1 - Delhi NCR, Surat, Mathura, AligarhZone 2 - TelanganaZone 3 - Mumbai (incl. MMR), IndoreZone 4 - NashikZone 5 - Pune, Bengaluru Urban, Rest of GujaratZone 6 - Howrah, Kolkata, Chennai, Ernakulam,VishakapatnamZone 7 - Rest of IndiaNote:1. Cities above means adjoining cities also2. Delhi-NCR, Mumbai (MMR), is as defined by government"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage_protect_plus",
+    "source_file": "Care Advantage & Protect Plus.md",
+    "table_index": 4
+  },
+  {
+    "table_id": "pipe_table_5",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Global coverage#",
+        "Optional",
+        "1. World wide excluding USA, Canada, India"
+      ],
+      [
+        "",
+        "1. World wide excluding India; or 2. World wide excluding USA, Canada, India",
+        "2. Option to opt for world wide excluding India"
+      ],
+      [
+        "Coverage",
+        "Only planned hospitalization is covered",
+        "All planned hospitalization + Emergency hospitalization"
+      ],
+      [
+        "In-patient hospitalization",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "Advance technology methods",
+        "Up to 10% of SI",
+        "Up to SI"
+      ],
+      [
+        "Organ donor cover",
+        "N/A",
+        "Up to SI"
+      ],
+      [
+        "Room rent/ ICU",
+        "No limit",
+        "No limit"
+      ],
+      [
+        "Pre-hospitalization medical Expenses and post-hospitalization Medical expenses",
+        "30 days and 60 days respectively; Covered up to SI",
+        "60 days and 120 days respectively; Covered up to SI"
+      ],
+      [
+        "Local road ambulance",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "Air ambulance",
+        "N/A",
+        "Up to SI"
+      ],
+      [
+        "Repatriation of mortal remains",
+        "N/A",
+        "Upto ₹5 lacs"
+      ],
+      [
+        "Compassionate visit",
+        "N/A",
+        "Up to SI; Min. hospitalization required is 5 days"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_advantage_protect_plus",
+    "source_file": "Care Advantage & Protect Plus.md",
+    "table_index": 5
+  }
+]

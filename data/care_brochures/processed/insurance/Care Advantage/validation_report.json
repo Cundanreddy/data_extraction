@@ -1,0 +1,51 @@
+{
+  "document_id": "care_advantage",
+  "source_file": "Care Advantage.md",
+  "source_pdf": null,
+  "summary": {
+    "sections": 16,
+    "tables": 3,
+    "chunks": 14,
+    "normalization_actions": 1,
+    "issues": 5,
+    "pdf_page_count": null
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "code": "merged_entry_age_cells",
+      "message": "Individual and Floater entry-age values appear fused in extracted text.",
+      "excerpt": "Individual : 5 yearsFloater : 91 Days"
+    },
+    {
+      "severity": "warning",
+      "code": "pricing_zone_compaction",
+      "message": "Pricing-zone values may be concatenated; verify each zone against the PDF.",
+      "excerpt": ""
+    },
+    {
+      "severity": "high",
+      "code": "exclusions_footnote_missing",
+      "message": "Permanent exclusions section lacks the detailed policy-wording disclaimer found in many brochures.",
+      "excerpt": ""
+    },
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_1 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "info",
+      "code": "page_mapping_unavailable",
+      "message": "No explicit page markers found. Page references are null, not inferred.",
+      "excerpt": ""
+    }
+  ],
+  "review_required": true,
+  "notes": [
+    "This is extraction QA, not a policy interpretation or coverage determination.",
+    "Verify amounts, waiting periods, exclusions, conditions and footnotes against the source PDF.",
+    "Page numbers are not assigned unless MinerU output contains explicit page markers."
+  ]
+}

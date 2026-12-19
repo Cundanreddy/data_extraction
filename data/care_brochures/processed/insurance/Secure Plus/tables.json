@@ -1,0 +1,150 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured (in ₹)#",
+        "30 lac",
+        "50/ 100 lac/ 200 lac/ 300 lac",
+        "400 lac/ 500 lac"
+      ],
+      [
+        "Benefits",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Accidental Death",
+        "100 % of Sum Insured",
+        "100 % of Sum Insured",
+        "100 % of Sum Insured"
+      ],
+      [
+        "Permanent Total Disablement",
+        "Upto SI, as per table",
+        "Upto SI, as per table",
+        "Upto SI, as per table"
+      ],
+      [
+        "Permanent Partial Disablement",
+        "Upto SI, as per table",
+        "Upto SI, as per table",
+        "Upto SI, as per table"
+      ],
+      [
+        "Temporary Total Disablement Plus",
+        "Weekly coverage upto 1% of Sum Insured incase of TTD",
+        "Weekly coverage upto 1% of Sum Insured incase of TTD, up to max. ₹50Lac",
+        "Weekly coverage upto 1% of Sum Insured incase of TTD, up to max. ₹50Lac"
+      ],
+      [
+        "Fractures",
+        "Up to ₹1,00,000 as per table",
+        "Up to ₹2,00,000 as per table",
+        "Up to ₹3,00,000 as per table"
+      ],
+      [
+        "Child Education",
+        "10% of Sum Insured",
+        "10% of Sum Insured",
+        "10% of Sum Insured"
+      ],
+      [
+        "Major Diagnostics Tests",
+        "Up to ₹15,000",
+        "Up to ₹25,000",
+        "Up to ₹50,000"
+      ],
+      [
+        "Disappearance",
+        "100% of Sum Insured",
+        "100% of Sum Insured",
+        "100% of Sum Insured"
+      ],
+      [
+        "Mobility Cover",
+        "Up to ₹15,000",
+        "Up to ₹25,000",
+        "Up to ₹50,000"
+      ],
+      [
+        "Burns",
+        "Up to ₹10,00,000 as per table",
+        "Up to ₹20,00,000 as per table",
+        "Up to ₹25,00,000 as per table"
+      ],
+      [
+        "Domestic Road Ambulance",
+        "No",
+        "Up to ₹5,000",
+        "Up to ₹5,000"
+      ],
+      [
+        "Nursing Care",
+        "No",
+        "₹1,000 per day, up to max. 15 days per claim",
+        "₹1,500 per day, up to max. 15 days per claim"
+      ],
+      [
+        "Reconstructive Surgery",
+        "No",
+        "Up to ₹10,00,000",
+        "Up to ₹20,00,000"
+      ],
+      [
+        "Repatriation of Mortal Remains",
+        "No",
+        "2% of the Sum Insured or Max. ₹1,00,000; whichever is lower",
+        "2% of the Sum Insured or Max. ₹1,00,000; whichever is lower"
+      ],
+      [
+        "Accidental Hospitalization",
+        "Upto 3lac",
+        "Upto 5Lac",
+        "Upto 5 Lac"
+      ],
+      [
+        "Loyalty Benefit",
+        "Per policy year 5% increase in SI up to max. 50% of SI",
+        "Per policy year 5% increase in SI up to max. 50% of SI",
+        "Per policy year 5% increase in SI up to max. 50% of SI"
+      ]
+    ],
+    "page": null,
+    "document_id": "secure_plus",
+    "source_file": "Secure Plus.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Minimun entry age",
+        "18 years"
+      ],
+      [
+        "Maximum entry age",
+        "64 years"
+      ],
+      [
+        "Renewal",
+        "Lifelong Renewability, the policy can be renewed under the prevailing Health Insurance product or its nearest substitute approved."
+      ],
+      [
+        "Age of proposer",
+        "18 years or above"
+      ],
+      [
+        "Policy Tenure",
+        "1, 2 or 3 years"
+      ]
+    ],
+    "page": null,
+    "document_id": "secure_plus",
+    "source_file": "Secure Plus.md",
+    "table_index": 2
+  }
+]

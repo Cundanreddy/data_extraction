@@ -1,0 +1,185 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured (SI) – on AnnualBasis (in Rs.)",
+        "5L\\\\ 10L#"
+      ],
+      [
+        "Pre-hospitalization Medical Expenses",
+        "30 Days*"
+      ],
+      [
+        "Post-hospitalization Medical Expenses",
+        "60 Days*"
+      ],
+      [
+        "Room Rent*",
+        "Twin Sharing Room"
+      ],
+      [
+        "ICU Charges*",
+        "Up to 2% of Sum Insured per day"
+      ],
+      [
+        "In Patient Care Treatment",
+        "Up to Sum Insured"
+      ],
+      [
+        "Day Care Treatments",
+        "All Day Care Procedures"
+      ],
+      [
+        "Sub-Limit on Hospitalization Related Expenses*",
+        "Surgeon, Anaesthetist, Medical Practitioner, Consultants, Specialist Fees subject to a maximum up to 25% of the SI per hospitalisation"
+      ],
+      [
+        "Advance Technology Methods*",
+        "Covered as per applicable Sub-Limits on treatments"
+      ],
+      [
+        "Domiciliary Hospitalization",
+        "Covered Up to Sum Insured, if hospitalization exceeds 3 days."
+      ],
+      [
+        "Organ Donor Cover",
+        "Covered Up to Sum Insured"
+      ],
+      [
+        "AYUSH Treatment",
+        "Covered Up to Sum Insured"
+      ],
+      [
+        "Road Ambulance Cover",
+        "Up to 1% of SI or Rs.5000 whichever is lower per hospitalisation"
+      ],
+      [
+        "No Claim Bonus*",
+        "10% of SI for every claim free year, Max up to 50% of SI"
+      ],
+      [
+        "Annual Health Check-up",
+        "Available from Day 1 for All Insured Members"
+      ],
+      [
+        "Unlimited E-Consultations",
+        "Consultations with General Physicians on Mobile Application"
+      ],
+      [
+        "Other Value Added Services",
+        "Discount Connect – Discounts on services at our network"
+      ]
+    ],
+    "page": null,
+    "document_id": "senior_health_advantage",
+    "source_file": "Senior Health Advantage.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Entry Age – Minimum",
+        "60 Years"
+      ],
+      [
+        "Entry Age – Maximum",
+        "No Upper Age Limit"
+      ],
+      [
+        "Exit Age",
+        "Life Long Renewal"
+      ],
+      [
+        "Cover Type",
+        "Individual – Upto 6 Members with Age >=60 Years Floater – 2 Adults"
+      ],
+      [
+        "Tenure Option",
+        "1/2/3 Years"
+      ],
+      [
+        "Relationship Allowed",
+        "Self, Spouse, Dependent Son, Dependent Daughter, Dependent Parents, Dependent Parents-in-law."
+      ],
+      [
+        "Co-Payment*",
+        "50% on all claims made till age 70 Years.Additional 10% co-payment on all Claims made after Age >70."
+      ],
+      [
+        "Initial Wait Period",
+        "30 Days"
+      ],
+      [
+        "Named Ailments Wait Period",
+        "24 Months"
+      ],
+      [
+        "Pre-Existing Disease Wait Period*",
+        "24 Months"
+      ]
+    ],
+    "page": null,
+    "document_id": "senior_health_advantage",
+    "source_file": "Senior Health Advantage.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Disease Name",
+        "5 Lacs",
+        "10 Lacs"
+      ],
+      [
+        "Treatment of Cataract",
+        "Up to Rs.40,000",
+        "Up to Rs.40,000"
+      ],
+      [
+        "Treatment of Total Knee Replacement",
+        "Up to Rs.100,000",
+        "Up to Rs.120,000"
+      ],
+      [
+        "Treatment for each and every Ailment / Procedure mentioned below:-i. Cerebrovascular Accident and Cardiovascular Diseasesii. Cancer (Including Chemotherapy / Radiotherapy)iii. Medical Renal Diseases (Including Dialysis)iv. Treatment of Breakage of Long Bones",
+        "Up to Rs.2,00,000",
+        "Up to Rs.2,50,000"
+      ]
+    ],
+    "page": null,
+    "document_id": "senior_health_advantage",
+    "source_file": "Senior Health Advantage.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Complete Blood Count with ESR",
+        "Urine Routine",
+        "Blood Group"
+      ],
+      [
+        "Fasting Blood Sugar",
+        "Lipid Profile",
+        "Kidney Function Test"
+      ],
+      [
+        "ECG",
+        "",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "senior_health_advantage",
+    "source_file": "Senior Health Advantage.md",
+    "table_index": 4
+  }
+]

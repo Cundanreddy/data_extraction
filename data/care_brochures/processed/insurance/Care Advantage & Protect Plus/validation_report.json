@@ -1,0 +1,39 @@
+{
+  "document_id": "care_advantage_protect_plus",
+  "source_file": "Care Advantage & Protect Plus.md",
+  "source_pdf": null,
+  "summary": {
+    "sections": 13,
+    "tables": 5,
+    "chunks": 9,
+    "normalization_actions": 1,
+    "issues": 3,
+    "pdf_page_count": null
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "pricing_zone_compaction",
+      "message": "Pricing-zone values may be concatenated; verify each zone against the PDF.",
+      "excerpt": ""
+    },
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_5 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "info",
+      "code": "page_mapping_unavailable",
+      "message": "No explicit page markers found. Page references are null, not inferred.",
+      "excerpt": ""
+    }
+  ],
+  "review_required": true,
+  "notes": [
+    "This is extraction QA, not a policy interpretation or coverage determination.",
+    "Verify amounts, waiting periods, exclusions, conditions and footnotes against the source PDF.",
+    "Page numbers are not assigned unless MinerU output contains explicit page markers."
+  ]
+}

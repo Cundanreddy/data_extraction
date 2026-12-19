@@ -6,7 +6,8 @@ Usage:
     python preprocess_documents.py /path/to/mineru_output --output-dir /path/to/processed
 
 The input directory should contain ``markdown/`` and/or ``json/``. Originals
-are left unchanged; cleaned files and a review report are written separately.
+are left unchanged; cleaned files, insurance-analysis artifacts, and a review
+report are written separately.
 """
 
 from __future__ import annotations
@@ -19,6 +20,8 @@ import re
 import sys
 import unicodedata
 from typing import Any
+
+import insurance_pipeline
 
 
 CONTROL_CHARACTERS = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f]")
@@ -561,6 +564,22 @@ def preprocess_directory(input_dir: Path, output_dir: Path) -> list[dict[str, An
             suffix = ".md" if name == "markdown" else ".json"
             destination = output_dir / name / document_path.parent / f"{candidate}{suffix}"
             records.append(_process_file(source, destination, name))
+
+    markdown_root = (output_dir / "markdown").resolve()
+    for record in records:
+        if record["format"] != "markdown" or record["status"] != "ok":
+            continue
+        markdown_path = Path(record["output"])
+        relative_path = markdown_path.relative_to(markdown_root).with_suffix("")
+        insurance_output = output_dir / "insurance" / relative_path
+        insurance_report = insurance_pipeline.process(markdown_path, insurance_output)
+        record["insurance_pipeline"] = {
+            "status": "ok",
+            "output_dir": str(insurance_output),
+            "validation_report": str(insurance_output / "validation_report.json"),
+            "summary": insurance_report["summary"],
+            "review_required": insurance_report["review_required"],
+        }
     return records
 
 
@@ -610,10 +629,14 @@ def main(argv: list[str] | None = None) -> int:
     succeeded = sum(record["status"] == "ok" for record in records)
     failed = len(records) - succeeded
     flagged = sum(bool(record.get("warnings")) for record in records)
+    insurance_records = [
+        record for record in records if record.get("insurance_pipeline", {}).get("status") == "ok"
+    ]
     print(
         f"Finished: {succeeded}/{len(records)} file(s) cleaned; "
         f"{flagged} flagged for review. Output: {output_dir}"
     )
+    print(f"Insurance analysis: {len(insurance_records)} document(s) processed.")
     print(f"Report: {report_path}")
     return 1 if failed else 0
 

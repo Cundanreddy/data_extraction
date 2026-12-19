@@ -1,0 +1,560 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "SL.No.",
+        "Description",
+        "Explore Asia(Plan 1)",
+        "Explore ANZ(Plan 2)",
+        "Explore Africa(Plan 3)",
+        "Explore Europe(Plan 4)",
+        "Explore Canada+(Plan 5)",
+        "Explore Silver(Plan 6)",
+        "Explore Gold(Plan 7)",
+        "Explore Platinum(Plan 8)"
+      ],
+      [
+        "1",
+        "Sum Insured#",
+        "US $ 10K, 25K, 50K, 100K, 250K & 500K",
+        "US $ 25K, 50K & 100K",
+        "US $ 25K, 50K & 100K",
+        "€ 30K, 50K, 100K, 250K & 500K",
+        "US $ 50K & 100K",
+        "US $ 25K, 50K & 100K, 200K",
+        "US $ 50K, 100K, 200K, 250K, 300K & 500K",
+        "US $ 50K, 100K, 250K, 300K, 500K"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "$ 30K, 50K, 100K, 250K & 500K",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "2",
+        "Geographical Scope",
+        "Asia",
+        "Australia & New Zealand",
+        "Africa",
+        "Europe & UK",
+        "Worldwide excluding US",
+        "Worldwide Including US & Canada / Worldwide excluding US & Canada",
+        "",
+        ""
+      ],
+      [
+        "3",
+        "Trip Options",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Single Trip",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "",
+        "Multi-trip (Policy will be on annual basis)",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "4",
+        "Trip Duration (in days) – Single Trip",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Minimum",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "",
+        "Maximum",
+        "365",
+        "365",
+        "365",
+        "365",
+        "365",
+        "365",
+        "365",
+        "365"
+      ],
+      [
+        "5",
+        "Trip Duration (in days) – Multi-trip Maximum Trip Duration",
+        "15or 21 or 30 or 45 or 60 or 90 days",
+        "N.A.",
+        "N.A.",
+        "N.A.",
+        "N.A.",
+        "15or 21 or 30 or 45 or 60 or 90 days",
+        "15or 21 or 30 or 45 or 60 or 90 days",
+        "15or 21 or 30 or 45 or 60 or 90 days"
+      ],
+      [
+        "6",
+        "Entry Age – Single Trip",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Minimum",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years"
+      ],
+      [
+        "",
+        "Maximum",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong"
+      ],
+      [
+        "7",
+        "Entry Age – Multi-trip Minimum",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "",
+        "",
+        "Child: 1 day Adult: 18 Years",
+        "N.A.",
+        "N.A.",
+        "N.A.",
+        "N.A.",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years",
+        "Child: 1 day Adult: 18 Years"
+      ],
+      [
+        "",
+        "Maximum",
+        "Child: 24 Years Adult: Lifelong",
+        "N.A.",
+        "N.A.",
+        "N.A.",
+        "N.A.",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong",
+        "Child: 24 Years Adult: Lifelong"
+      ],
+      [
+        "8",
+        "Family Option* (Available only for Single Trip Policies).",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+      ]
+    ],
+    "page": null,
+    "document_id": "explore",
+    "source_file": "Explore.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Plan Detail",
+        "",
+        "Explore Asia",
+        "Explore Anz",
+        "Explore Africa",
+        "Explore Europe",
+        "Explore Canada+",
+        "Explore Silver",
+        "Explore Gold",
+        "Explore Platinum"
+      ],
+      [
+        "Sub-limits applicable for In-patient Care",
+        "",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "No sub-limits restriction under this plan by default"
+      ],
+      [
+        "Benefit Deductible/ TimeExcess",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Hospitalization Expenses-In-patient Care",
+        "US $ 100 / €75",
+        "✓Up to SI",
+        "✓Up to SI",
+        "✓Up to SI",
+        "✓Up to SI",
+        "✓Up to SI",
+        "✓Up to SI",
+        "✓Up to SI",
+        "✓Up to SI"
+      ],
+      [
+        "Out-patient Treatment",
+        "US $ 100 / €75",
+        "Up to SI",
+        "Up to SI",
+        "Up to SI",
+        "Up to SI",
+        "Up to SI",
+        "Up to SI",
+        "Up to SI",
+        "Up to SI"
+      ],
+      [
+        "Daily Allowance",
+        "2 days",
+        "US $ 25 per day, max 5 consecutive days",
+        "US $ 25 per day, max 5 consecutive days",
+        "US $ 25 per day, max 5 consecutive days",
+        "€/$ 25 per day, max 5 consecutive days",
+        "US $ 25 per day, max 5 consecutive days",
+        "✘",
+        "US $ 25 per day, max 5 consecutive days",
+        "US $ 25 per day, max consecutive 5 days"
+      ],
+      [
+        "Compassionate Visit",
+        "N.A.",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "Up to US $ 5,000"
+      ],
+      [
+        "Return of Minor Child",
+        "N.A.",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "Up to US $ 2,000"
+      ],
+      [
+        "Up-gradation to Business Class",
+        "N.A.",
+        "Up to US $ 1,000",
+        "Up to US $ 1,000",
+        "Up to US $ 1,000",
+        "Up to €/$ 750",
+        "Up to US $ 1,000",
+        "✘",
+        "Up to US $ 1,000",
+        "Up to US $ 1,000"
+      ],
+      [
+        "Dental Treatment",
+        "US $ 100 / €75",
+        "Up to US $ 300",
+        "Up to US $ 300",
+        "Up to US $ 300",
+        "Up to €/$ 300",
+        "Up to US $ 300",
+        "Up to US $ 300",
+        "Up to US $ 400",
+        "Up to US $ 500"
+      ],
+      [
+        "Personal Accident",
+        "N.A.",
+        "US $ 15,000",
+        "US $ 15,000",
+        "US $ 15,000",
+        "€/$ 10,000",
+        "US $ 15,000",
+        "US $ 15,000",
+        "US $ 20,000",
+        "US $ 25,000"
+      ],
+      [
+        "Common Carrier Accidental Death and Disability",
+        "N.A.",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "✘",
+        "US $ 5,000"
+      ],
+      [
+        "Repatriation of Mortal Remains",
+        "N.A.",
+        "Up to US $ 10,000",
+        "Up to US $ 25,000",
+        "Up to US $ 10,000",
+        "Up to €/$ 30,000",
+        "Up to US $ 50,000",
+        "Up to US $ 50,000",
+        "Up to US $ 50,000",
+        "Up to US $ 50,000"
+      ],
+      [
+        "Trip Cancellation",
+        "N.A.",
+        "Up to US $ 1,000",
+        "Up to US $ 1,000",
+        "Up to US $ 1,000",
+        "Up to €/$ 750",
+        "Up to US $ 1,000",
+        "N.A.",
+        "Up to US $ 1,000",
+        "Up to US $ 1,000"
+      ],
+      [
+        "Trip Interruption",
+        "N.A.",
+        "Up to US $ 500",
+        "Up to US $ 500",
+        "Up to US $ 500",
+        "Up to €/$ 300",
+        "Up to US $ 500",
+        "N.A.",
+        "Up to US $ 500",
+        "Up to US $ 500"
+      ],
+      [
+        "Trip Delay",
+        "",
+        "$25 per each set of 4 hours delay; Up to 150 $",
+        "$25 per each set of 4 hours delay; Up to 150 $",
+        "$25 per each set of 4 hours delay; Up to 150 $",
+        "€/$ 20 per each set of 4 hours delay; Up to €/$120",
+        "$25 per each set of 4 hours delay; Up to 150 $",
+        "N.A.",
+        "$25 per each set of 4 hours delay; Up to 150 $",
+        "$25 per each set of 4 hours delay; Up to 150 $"
+      ],
+      [
+        "Loss of Checked-in Baggage",
+        "$50/€30",
+        "Up to US $500",
+        "Up to US $ 500",
+        "Up to US $ 500",
+        "Up to €/$ 300",
+        "Up to US $ 500",
+        "N.A",
+        "Up to US $ 750",
+        "Up to US $ 1000"
+      ],
+      [
+        "Delay of Checked-in Baggage",
+        "12 hours",
+        "US $ 100",
+        "US $ 100",
+        "US $ 100",
+        "€/$ 100",
+        "US $ 100",
+        "N.A.",
+        "US $ 100",
+        "US $ 100"
+      ],
+      [
+        "Loss of Passport and/or International Driving License",
+        "N.A.",
+        "US $ 300; Max. US $ 100 in case of loss of IDL",
+        "US $ 300; Max. US $ 100 in case of loss of IDL",
+        "US $ 300; Max. US $ 100 in case of loss of IDL",
+        "€/$ 200; Max. €/$ 75 in case of loss of IDL",
+        "US $ 300; Max. US $ 100 in case of loss of IDL",
+        "N.A",
+        "US $ 300; Max. US $ 100 in case of loss of IDL",
+        "US $ 300; Max. US $ 100 in case of loss of IDL"
+      ],
+      [
+        "Personal Liability",
+        "US $ 100 / €75",
+        "Up to US $ 100,000",
+        "Up to US $ 100,000",
+        "Up to US $ 100,000",
+        "Up to €/$75,000",
+        "Up to US $ 100,000",
+        "N.A.",
+        "Up to US $ 100,000",
+        "Up to US $ 100,000"
+      ],
+      [
+        "Hijack Distress Allowance",
+        "N.A.",
+        "$100 per day for max. 5 consecutive days",
+        "$100 per day for max. 5 consecutive 5 days",
+        "$100 per day for max. 5 consecutive days",
+        "€/$ 75 per day for max. 5 consecutive days",
+        "$100 per day for max. 5 consecutive days",
+        "N.A.",
+        "$100 per day for max. 5 consecutive days",
+        "$100 per day for max. 5 consecutive days"
+      ],
+      [
+        "Missed Flight Connection",
+        "6 hours",
+        "Up to $300",
+        "Up to $300",
+        "Up to $300",
+        "Up to €/$200",
+        "Up to $300",
+        "N.A.",
+        "Up to $300",
+        "Up to $300"
+      ],
+      [
+        "Automatic Trip Extension",
+        "as applicable under Benefit I",
+        "Up to 7 consecutive days",
+        "Up to 7 consecutive days",
+        "Up to 7 consecutive days",
+        "Up to 7 consecutive days",
+        "Up to 7 consecutive days",
+        "Up to 7 consecutive days",
+        "Up to 7 consecutive days",
+        "Up to 7 consecutive days"
+      ]
+    ],
+    "page": null,
+    "document_id": "explore",
+    "source_file": "Explore.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Medical Expense",
+        "Sub-limit"
+      ],
+      [
+        "Room Rent including boarding and lodging",
+        "1.5% of the Sum Insured subject to a maximum of US $ 2,000 per day / € 1,500 per day"
+      ],
+      [
+        "ICU Charges",
+        "2% of the Sum Insured subject to a maximum of US $ 3,000 per day / € 2,250 per day"
+      ],
+      [
+        "Operation Theatre charges (including Surgeon Charges)",
+        "10% of the Sum Insured subject to a maximum of US $ 20,000 per Claim / € 15,000 per Claim"
+      ],
+      [
+        "Anestesia",
+        "25% of the surgery cost payable"
+      ],
+      [
+        "Ambulance Services",
+        "US $ 500 per Claim / € 375 per Claim"
+      ],
+      [
+        "Diagnostics and Radiology Services",
+        "US $ 1,000 per Claim / € 750 per Claim"
+      ],
+      [
+        "Medical Practitioners visit fees",
+        "US $ 100 per visit / € 75 per visit subject to maximum of 10 visits per Claim"
+      ],
+      [
+        "Miscellaneous Expenses",
+        "US $ 1,000 per Claim / € 750 per Claim"
+      ]
+    ],
+    "page": null,
+    "document_id": "explore",
+    "source_file": "Explore.md",
+    "table_index": 3
+  }
+]

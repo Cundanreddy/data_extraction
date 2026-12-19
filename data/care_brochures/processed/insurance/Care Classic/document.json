@@ -1,0 +1,344 @@
+{
+  "document_id": "care_classic",
+  "title": "Care Classic",
+  "document_type": "insurance_brochure",
+  "source_markdown": "Care Classic.md",
+  "source_pdf": null,
+  "source_sha256": "6400d71d09b1ee68f3be6dca463830c2a5fb991e3b63b1a5b9d6282c266cc153",
+  "processed_at_utc": "2026-12-19T04:18:06.630745+00:00",
+  "page_count": null,
+  "page_mapping_status": "not_available_in_mineru_markdown",
+  "normalization_actions": [],
+  "sections": [
+    {
+      "section_id": "section_001",
+      "title": "Presenting",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_002",
+      "title": "carē classic",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_003",
+      "title": "A Comprehensive Health Insurance plan where your premium is decided basis your city of residence.",
+      "level": 1,
+      "content": "Ambulance Cover\n\nDomiciliary Hospitalisation up to Sum Insured\n\n<details>\n<summary>natural_image</summary>\n\nBlue gear icon with a checkmark inside, no text or symbols present\n</details>\n\nCovers expenses for compassionate travel visit\n\n• All Day Care procedures covered.\n• Unlimited Automatic recharge of Sum Insured.\n• Up to 150% increase in Sum Insured for 6 consecutive claim-free years\\*.\n• Unlimited e-consultation with general physicians.\n• Avail discount on pharmacy & diagnostic tests through our online platform Discount Connect.\n\nPlan Details:\n\n<!-- TABLE_EXTRACTED_1 -->\n\nBase Benefits:\n\n<!-- TABLE_EXTRACTED_2 -->\n\nWait Periods:\n\n<!-- TABLE_EXTRACTED_3 -->\n\nSub-limits:\n\n**Advanced Technology Treatments**\n\n<!-- TABLE_EXTRACTED_4 -->\n\n**Cataract**\n\n<!-- TABLE_EXTRACTED_5 -->\n\nOptional Benefits:\n\n<!-- TABLE_EXTRACTED_6 -->",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_004",
+      "title": "ABOUT US",
+      "level": 2,
+      "content": "Care Health Insurance is a specialized health insurer offering products in the retail segment for Health Insurance, Top-up Coverage, Personal Accident, Maternity, International Travel Insurance and Critical Illness along with Group Health Insurance and Group Personal Accident Insurance for Corporates, Micro Insurance Products for the Rural Market and a Comprehensive Set of Wellness Services. With its operating philosophy being based on the principal tenet of ‘consumer-centricity’, the company has consistently invested in the effective application of technology to deliver excellence in customer servicing, product innovation and value-for-money services.\n\nCare Health Insurance (CHI) was conferred ‘Smart Insurer’and ‘Sales Champion’ awards in the Health Insurance category at the ET Now Insurance Summit & Awards 2025 in December 2025.",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_005",
+      "title": "carē",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_006",
+      "title": "HEALTH",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_007",
+      "title": "INSURANCE",
+      "level": 2,
+      "content": "",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_008",
+      "title": "Care Health Insurance Limited",
+      "level": 2,
+      "content": "Regd. Office: 5th Floor, 19 Chawla House, Nehru Place, New Delhi-110019\n\nCorresp. Office: Vipul Tech Square, Tower C, 3rd Floor, Golf Course Road,\n\nSector-43, Gurugram-122009 (Haryana)\n\nWebsite: www.careinsurance.com\n\nDisclaimer: This is only summary of selective features of product .\n\nFor more details on risk factors, terms and conditions please read sales brochure carefully before concluding a sale.\n\nPlease seek the advice of your insurance advisor if you require any further information or clarification.\n\nInsurance is a subject matter of solicitation.\n\nCIN:U66000DL2007PLC161503 UAN:26077638 UIN:CHIHLIP26048V022526\n\nIRDAI Registration Number - 148",
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "section_id": "section_009",
+      "title": "REACH US @",
+      "level": 2,
+      "content": "WhatsApp - **8860402452**\n\nCare Health - Customer App:\n\nhttps://careinsurance.app.link/3QB1xwRrNPb\n\nSubmit Your Queries/Requests:\n\nwww.careinsurance.com/contact-us.html",
+      "page_start": null,
+      "page_end": null
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "pipe_table_1",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "Sum Insured (SI) – on annual basis (in ₹)",
+          "5L/ 7L/ 10L/ 15L"
+        ],
+        [
+          "Age of Proposer",
+          "18 Years or above"
+        ],
+        [
+          "Entry Age – Minimum",
+          "91 Days with at least 1 member of age18 Years or above"
+        ],
+        [
+          "Entry Age – Maximum",
+          "Adult: 65 YearsChild: 24 Years"
+        ],
+        [
+          "Exit Age",
+          "Adult: LifelongChild: 25 Years"
+        ],
+        [
+          "Cover Type",
+          "Only Family Floater Allowed"
+        ],
+        [
+          "Tenure Options",
+          "1/ 2/ 3 Years"
+        ],
+        [
+          "Room Eligibility",
+          "Single Private A/C Room (SI>=₹5Lac)"
+        ],
+        [
+          "ICU Charges",
+          "No limit (SI>=₹5Lac)"
+        ],
+        [
+          "Zonal Pricing",
+          "Zone 1: Mumbai, Thane, Delhi including Faridabad, Gurgaon, Ghaziabad and Noida, Ahmedabad, Baroda, Surat.Zone 2: Bangalore, Pune, Nasik, Rest of Gujarat.Zone 3: Rest of India."
+        ],
+        [
+          "Who are covered(Relationship with respect to the Proposer)",
+          "Self, Legally married spouse, son, daughter, father, mother, mother-in-law, father-in law."
+        ]
+      ],
+      "page": null,
+      "document_id": "care_classic",
+      "source_file": "Care Classic.md",
+      "table_index": 1
+    },
+    {
+      "table_id": "pipe_table_2",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "In-Patient Care",
+          "Up to SI"
+        ],
+        [
+          "Day Care Treatment",
+          "All Day Care Procedures"
+        ],
+        [
+          "Advance Technology Methods",
+          "Covered, Please refer Advance Technology Methods Table to know sublimits on various treatments"
+        ],
+        [
+          "Pre-Hospitalization Medical Expenses",
+          "Up to SI, Pre-Hospitalization expense cover for 60 days prior to hospitalization"
+        ],
+        [
+          "Post Hospitalization Medical Expenses",
+          "Up to SI, Post-Hospitalization expense cover for 90 days after discharge towards Consultant fees, Diagnostic charges, Medicines and Drugs"
+        ],
+        [
+          "AYUSH Treatment",
+          "Up to SI"
+        ],
+        [
+          "Domiciliary Hospitalization",
+          "Up to SI if domiciliary hospitalization exceeds 3 days"
+        ],
+        [
+          "Organ Donor Cover",
+          "Up to 10% SI"
+        ],
+        [
+          "Ambulance Cover",
+          "Up to ₹1,000 per policy year"
+        ],
+        [
+          "No Claims Bonus (NCB)",
+          "25% Increase in SI for every claim free year upto 150% of SI under the policy. In case of a claim, the NCB accrued will be reduced by same rate"
+        ],
+        [
+          "Second Opinion",
+          "Once per policy year per Insured Person for each major illness/injury"
+        ],
+        [
+          "Unlimited Automatic Recharge",
+          "Available for unlimited times for unrelated or same illness. Unlimited Automatic Recharge benefit not available for Advance Technology Methods"
+        ],
+        [
+          "Unlimited E-Consultations",
+          "Available for Consultations with General Physicians"
+        ],
+        [
+          "Assisted Reproductive Treatment",
+          "Upto 2 Lacs per policy Year for SI>₹5 Lacs3 Years Wait PeriodOnce in every block of 3 Years after completion of wait period"
+        ],
+        [
+          "Compassionate Travel",
+          "Up to ₹5000 per policy Year for SI>=₹5 Lacs"
+        ],
+        [
+          "Other Value Added Services",
+          "Health Portal - Doctor on chat, Healthy tips reminder, etc. Discount Connect - Discounts on services at our network."
+        ]
+      ],
+      "page": null,
+      "document_id": "care_classic",
+      "source_file": "Care Classic.md",
+      "table_index": 2
+    },
+    {
+      "table_id": "pipe_table_3",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "Initial Wait Period(not applicable on accident cases)",
+          "30 Days"
+        ],
+        [
+          "Named Ailment",
+          "24 Months"
+        ],
+        [
+          "Pre-Existing Diseases",
+          "36 Months"
+        ],
+        [
+          "Assisted Reproductive Treatment",
+          "36 Months"
+        ]
+      ],
+      "page": null,
+      "document_id": "care_classic",
+      "source_file": "Care Classic.md",
+      "table_index": 3
+    },
+    {
+      "table_id": "pipe_table_4",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "Treatment/Procedures",
+          "Coverage Amount"
+        ],
+        [
+          "Uterine Artery Embolization and HIFU",
+          "15% of SI"
+        ],
+        [
+          "Balloon Sinuplasty",
+          "5% of SI"
+        ],
+        [
+          "Deep Brain stimulation",
+          "25% of SI"
+        ],
+        [
+          "Oral chemotherapy",
+          "15% of SI"
+        ],
+        [
+          "Immunotherapy - Monoclonal Antibody to be given as injection",
+          "25% of SI"
+        ],
+        [
+          "Intra vitreal injections",
+          "5% of SI"
+        ],
+        [
+          "Robotic surgeries",
+          "25% of SI"
+        ],
+        [
+          "Stereotactic radio surgeries",
+          "25% of SI"
+        ],
+        [
+          "Bronchical Thermoplasty",
+          "Up to SI"
+        ],
+        [
+          "Vaporisation of the prostrate (Green laser treatment or holmium laser treatment)",
+          "Up to SI"
+        ],
+        [
+          "IONM - (Intra Operative Neuro Monitoring)",
+          "Up to SI"
+        ],
+        [
+          "Stem cell therapy",
+          "25% of SI"
+        ]
+      ],
+      "page": null,
+      "document_id": "care_classic",
+      "source_file": "Care Classic.md",
+      "table_index": 4
+    },
+    {
+      "table_id": "pipe_table_5",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "Sum Insured",
+          "Limits per policy year"
+        ],
+        [
+          "₹5 Lakhs",
+          "Up to ₹40,000 per eye, Max ₹60,000 per policy year"
+        ],
+        [
+          "₹7 Lakhs & above",
+          "Up to ₹50,000 per eye, Max ₹75,000 per policy year"
+        ]
+      ],
+      "page": null,
+      "document_id": "care_classic",
+      "source_file": "Care Classic.md",
+      "table_index": 5
+    },
+    {
+      "table_id": "pipe_table_6",
+      "source_format": "markdown",
+      "rows": [
+        [
+          "OPD Care",
+          "Option to choose coverage amount Up to ₹10,000(in Multiple of ₹1,000)Covers Doctor Consultation and Prescribed DiagnosticsNote:For Coverage amount upto ₹5000 - Max. ₹500 per consultation with Maximum of 3 consultations in a Policy Year.For Coverage amount > ₹5000 - Max ₹1000 per Consultation with Maximum of 3 consultations in a Policy Year."
+        ],
+        [
+          "Annual Health Check-Up",
+          "Available"
+        ]
+      ],
+      "page": null,
+      "document_id": "care_classic",
+      "source_file": "Care Classic.md",
+      "table_index": 6
+    }
+  ]
+}

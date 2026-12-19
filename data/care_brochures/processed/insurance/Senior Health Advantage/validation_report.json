@@ -1,0 +1,33 @@
+{
+  "document_id": "senior_health_advantage",
+  "source_file": "Senior Health Advantage.md",
+  "source_pdf": null,
+  "summary": {
+    "sections": 6,
+    "tables": 4,
+    "chunks": 5,
+    "normalization_actions": 0,
+    "issues": 2,
+    "pdf_page_count": null
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_4 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "info",
+      "code": "page_mapping_unavailable",
+      "message": "No explicit page markers found. Page references are null, not inferred.",
+      "excerpt": ""
+    }
+  ],
+  "review_required": true,
+  "notes": [
+    "This is extraction QA, not a policy interpretation or coverage determination.",
+    "Verify amounts, waiting periods, exclusions, conditions and footnotes against the source PDF.",
+    "Page numbers are not assigned unless MinerU output contains explicit page markers."
+  ]
+}

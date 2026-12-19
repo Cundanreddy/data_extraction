@@ -1,0 +1,248 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "SUM INSURED**",
+        "₹3 Lakh",
+        "₹5 Lakh",
+        "₹7 Lakh",
+        "₹10 Lakh"
+      ],
+      [
+        "In-Patient Hospitalization",
+        "Up to Sum Insured",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Room Rent / Room Category",
+        "Up to 1% of SI per day",
+        "Single Private Room",
+        "",
+        ""
+      ],
+      [
+        "ICU Charges",
+        "Up to 2% of SI per day",
+        "No Limit",
+        "",
+        ""
+      ],
+      [
+        "Day Care Treatment",
+        "Up to Sum Insured",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Pre Hospitalization Medical Expenses and Post Hospitalization Medical Expenses",
+        "Pre-hospitalization for 30 days & Post-hospitalization for 60 days; Maximum up to 5% of SI",
+        "",
+        "",
+        ""
+      ],
+      [
+        "AYUSH Treatments",
+        "Up to Sum Insured",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Ambulance Cover",
+        "Up to ₹2,000 per Hospitalization",
+        "",
+        "Up to ₹3,000 per Hospitalization",
+        ""
+      ],
+      [
+        "Domiciliary Hospitalization",
+        "Up to 100% of Sum Insured covered after 3 days",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Automatic Recharge",
+        "100% of original Sum Insured upon exhaustion of SI",
+        "",
+        "",
+        ""
+      ],
+      [
+        "No Claims Bonus",
+        "10% increase in SI per Policy Year in case of claim-free year; Max up to 50% of SI (10% decrease in SI per Policy Year in case a claim has been paid; Such decrease is only in SI accrued as NCB)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Cardiac Health Check-up",
+        "Annually",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Wait Periods",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Initial Waiting Period",
+        "30 days",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Specific Waiting Period",
+        "24 months",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Pre-existing Diseases",
+        "24 months",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Co-payment",
+        "20% Co-payment if the entry age<=70 years30% Co-payment if the entry age>70 years",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Pre-policy Issuance Medical Check up",
+        "None",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Home Care (Optional Cover)",
+        "Up to ₹1,000 per day; Max. 7 days per occurrence & Max. 45 days per policy year per Insured Person; Covered after a deductible of 1 day",
+        "",
+        "Up to ₹2,000 per day; Max. 7 days per occurrence & Max. 45 days per policy year per Insured Person; Covered after a deductible of 1 day",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "care_heart",
+    "source_file": "Care Heart.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Entry Age Minimum",
+        "18 years"
+      ],
+      [
+        "Entry Age Maximum",
+        "No Maximum Age"
+      ],
+      [
+        "Renewable",
+        "Lifelong"
+      ],
+      [
+        "Cover Type",
+        "Individual : Maximum 6 persons in a Policy Floater : 2 Adults (self and spouse)"
+      ],
+      [
+        "Tenure",
+        "1/ 2/ 3 years"
+      ],
+      [
+        "Eligibility Criteria",
+        "Person/either one Person in case of a Floater Policy with 2 Adults, who have been diagnosed with a cardiac ailment/disorder in the past and undergone a Cardiac surgical intervention or procedure for the same."
+      ],
+      [
+        "Who are Covered (Relationship with Respect to the Proposer)",
+        "Individual: Self, legally married Spouse, Son, Daughter, Father, Mother, Brother, Sister, Mother-in-Law, Father-in-Law, Grandmother, Grandfather, Grandson, Granddaughter, Uncle, Aunt, Nephew, Niece, Employee or any other relationship having an insurable interest."
+      ],
+      [
+        "Pricing",
+        "Zone 1 - Delhi NCR, Surat, Mathura, Aligarh; Zone 2 - Telangana, Mumbai (MMR), Ahmedabad, Vadodara, Nashik; Zone 3 - Pune, Indore, Bengaluru Urban, Rest of Gujarat; Zone 4 - Rest of India Note - I. Cities above means adjoining cities also 2. Delhi- NCR, Mumbai (MMR), is as defined by Government"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_heart",
+    "source_file": "Care Heart.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "SUM INSURED**",
+        "₹3 Lakh",
+        "₹5 Lakh",
+        "₹7 Lakh",
+        "₹10 Lakh"
+      ],
+      [
+        "Treatment of Cataract",
+        "Up to ₹20,000 per eye",
+        "Up to ₹30,000 per eye",
+        "",
+        ""
+      ],
+      [
+        "Treatment of Total Knee Replacement",
+        "Up to ₹80,000 per knee",
+        "Up to ₹1,00,000 per knee",
+        "Up to ₹1,20,000 per knee",
+        ""
+      ],
+      [
+        "Treatment for each and every Ailment / Procedure mentioned below:-",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "i. Surgery for treatment of all types of Hernia ii. Hysterectomy iii. Surgeries for Benign Prostate Hypertrophy (BPH) iv. Surgical treatment of stones of renal system",
+        "Up to ₹50,000",
+        "Up to ₹65,000",
+        "Up to ₹80,000",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "care_heart",
+    "source_file": "Care Heart.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "i. Treatment of Cerebrovascular disordersii. Treatments/Surgeries for Canceriii. Treatment of other renal complications and Disordersiv. Treatment for breakage of bones",
+        "Up to ₹200,000",
+        "Up to ₹250,000",
+        "Up to ₹300,000"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_heart",
+    "source_file": "Care Heart.md",
+    "table_index": 4
+  }
+]

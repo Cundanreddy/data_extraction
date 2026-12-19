@@ -1,0 +1,290 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "",
+        "Scenario 1",
+        "Scenario 2",
+        "Scenario 3"
+      ],
+      [
+        "Sum Insured",
+        "600,000",
+        "600,000",
+        "600,000"
+      ],
+      [
+        "Deductible",
+        "200,000",
+        "200,000",
+        "200,000"
+      ],
+      [
+        "Claim Amount 1",
+        "75,000",
+        "75,000",
+        "250,000"
+      ],
+      [
+        "Claim Amount 2",
+        "125,000",
+        "250,000",
+        "400,000"
+      ],
+      [
+        "Claim Amount 3",
+        "100,000",
+        "300,000",
+        "400,000"
+      ],
+      [
+        "Payable Amount 1",
+        "-",
+        "-",
+        "50,000"
+      ],
+      [
+        "Payable Amount 2",
+        "-",
+        "125,000",
+        "400,000"
+      ],
+      [
+        "Payable Amount 3",
+        "100,000",
+        "300,000",
+        "150,000"
+      ]
+    ],
+    "page": null,
+    "document_id": "enhance",
+    "source_file": "Enhance.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Features / Plan(Sum Insured ₹)",
+        "Enhance 1",
+        "Enhance 2",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Deductible",
+        "1 Lac to 10 Lac(multiple of 1 Lac)",
+        "5 Lac",
+        "",
+        "10 Lac",
+        "",
+        "15 Lac",
+        "",
+        "20 Lac",
+        ""
+      ],
+      [
+        "Sum Insured",
+        "1 Lac to 30 Lac(multiple of 1 Lac)",
+        "45 Lac",
+        "55 Lac",
+        "40 Lac",
+        "50 Lac",
+        "35 Lac",
+        "45 Lac",
+        "30 Lac",
+        "40 Lac"
+      ],
+      [
+        "In-patient Care",
+        "Up to Sum Insured",
+        "Up to Sum Insured",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Pre-Hospitalization",
+        "30 Days",
+        "30 Days",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Post-Hospitalization",
+        "60 Days",
+        "60 Days",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Day Care Treatment",
+        "Yes",
+        "Yes",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Room Rent/Category",
+        "Single Private Room with A.C",
+        "Single Private Roomwith A.C., upgradable to next level",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "ICU Charges, Doctor's fee etc",
+        "No Limit",
+        "No Limit",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Organ Donor Cover",
+        "Up to Sum Insured",
+        "Up to Sum Insured",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Health Check-up",
+        "Yes",
+        "Yes",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Enhance Anywhere",
+        "No",
+        "Yes",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Expert Opinion (Add-on Benefit)",
+        "Yes",
+        "Yes",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "enhance",
+    "source_file": "Enhance.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Minimum entry age",
+        "Individual – Adult : 18 years and above, Children: 5 Years to 24 yearsFloater – Adult : 18 years and above, Children: 1 day to 24 years with at least 1 member of age 18 years or above"
+      ],
+      [
+        "Maximum Entry Age",
+        "No age bar"
+      ],
+      [
+        "Renewal lifelong renewability",
+        "The Policy can be renewed under the then prevailing Health Insurance Product or its nearest substitute approved by IRDA."
+      ],
+      [
+        "Renewal premium",
+        "Premium payable on renewal and on subsequent continuation of cover are subject to change with prior approval from IRDA."
+      ],
+      [
+        "Co-payment",
+        "If you enroll at the age of 61 years or more, you will have to pay 20% of the claim amount under the policy. We pay the rest."
+      ],
+      [
+        "Waiting period",
+        "30 days for any illness except injury."
+      ],
+      [
+        "Waiting period (Named ailments)",
+        "Two years of continuous coverage."
+      ],
+      [
+        "Waiting period for pre-existing illnesses",
+        "Three years of continuous coverage."
+      ],
+      [
+        "Change in sum insured",
+        "You can modify your sum insured under the policy only upon renewal."
+      ],
+      [
+        "Grace period",
+        "30 days from the date of expiry to renew the policy."
+      ],
+      [
+        "Underwriting loading",
+        "Based on the assessment of the extra risk on account of medical conditions by the underwriter, the premium shall be loaded accordingly."
+      ],
+      [
+        "Group discount",
+        "5% to 20%, depending upon the group size."
+      ]
+    ],
+    "page": null,
+    "document_id": "enhance",
+    "source_file": "Enhance.md",
+    "table_index": 3
+  }
+]

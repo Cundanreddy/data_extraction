@@ -15,7 +15,21 @@
     "notes_formatted": 0,
     "warnings": [
       "7 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Retail Assure",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Retail Assure/validation_report.json",
+      "summary": {
+        "sections": 30,
+        "tables": 3,
+        "chunks": 21,
+        "normalization_actions": 0,
+        "issues": 1,
+        "pdf_page_count": null
+      },
+      "review_required": false
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/assure---brochure.json",
@@ -49,7 +63,21 @@
     "tables_converted": 1,
     "note_markers_removed": 11,
     "notes_formatted": 5,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care/validation_report.json",
+      "summary": {
+        "sections": 26,
+        "tables": 4,
+        "chunks": 26,
+        "normalization_actions": 1,
+        "issues": 5,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-_health-insurance-product_---brochure.json",
@@ -81,7 +109,21 @@
     "tables_converted": 1,
     "note_markers_removed": 0,
     "notes_formatted": 0,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Advantage",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Advantage/validation_report.json",
+      "summary": {
+        "sections": 16,
+        "tables": 3,
+        "chunks": 14,
+        "normalization_actions": 1,
+        "issues": 5,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-advantage-_health-insurance-product_---brochure.json",
@@ -113,7 +155,21 @@
     "tables_converted": 2,
     "note_markers_removed": 2,
     "notes_formatted": 1,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Advantage & Protect Plus",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Advantage & Protect Plus/validation_report.json",
+      "summary": {
+        "sections": 13,
+        "tables": 5,
+        "chunks": 9,
+        "normalization_actions": 1,
+        "issues": 3,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-advantage-with-add-on-protect-plus-and-care-shield-brochure.json",
@@ -145,7 +201,21 @@
     "tables_converted": 2,
     "note_markers_removed": 0,
     "notes_formatted": 0,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Classic",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Classic/validation_report.json",
+      "summary": {
+        "sections": 9,
+        "tables": 6,
+        "chunks": 4,
+        "normalization_actions": 0,
+        "issues": 2,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-classic---_health-insurance-product_-brochure.json",
@@ -177,7 +247,21 @@
     "tables_converted": 2,
     "note_markers_removed": 7,
     "notes_formatted": 3,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Classic & Protect Plus & Care Shield",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Classic & Protect Plus & Care Shield/validation_report.json",
+      "summary": {
+        "sections": 11,
+        "tables": 9,
+        "chunks": 6,
+        "normalization_actions": 0,
+        "issues": 2,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-classic-with-add-on-protect-plus-and-care-shield-add-on---brochure.json",
@@ -211,7 +295,21 @@
     "notes_formatted": 1,
     "warnings": [
       "1 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Freedom",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Freedom/validation_report.json",
+      "summary": {
+        "sections": 29,
+        "tables": 3,
+        "chunks": 26,
+        "normalization_actions": 1,
+        "issues": 4,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-freedom-_health-insurance-product_---brochure.json",
@@ -247,7 +345,21 @@
     "notes_formatted": 0,
     "warnings": [
       "4 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Heart",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Heart/validation_report.json",
+      "summary": {
+        "sections": 11,
+        "tables": 4,
+        "chunks": 14,
+        "normalization_actions": 0,
+        "issues": 4,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-heart-_health-insurance-product_---brochure.json",
@@ -281,7 +393,21 @@
     "tables_converted": 3,
     "note_markers_removed": 2,
     "notes_formatted": 1,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Plus",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Plus/validation_report.json",
+      "summary": {
+        "sections": 14,
+        "tables": 4,
+        "chunks": 6,
+        "normalization_actions": 0,
+        "issues": 4,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-plus-_health-insurance-product_---brochure.json",
@@ -313,7 +439,21 @@
     "tables_converted": 2,
     "note_markers_removed": 0,
     "notes_formatted": 0,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Supreme",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Care Supreme/validation_report.json",
+      "summary": {
+        "sections": 5,
+        "tables": 4,
+        "chunks": 5,
+        "normalization_actions": 0,
+        "issues": 5,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/care-supreme---brochure.json",
@@ -345,7 +485,21 @@
     "tables_converted": 2,
     "note_markers_removed": 1,
     "notes_formatted": 0,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Enn Ultimate Care",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Enn Ultimate Care/validation_report.json",
+      "summary": {
+        "sections": 16,
+        "tables": 5,
+        "chunks": 13,
+        "normalization_actions": 0,
+        "issues": 3,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/en-ultimate-care---brochure.json",
@@ -379,7 +533,21 @@
     "notes_formatted": 0,
     "warnings": [
       "6 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Enhance",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Enhance/validation_report.json",
+      "summary": {
+        "sections": 23,
+        "tables": 3,
+        "chunks": 21,
+        "normalization_actions": 1,
+        "issues": 3,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/enhance-_top-up-insurance-product_---brochure.json",
@@ -415,7 +583,21 @@
     "notes_formatted": 0,
     "warnings": [
       "2 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Explore",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Explore/validation_report.json",
+      "summary": {
+        "sections": 19,
+        "tables": 3,
+        "chunks": 16,
+        "normalization_actions": 0,
+        "issues": 3,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/explore-_travel-insurance-product_---brochure.json",
@@ -451,7 +633,21 @@
     "notes_formatted": 0,
     "warnings": [
       "9 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Secure",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Secure/validation_report.json",
+      "summary": {
+        "sections": 42,
+        "tables": 2,
+        "chunks": 33,
+        "normalization_actions": 0,
+        "issues": 3,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/secure-_personal-accident-insurance-product_---brochure.json",
@@ -487,7 +683,21 @@
     "notes_formatted": 1,
     "warnings": [
       "9 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Secure Plus",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Secure Plus/validation_report.json",
+      "summary": {
+        "sections": 38,
+        "tables": 2,
+        "chunks": 32,
+        "normalization_actions": 0,
+        "issues": 2,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/secure-plus---brochure.json",
@@ -521,7 +731,21 @@
     "tables_converted": 0,
     "note_markers_removed": 0,
     "notes_formatted": 0,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Senior Health Advantage",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Senior Health Advantage/validation_report.json",
+      "summary": {
+        "sections": 6,
+        "tables": 4,
+        "chunks": 5,
+        "normalization_actions": 0,
+        "issues": 2,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/senior-health-advantage---brochure.json",
@@ -553,7 +777,21 @@
     "tables_converted": 5,
     "note_markers_removed": 0,
     "notes_formatted": 0,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Student Explore",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Student Explore/validation_report.json",
+      "summary": {
+        "sections": 13,
+        "tables": 7,
+        "chunks": 11,
+        "normalization_actions": 0,
+        "issues": 6,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/student-explore-_travel-insurance-product_---brochure.json",
@@ -585,7 +823,21 @@
     "tables_converted": 2,
     "note_markers_removed": 2,
     "notes_formatted": 1,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Student Explore - Health Unlimited",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Student Explore - Health Unlimited/validation_report.json",
+      "summary": {
+        "sections": 12,
+        "tables": 3,
+        "chunks": 9,
+        "normalization_actions": 0,
+        "issues": 3,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/student-explore-health-unlimited---brochure.json",
@@ -619,7 +871,21 @@
     "notes_formatted": 1,
     "warnings": [
       "7 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Super Mediclaim",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Super Mediclaim/validation_report.json",
+      "summary": {
+        "sections": 19,
+        "tables": 4,
+        "chunks": 20,
+        "normalization_actions": 0,
+        "issues": 4,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/super-mediclaim---brochure.json",
@@ -655,7 +921,21 @@
     "notes_formatted": 1,
     "warnings": [
       "6 control character(s) replaced with spaces; review source"
-    ]
+    ],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Supreme Enhance",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Supreme Enhance/validation_report.json",
+      "summary": {
+        "sections": 17,
+        "tables": 3,
+        "chunks": 17,
+        "normalization_actions": 1,
+        "issues": 3,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/supreme-enhance---brochure.json",
@@ -689,7 +969,21 @@
     "tables_converted": 0,
     "note_markers_removed": 13,
     "notes_formatted": 1,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Ultimate Care",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Ultimate Care/validation_report.json",
+      "summary": {
+        "sections": 12,
+        "tables": 5,
+        "chunks": 13,
+        "normalization_actions": 1,
+        "issues": 2,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/ultimate-care---brochure.json",
@@ -721,7 +1015,21 @@
     "tables_converted": 2,
     "note_markers_removed": 2,
     "notes_formatted": 0,
-    "warnings": []
+    "warnings": [],
+    "insurance_pipeline": {
+      "status": "ok",
+      "output_dir": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Ultimate Joy",
+      "validation_report": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/processed/insurance/Ultimate Joy/validation_report.json",
+      "summary": {
+        "sections": 15,
+        "tables": 4,
+        "chunks": 11,
+        "normalization_actions": 1,
+        "issues": 4,
+        "pdf_page_count": null
+      },
+      "review_required": true
+    }
   },
   {
     "source": "/home/user/workspace/projects/CNAI/data_extraction/data/care_brochures/json/ultimate-joy---brochure.json",

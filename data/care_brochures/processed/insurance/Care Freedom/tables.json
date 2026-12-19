@@ -1,0 +1,213 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured - on annual basis (in ₹)",
+        "3 Lacs#",
+        "5 Lacs#",
+        "7 Lacs / 10 Lacs"
+      ],
+      [
+        "Room Rent/Room Category",
+        "Twin Sharing Room subject to a max. of 1% of SI per day",
+        "Twin Sharing Room",
+        "Single Private Room"
+      ],
+      [
+        "ICU Charges",
+        "Upto 2% of SI per day",
+        "No Limit",
+        "No Limit"
+      ],
+      [
+        "Co-payment*",
+        "20% per claim",
+        "20% per claim",
+        "20% per claim"
+      ],
+      [
+        "Treatment of Cataract",
+        "Upto ₹20,000 per eye",
+        "Upto ₹30,000 per eye",
+        "Upto ₹30,000 per eye"
+      ],
+      [
+        "Treatment of Total Knee Replacement",
+        "Upto ₹80,000 per knee",
+        "Upto ₹1,00,000 per knee",
+        "Upto ₹1,20,000 per knee"
+      ],
+      [
+        "Treatment for each Ailment/Procedure mentioned below:-i. Surgery for treatment of all types of Herniaii. Hysterectomyiii. Surgeries for Benign Prostate Hypertrophy (BPH)iv. Surgical treatment of stones of renal system",
+        "Upto ₹50,000",
+        "Upto ₹65,000",
+        "Upto ₹80,000"
+      ],
+      [
+        "Treatment for each Ailment/Procedure mentioned below:-i. Treatment of Cerebrovascular and Cardiovascular disordersii. Treatments/Surgeries for Canceriii. Treatment of other renal complications and Disordersiv. Treatment for breakage of bones",
+        "Upto ₹2,00,000",
+        "Upto ₹2,50,000",
+        "Upto ₹3,00,000"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_freedom",
+    "source_file": "Care Freedom.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "",
+        "Care Freedom Plan 1",
+        "Care Freedom Plan 2"
+      ],
+      [
+        "Minimum Entry age",
+        "Adult: 18 years/ Child: 90 days",
+        "Individual : 46 yearsFloater : Eldest Insured Person - 46 yearsOther Adult: 18 years Child: 90 days"
+      ],
+      [
+        "Maximum Entry Age",
+        "Adult: Lifelong/ Child: 24 years",
+        ""
+      ],
+      [
+        "Age of Proposer",
+        "18 years or above",
+        ""
+      ],
+      [
+        "Cover Type",
+        "Floater/Individual (upto 6 members)",
+        ""
+      ],
+      [
+        "Renewal",
+        "Lifelong Renewal. The policy can be renewed under the then prevailing Health Insurance Product or its nearest substitute approved by IRDAI",
+        ""
+      ],
+      [
+        "Grace Period",
+        "30 days from the policy period end date",
+        ""
+      ],
+      [
+        "Initial Waiting Period",
+        "30 days for any illness",
+        ""
+      ],
+      [
+        "Waiting Period - Named Ailments",
+        "2 years of continued coverage",
+        ""
+      ],
+      [
+        "Waiting Period - Pre Existing Diseases",
+        "2 years of continued coverage",
+        ""
+      ],
+      [
+        "Pricing",
+        "Zone 1 - Delhi NCR, Surat, Mathura, Aligarh;Zone 1A - Telangana, Mumbai (MMR), Ahmedabad, Vadodara, Nashik;Zone 2 - Pune, Indore, Bengaluru Urban, Rest of Gujarat;Zone 3 - Rest of IndiaNote - 1. Cities above means adjoining cities also2. Delhi- NCR, Mumbai (MMR), is as defined by Government",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "care_freedom",
+    "source_file": "Care Freedom.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured - on annual basis (in ₹)",
+        "3 Lacs#",
+        "5 Lacs#",
+        "7 Lacs / 10 Lacs"
+      ],
+      [
+        "In-Patient Care",
+        "Upto Sum Insured",
+        "",
+        ""
+      ],
+      [
+        "Day Care Treatment (for selected ailments)",
+        "Upto Sum Insured",
+        "",
+        ""
+      ],
+      [
+        "Recharge of Sum Insured",
+        "100% of original SI upon exhaustion of SI",
+        "",
+        ""
+      ],
+      [
+        "Annual Health Check-up",
+        "Annually",
+        "",
+        ""
+      ],
+      [
+        "AYUSH Treatment",
+        "Upto Sum Insured",
+        "",
+        ""
+      ],
+      [
+        "Consumable Allowance (Max. 7 days per Hospitalization covered after 3 days)",
+        "₹750 per day",
+        "₹1,000 per day",
+        ""
+      ],
+      [
+        "Companion Benefit (if hospitalisation exceeds 10 days)",
+        "₹10,000",
+        "₹15,000",
+        ""
+      ],
+      [
+        "Pre-hospitalization and Post-hospitalization expenses",
+        "Upto 7.5% of payable Hospitalization expenses",
+        "Upto 10% of payable Hospitalization expenses",
+        ""
+      ],
+      [
+        "Ambulance Cover",
+        "Upto ₹1,000 per Hospitalization",
+        "",
+        ""
+      ],
+      [
+        "Domiciliary Hospitalization",
+        "Upto 10% of Sum Insured covered after 3 days",
+        "",
+        ""
+      ],
+      [
+        "Dialysis Cover",
+        "Upto ₹1,000 per sitting limited to 24 consecutive months",
+        "",
+        ""
+      ],
+      [
+        "Tenure",
+        "1 year/2 years/3 years",
+        "",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "care_freedom",
+    "source_file": "Care Freedom.md",
+    "table_index": 3
+  }
+]

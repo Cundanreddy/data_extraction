@@ -1,0 +1,193 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Plan Name",
+        "Care Plus"
+      ],
+      [
+        "Sum Insured** (SI) - on annual basis (in ₹.)",
+        "3L/ 5L/ 7L/ 10L/ 25L"
+      ],
+      [
+        "Entry age - minimum",
+        "Individual : 5 years (Benefit: Earn & Burn shall be available for member of 18 years or above)Floater : 91 days with at least 1 member of age 18 years or above"
+      ],
+      [
+        "Entry age - maximum",
+        "Adult: Lifelong \\",
+        "Child: 24 years"
+      ],
+      [
+        "Exit age",
+        "Adult: Lifelong \\",
+        "Child: 25 years"
+      ],
+      [
+        "Cover type",
+        "Individual: Maximum up to 6 personsFloater: 1A1C / 1A2C / 1A3C / 1A4C / 2A / 2A1C / 2A2C / 2A3C / 2A4C"
+      ],
+      [
+        "Tenure options",
+        "1/ 2/ 3 years"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_plus",
+    "source_file": "Care Plus.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Hospitalization Expenses",
+        ""
+      ],
+      [
+        "- In-Patient Care",
+        "Up to SI"
+      ],
+      [
+        "- Day Care Treatments",
+        "All Day Care Procedures, up to SI"
+      ],
+      [
+        "- Advance Technology Methods",
+        "Up to SI"
+      ],
+      [
+        "Pre-Hospitalization Medical Expenses and Post-Hospitalization Medical Expenses",
+        "Pre-Hospitalization expense cover for 60 days prior to hospitalization &Post-Hospitalization expense cover for 90 days after discharge; Maximum up to SI"
+      ],
+      [
+        "Ambulance Cover",
+        "Up to ₹2,000 per hospitalization"
+      ],
+      [
+        "Organ Donor Cover",
+        "Up to SI"
+      ],
+      [
+        "Domiciliary Hospitalization",
+        "Up to SI"
+      ],
+      [
+        "Second Opinion",
+        "Once in a policy year (per member)"
+      ],
+      [
+        "Annual Health Check-up",
+        "Available for adult members"
+      ],
+      [
+        "Unlimited Automatic Recharge",
+        "Yes"
+      ],
+      [
+        "AYUSH Treatments",
+        "Up to SI"
+      ],
+      [
+        "Air Ambulance Cover",
+        "Up to SI or maximum of 5 Lacs per policy year, whichever is lower"
+      ],
+      [
+        "No Claim Bonus Protect",
+        "50% increase in SI per policy year in case of claim free year; maximum up to 200% SI50% decrease in SI per policy year in case a claim has been paid; such decrease is only in SI accrued as NCBNo reduction in NCB in subsequent year, if total claim amount <25% of applicable SI in a policy year."
+      ],
+      [
+        "Room rent and ICU eligibility",
+        "1% of SI per day (SI<₹5L), Single Private AC Room (SI=>₹5L)ICU Charges – 2% of SI per day (SI<₹5L), No Limit (SI>=₹5L)"
+      ],
+      [
+        "OPD Coverage",
+        ""
+      ],
+      [
+        "a. Out-patient Consultations",
+        "Up to ₹1,500 (SI=₹5L-₹7L)Up to ₹2,500 (SI=₹10L-₹25L)Limit per consultation is ₹350/-"
+      ],
+      [
+        "b. Out-patient Dental and Ophthalmic Treatments",
+        "Up to ₹1,500 (SI=₹5L-₹7L)Up to ₹2,500 (SI=₹10L-₹25L)"
+      ],
+      [
+        "Personal Accident Cover (AD & PTD)",
+        "Accidental Death – 100% of SIPermanent Total Disablement – up to 100% of SI"
+      ],
+      [
+        "Inflation Shield",
+        "The base policy SI will be increased on cumulative basis at each renewal on the basis of inflation rate in previous year. In case inflation rate of previous year is not available at renewal, then the inflation rate available for penultimate calendar year shall be considered. Inflation rate is calculated by considering average CPI of the calendar year published by National Statistical Office (NSO), Ministry of Statistics and Programme Implementation."
+      ],
+      [
+        "Unlimited E-Consultation",
+        "Available for consultations with general physicians"
+      ],
+      [
+        "Earn and Burn",
+        "Wellness program that allows the customer to Earn and Burn the reward points."
+      ],
+      [
+        "Health Services",
+        "Health Portal- Doctor on chat, healthy tips reminder, Digital locker for medical records, etc.Discount Connect – Discounts on services at our network."
+      ]
+    ],
+    "page": null,
+    "document_id": "care_plus",
+    "source_file": "Care Plus.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Maternity & New Born Cover(Available only under Floater combination of 2A & 2A1C for all Insured Persons of age 18 years or above with a wait period of 24 months)",
+        "₹15000 (SI <=₹5L) \\",
+        "₹25000 (SI >₹5L)Coverage for new born is part of maternitySum Insured"
+      ],
+      [
+        "International Second Opinion",
+        "Once per major illness / Injury per policy year"
+      ],
+      [
+        "Smart Select",
+        "15% discount (Discount will be applicable on base benefit premium and optional Benefit: Maternity and new born cover premium)Note: In case treatment is taken in non smart select network hospital, co payment of 20% per claim will be applicable."
+      ]
+    ],
+    "page": null,
+    "document_id": "care_plus",
+    "source_file": "Care Plus.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Initial Wait Period(not applicable on accident cases)",
+        "30 days"
+      ],
+      [
+        "Named Ailment",
+        "24 months"
+      ],
+      [
+        "Pre-Existing Diseases",
+        "36 months"
+      ],
+      [
+        "Maternity & New Born Cover (if Opted)",
+        "24 months"
+      ]
+    ],
+    "page": null,
+    "document_id": "care_plus",
+    "source_file": "Care Plus.md",
+    "table_index": 4
+  }
+]

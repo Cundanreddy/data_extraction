@@ -1,0 +1,247 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Sum Insured (SI) – on annual basis (in ₹)"
+      ],
+      [
+        "Age of Proposer"
+      ],
+      [
+        "Entry Age – Minimum"
+      ],
+      [
+        "Entry Age – Maximum"
+      ],
+      [
+        "Exit Age"
+      ],
+      [
+        "Cover Type"
+      ],
+      [
+        "Tenure Options"
+      ],
+      [
+        "Pricing"
+      ],
+      [
+        "Who are covered (Relationship with respect to the proposer having Insurable Interest)"
+      ]
+    ],
+    "page": null,
+    "document_id": "ultimate_care",
+    "source_file": "Ultimate Care.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "In-Patient Care"
+      ],
+      [
+        "Day Care Treatment"
+      ],
+      [
+        "Advance Technology Methods"
+      ],
+      [
+        "Pre-Hospitalization Medical Expenses"
+      ],
+      [
+        "Post-Hospitalization Medical Expenses"
+      ],
+      [
+        "AYUSH Treatment"
+      ],
+      [
+        "Domiciliary Hospitalization"
+      ],
+      [
+        "Organ Donor Cover"
+      ],
+      [
+        "Ambulance Cover"
+      ],
+      [
+        "Cumulative Bonus"
+      ],
+      [
+        "Unlimited Automatic Recharge"
+      ],
+      [
+        "Health Services"
+      ],
+      [
+        "Loyalty Boost"
+      ],
+      [
+        "New Born - Wait Period Benefit"
+      ],
+      [
+        "MediVoucher"
+      ],
+      [
+        "Room Rent"
+      ],
+      [
+        "Room Rent Modification"
+      ],
+      [
+        "ICU Cover"
+      ],
+      [
+        "Durable Medical Equipment"
+      ],
+      [
+        "Sub-Limit on Specified Diseases**"
+      ]
+    ],
+    "page": null,
+    "document_id": "ultimate_care",
+    "source_file": "Ultimate Care.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Up to SI"
+      ],
+      [
+        "All day care procedures"
+      ],
+      [
+        "Up to SI"
+      ],
+      [
+        "Up to SI, Pre-hospitalization expenses cover for 60 days prior to hospitalization"
+      ],
+      [
+        "Up to SI, Post-hospitalization expenses cover for 90 days after discharge"
+      ],
+      [
+        "Up to SI"
+      ],
+      [
+        "Up to SI"
+      ],
+      [
+        "Up to SI"
+      ],
+      [
+        "Up to SI"
+      ],
+      [
+        "Any mode of transport such as Road/ Air/ Train/ Boat etc."
+      ],
+      [
+        "50% of Base SI per year irrespective of claim, maximum up to 100%"
+      ],
+      [
+        "Note: Shall not reduce in case of claim"
+      ],
+      [
+        "Available for unlimited times for unrelated or same illness from subsequent claim"
+      ],
+      [
+        "Health Portal - Doctor on chat, Healthy tips reminder, etc."
+      ],
+      [
+        "Discount Connect - Discounts on services such as consultations, diagnostics, maternity etc at our network"
+      ],
+      [
+        "An additional 100% of the SI as bonus - equivalent to the first policy year's sum insured will be added to the policy coverage after 7 consecutive claim-free years, once in a policy lifetime"
+      ],
+      [
+        "Wait Period as per current policy will be applicable to the new born if added within 90 days of birth"
+      ],
+      [
+        "2 pharmacy vouchers of ₹250 each per policy shall be provided on $1^{st}$ renewal with the Company"
+      ],
+      [
+        "Up to SI"
+      ],
+      [
+        "Room category modified to single private room"
+      ],
+      [
+        "Up to SI"
+      ],
+      [
+        "Up to ₹50,000 to procure medical equipment prescribed by a medical practitioner at the time of discharge such as a standard wheelchair, stoma, etc."
+      ],
+      [
+        "Applicable"
+      ]
+    ],
+    "page": null,
+    "document_id": "ultimate_care",
+    "source_file": "Ultimate Care.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "No. of days in a year",
+        "Renewal Discount"
+      ],
+      [
+        "270",
+        "30%"
+      ],
+      [
+        "240",
+        "20%"
+      ],
+      [
+        "180",
+        "15%"
+      ],
+      [
+        "120",
+        "10%"
+      ],
+      [
+        "Less than 120",
+        "0%"
+      ]
+    ],
+    "page": null,
+    "document_id": "ultimate_care",
+    "source_file": "Ultimate Care.md",
+    "table_index": 4
+  },
+  {
+    "table_id": "pipe_table_5",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "1",
+        "Initial waiting period(not applicable on accident cases)",
+        "30 days"
+      ],
+      [
+        "2",
+        "Named ailment waiting period",
+        "24 months"
+      ],
+      [
+        "3",
+        "Pre-existing diseases waiting period",
+        "36 months"
+      ]
+    ],
+    "page": null,
+    "document_id": "ultimate_care",
+    "source_file": "Ultimate Care.md",
+    "table_index": 5
+  }
+]

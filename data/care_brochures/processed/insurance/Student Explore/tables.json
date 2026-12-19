@@ -1,0 +1,760 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Benefit",
+        "Deductible",
+        "Explore Start",
+        "Explore Plus",
+        "Explore Super",
+        "Explore Ultra"
+      ],
+      [
+        "Medical Expenses",
+        "US $ 100",
+        "-",
+        "US $50,000 / US $ 100,000",
+        "US $ 50,000 / US $ 100,000 / US $ 300,000 / US $ 500,000",
+        "US $ 50,000 / US $ 100,000 / US $ 300,000 / US $ 500,000 / US $ 1,000,000"
+      ],
+      [
+        "In-patient Care",
+        "US $ 100",
+        "-",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses"
+      ],
+      [
+        "Pre-Existing Disease Cover in Life Threatening Medical Condition",
+        "US $ 100",
+        "-",
+        "Upto 10% of SI of Medical Expenses",
+        "Upto 10% of SI of Medical Expenses",
+        "Upto 10% of SI of Medical Expenses"
+      ],
+      [
+        "Extended Cover in the Country of Residence",
+        "US $ 100",
+        "-",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses"
+      ],
+      [
+        "Out-patient Care",
+        "US $ 100",
+        "-",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses"
+      ],
+      [
+        "Repatriation of Mortal Remains (Part of Medical Expenses)",
+        "-",
+        "-",
+        "US $ 7,500",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses"
+      ],
+      [
+        "Medical Evacuation (Part of Medical Expenses)",
+        "-",
+        "-",
+        "US $ 7,500",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses"
+      ],
+      [
+        "Dental Expenses",
+        "US $ 50",
+        "-",
+        "US $ 250",
+        "US $ 500",
+        "US $ 750"
+      ],
+      [
+        "Daily Allowance",
+        "3 days",
+        "-",
+        "-",
+        "-",
+        "US $ 50 per day, max 7 days"
+      ],
+      [
+        "Accidental Death",
+        "-",
+        "US $ 30,000",
+        "US $ 15,000",
+        "US $ 30,000",
+        "US $ 30,000"
+      ],
+      [
+        "Permanent Total Disablement",
+        "-",
+        "US $ 30,000",
+        "US $ 15,000",
+        "US $ 30,000",
+        "US $ 30,000"
+      ],
+      [
+        "Permanent Partial Disablement",
+        "-",
+        "US $ 30,000",
+        "US $ 15,000",
+        "US $ 30,000",
+        "US $ 30,000"
+      ],
+      [
+        "Compassionate Visit",
+        "-",
+        "US $ 5,000",
+        "-",
+        "US $ 5,000",
+        "US $ 7,500"
+      ],
+      [
+        "Loss of Checked-in Baggage",
+        "-",
+        "US $ 1,000",
+        "US $ 500",
+        "US $ 1,000",
+        "US $ 2,000"
+      ],
+      [
+        "Delay of Checked-in Baggage",
+        "12 Hours",
+        "US $ 150",
+        "-",
+        "US $ 150",
+        "US $ 150"
+      ],
+      [
+        "Loss of Passport",
+        "US $ 50",
+        "US $ 150",
+        "US $ 150",
+        "US $ 150",
+        "US $ 200"
+      ],
+      [
+        "Loss of International Driving License",
+        "US $ 50",
+        "US $ 100",
+        "-",
+        "US $ 100",
+        "US $ 150"
+      ],
+      [
+        "Personal Liability",
+        "US $ 200",
+        "US $ 100,000",
+        "US $ 100,000",
+        "US $ 100,000",
+        "US $ 100,000"
+      ],
+      [
+        "Study Interruption",
+        "-",
+        "US $ 10,000",
+        "US $ 7,500",
+        "US $ 10,000",
+        "US $ 15,000"
+      ],
+      [
+        "Sponsor Protection",
+        "-",
+        "US $ 15,000",
+        "US $ 10,000",
+        "US $ 15,000",
+        "US $ 15,000"
+      ],
+      [
+        "Bail Bond",
+        "-",
+        "US $ 5,000",
+        "US $ 500",
+        "US $ 5,000",
+        "US $ 5,000"
+      ],
+      [
+        "University Insolvency",
+        "-",
+        "-",
+        "-",
+        "-",
+        "US $ 7,500"
+      ],
+      [
+        "Trip Delay",
+        "12 Hours",
+        "-",
+        "-",
+        "-",
+        "US $ 200"
+      ],
+      [
+        "Loss of Laptop/Tablet",
+        "-",
+        "-",
+        "-",
+        "-",
+        "US $ 250"
+      ],
+      [
+        "Emergency Cash Advance",
+        "-",
+        "-",
+        "-",
+        "-",
+        "US $ 1,000"
+      ],
+      [
+        "Coverage at Home Country",
+        "US $ 100",
+        "-",
+        "Upto 5% of SI of Medical Expenses",
+        "Upto 5% of SI of Medical Expenses",
+        "Upto 5% of SI of Medical Expenses"
+      ],
+      [
+        "Treatment for Mental and Nervous Disorders (Part of Medical Expenses)",
+        "-",
+        "-",
+        "-",
+        "US $ 1,500",
+        "US $ 3,000"
+      ],
+      [
+        "Treatment for Alcoholism and Drug Dependency (Part of Medical Expenses)",
+        "-",
+        "-",
+        "-",
+        "US $ 1,500",
+        "US $ 3,000"
+      ],
+      [
+        "Cancer screening and Mammographic Examination (Part of Medical Expenses)",
+        "-",
+        "-",
+        "-",
+        "US $ 2,000",
+        "US $ 4,000"
+      ]
+    ],
+    "page": null,
+    "document_id": "student_explore",
+    "source_file": "Student Explore.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Benefit",
+        "Deductible",
+        "Explore Start",
+        "Explore Plus",
+        "Explore Super",
+        "Explore Ultra"
+      ],
+      [
+        "Self-inflicted Injury",
+        "US $ 100",
+        "-",
+        "US $ 7,500",
+        "US $ 7,500",
+        "US $ 7,500"
+      ],
+      [
+        "HIV / AIDS Cover",
+        "US $ 100",
+        "-",
+        "US $ 7,500",
+        "US $ 7,500",
+        "US $ 7,500"
+      ],
+      [
+        "Adventure Sports Injury",
+        "US $ 100",
+        "-",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses"
+      ],
+      [
+        "Vision Care (co-payment of 50%)",
+        "US $ 100",
+        "-",
+        "US $ 200",
+        "US $ 200",
+        "US $ 200"
+      ],
+      [
+        "Maternity & New Born Cover (wait period of 10 months. Co-payment of 20%) (max. upto SI of Medical Expenses) New Born Cover restricted to US $ 500",
+        "US $ 100",
+        "-",
+        "US $ 1,000 / US $ 5,000",
+        "US $ 1,000 / US $ 5,000",
+        "US $ 1,000 / US $ 5,000"
+      ],
+      [
+        "Complete Pre-Existing Disease Cover in Life Threatening Medical Condition",
+        "US $ 100",
+        "-",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses",
+        "Upto SI of Medical Expenses"
+      ],
+      [
+        "Special Conditions",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Additional Services",
+        "-",
+        "This is a service feature",
+        "This is a service feature",
+        "This is a service feature",
+        "This is a service feature"
+      ]
+    ],
+    "page": null,
+    "document_id": "student_explore",
+    "source_file": "Student Explore.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Geographical Scope",
+        "Worldwide excluding IndiaWorldwide excluding US, Canada and India (not available under Explore Start)However, coverage is extended to India in case of below benefits :-Benefit 1- ‘Extended Cover in the Country of Residence’Benefit 22 - ‘Coverage At Home Country’"
+      ],
+      [
+        "Policy Duration",
+        "1 month to 36 months (in multiple of 1 month)"
+      ],
+      [
+        "Entry Age",
+        "Minimum 12 years & Maximum 40 years"
+      ],
+      [
+        "Cover Type",
+        "Individual"
+      ]
+    ],
+    "page": null,
+    "document_id": "student_explore",
+    "source_file": "Student Explore.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Policy Term",
+        "Explore Start",
+        "Explore Plus",
+        "",
+        "Explore Super",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "$50,000",
+        "$1,00,000",
+        "$50,000",
+        "$1,00,000",
+        "$3,00,000",
+        "$5,00,000"
+      ],
+      [
+        "1 Month",
+        "₹ 612",
+        "₹ 1,376",
+        "₹ 1,622",
+        "₹ 1,957",
+        "₹ 2,264",
+        "₹ 2,720",
+        "₹ 3,478"
+      ],
+      [
+        "3 Month",
+        "₹ 1,182",
+        "₹ 3,552",
+        "₹ 4,301",
+        "₹ 4,743",
+        "₹ 5,680",
+        "₹ 7,209",
+        "₹ 9,522"
+      ],
+      [
+        "6 Month",
+        "₹ 1,867",
+        "₹ 5,701",
+        "₹ 6,962",
+        "₹ 7,222",
+        "₹ 8,746",
+        "₹ 11,289",
+        "₹ 15,052"
+      ],
+      [
+        "9 Month",
+        "₹ 2,681",
+        "₹ 8,638",
+        "₹ 10,579",
+        "₹ 10,097",
+        "₹ 12,282",
+        "₹ 15,954",
+        "₹ 21,345"
+      ],
+      [
+        "12 Months",
+        "₹ 3,512",
+        "₹ 11,063",
+        "₹ 13,570",
+        "₹ 12,883",
+        "₹ 15,704",
+        "₹ 20,463",
+        "₹ 27,424"
+      ],
+      [
+        "15 Month",
+        "₹ 5,351",
+        "₹ 14,914",
+        "₹ 18,274",
+        "₹ 17,483",
+        "₹ 21,262",
+        "₹ 27,614",
+        "₹ 36,941"
+      ],
+      [
+        "18 Month",
+        "₹ 6,149",
+        "₹ 16,717",
+        "₹ 20,497",
+        "₹ 19,551",
+        "₹ 23,804",
+        "₹ 30,964",
+        "₹ 41,459"
+      ],
+      [
+        "24 Months",
+        "₹ 8,027",
+        "₹ 20,111",
+        "₹ 24,685",
+        "₹ 26,124",
+        "₹ 31,859",
+        "₹ 41,540",
+        "₹ 55,691"
+      ]
+    ],
+    "page": null,
+    "document_id": "student_explore",
+    "source_file": "Student Explore.md",
+    "table_index": 4
+  },
+  {
+    "table_id": "pipe_table_5",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Policy Term",
+        "Explore Start",
+        "Explore Plus",
+        "",
+        "Explore Super",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "$50,000",
+        "$1,00,000",
+        "$50,000",
+        "$1,00,000",
+        "$3,00,000",
+        "$5,00,000"
+      ],
+      [
+        "1 Month",
+        "NA",
+        "₹ 815",
+        "₹ 914",
+        "₹ 1,243",
+        "₹ 1,367",
+        "₹ 1,551",
+        "₹ 1,911"
+      ],
+      [
+        "3 Month",
+        "NA",
+        "₹ 1,876",
+        "₹ 2,180",
+        "₹ 2,629",
+        "₹ 3,008",
+        "₹ 3,699",
+        "₹ 4,797"
+      ],
+      [
+        "6 Month",
+        "NA",
+        "₹ 2,900",
+        "₹ 3,411",
+        "₹ 3,808",
+        "₹ 4,426",
+        "₹ 5,602",
+        "₹ 7,387"
+      ],
+      [
+        "9 Month",
+        "NA",
+        "₹ 4,330",
+        "₹ 5,117",
+        "₹ 5,220",
+        "₹ 6,105",
+        "₹ 7,816",
+        "₹ 10,374"
+      ],
+      [
+        "12 Months",
+        "NA",
+        "₹ 5,506",
+        "₹ 6,521",
+        "₹ 6,593",
+        "₹ 7,735",
+        "₹ 9,962",
+        "₹ 13,265"
+      ],
+      [
+        "15 Month",
+        "NA",
+        "₹ 7,457",
+        "₹ 8,818",
+        "₹ 9,036",
+        "₹ 10,567",
+        "₹ 13,528",
+        "₹ 17,954"
+      ],
+      [
+        "18 Month",
+        "NA",
+        "₹ 8,330",
+        "₹ 9,862",
+        "₹ 10,054",
+        "₹ 11,777",
+        "₹ 15,121",
+        "₹ 20,101"
+      ],
+      [
+        "24 Months",
+        "NA",
+        "₹ 9,973",
+        "₹ 11,826",
+        "₹ 13,334",
+        "₹ 15,657",
+        "₹ 20,191",
+        "₹ 26,906"
+      ]
+    ],
+    "page": null,
+    "document_id": "student_explore",
+    "source_file": "Student Explore.md",
+    "table_index": 5
+  },
+  {
+    "table_id": "pipe_table_6",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Policy Term",
+        "Explore Ultra",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "$50,000",
+        "$1,00,000",
+        "$3,00,000",
+        "$5,00,000",
+        "$10,00,000"
+      ],
+      [
+        "1 Month",
+        "₹ 2,172",
+        "₹ 2,485",
+        "₹ 2,931",
+        "₹ 3,704",
+        "₹ 4,306"
+      ],
+      [
+        "3 Month",
+        "₹ 5,060",
+        "₹ 6,016",
+        "₹ 7,551",
+        "₹ 9,910",
+        "₹ 11,748"
+      ],
+      [
+        "6 Month",
+        "₹ 8,197",
+        "₹ 9,874",
+        "₹ 12,644",
+        "₹ 16,782",
+        "₹ 20,008"
+      ],
+      [
+        "9 Month",
+        "₹ 12,529",
+        "₹ 15,169",
+        "₹ 19,572",
+        "₹ 26,088",
+        "₹ 31,167"
+      ],
+      [
+        "12 Months",
+        "₹ 17,069",
+        "₹ 20,719",
+        "₹ 26,833",
+        "₹ 35,842",
+        "₹ 42,863"
+      ],
+      [
+        "15 Month",
+        "₹ 21,266",
+        "₹ 25,737",
+        "₹ 33,184",
+        "₹ 44,216",
+        "₹ 52,815"
+      ],
+      [
+        "18 Month",
+        "₹ 24,536",
+        "₹ 29,733",
+        "₹ 38,413",
+        "₹ 51,241",
+        "₹ 61,238"
+      ],
+      [
+        "24 Months",
+        "₹ 31,824",
+        "₹ 38,643",
+        "₹ 50,072",
+        "₹ 66,900",
+        "₹ 80,016"
+      ]
+    ],
+    "page": null,
+    "document_id": "student_explore",
+    "source_file": "Student Explore.md",
+    "table_index": 6
+  },
+  {
+    "table_id": "pipe_table_7",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Policy Term",
+        "Explore Ultra",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "$50,000",
+        "$1,00,000",
+        "$3,00,000",
+        "$5,00,000",
+        "$10,00,000"
+      ],
+      [
+        "1 Month",
+        "₹ 1,427",
+        "₹ 1,554",
+        "₹ 1,724",
+        "₹ 2,091",
+        "₹ 2,377"
+      ],
+      [
+        "3 Month",
+        "₹ 2,883",
+        "₹ 3,270",
+        "₹ 3,952",
+        "₹ 5,072",
+        "₹ 5,944"
+      ],
+      [
+        "6 Month",
+        "₹ 4,419",
+        "₹ 5,098",
+        "₹ 6,366",
+        "₹ 8,330",
+        "₹ 9,861"
+      ],
+      [
+        "9 Month",
+        "₹ 6,602",
+        "₹ 7,672",
+        "₹ 9,708",
+        "₹ 12,800",
+        "₹ 15,210"
+      ],
+      [
+        "12 Months",
+        "₹ 8,890",
+        "₹ 10,369",
+        "₹ 13,211",
+        "₹ 17,485",
+        "₹ 20,817"
+      ],
+      [
+        "15 Month",
+        "₹ 11,220",
+        "₹ 13,031",
+        "₹ 16,474",
+        "₹ 21,709",
+        "₹ 25,789"
+      ],
+      [
+        "18 Month",
+        "₹ 12,868",
+        "₹ 14,973",
+        "₹ 18,996",
+        "₹ 25,083",
+        "₹ 29,827"
+      ],
+      [
+        "24 Months",
+        "₹ 16,542",
+        "₹ 19,304",
+        "₹ 24,619",
+        "₹ 32,605",
+        "₹ 38,829"
+      ]
+    ],
+    "page": null,
+    "document_id": "student_explore",
+    "source_file": "Student Explore.md",
+    "table_index": 7
+  }
+]

@@ -161,7 +161,11 @@ class PreprocessDocumentsTests(unittest.TestCase):
             json_source = input_dir / "json" / "nested" / "report.json"
             markdown_source.parent.mkdir(parents=True)
             json_source.parent.mkdir(parents=True)
-            markdown_source.write_text("# Report\n\n\n\nText\u00a0here", encoding="utf-8")
+            markdown_source.write_text(
+                "# Report\n\n\n\nText\u00a0here\n\n"
+                "| Benefit | Limit |\n| --- | --- |\n| Room | Single |\n",
+                encoding="utf-8",
+            )
             json_source.write_text(
                 json.dumps({"pages": [{"text": "A\u00a0B"}]}), encoding="utf-8"
             )
@@ -172,11 +176,30 @@ class PreprocessDocumentsTests(unittest.TestCase):
 
             clean_markdown = input_dir / "processed" / "markdown" / "nested" / "Report.md"
             clean_json = input_dir / "processed" / "json" / "nested" / "Report.json"
+            insurance_dir = input_dir / "processed" / "insurance" / "nested" / "Report"
             self.assertEqual(len(records), 2)
             self.assertIn("# Report\n\nText here", clean_markdown.read_text(encoding="utf-8"))
             self.assertEqual(
                 json.loads(clean_json.read_text(encoding="utf-8")),
                 {"pages": [{"text": "A B"}]},
+            )
+            structured_document = json.loads(
+                (insurance_dir / "document.json").read_text(encoding="utf-8")
+            )
+            self.assertEqual(structured_document["title"], "Report")
+            self.assertEqual(len(structured_document["tables"]), 1)
+            self.assertEqual(
+                structured_document["tables"][0]["rows"][1],
+                ["Room", "Single"],
+            )
+            self.assertTrue((insurance_dir / "chunks.jsonl").is_file())
+            self.assertTrue((insurance_dir / "tables.json").is_file())
+            self.assertTrue((insurance_dir / "validation_report.json").is_file())
+            markdown_record = next(record for record in records if record["format"] == "markdown")
+            self.assertEqual(markdown_record["insurance_pipeline"]["status"], "ok")
+            self.assertEqual(
+                markdown_record["insurance_pipeline"]["summary"]["sections"],
+                len(structured_document["sections"]),
             )
             self.assertEqual(markdown_source.read_bytes(), raw_markdown)
             self.assertEqual(json_source.read_bytes(), raw_json)
@@ -214,6 +237,12 @@ class PreprocessDocumentsTests(unittest.TestCase):
             self.assertTrue((json_dir / "Care Advantage.json").is_file())
             self.assertTrue((markdown_dir / "Care Advantage (2).md").is_file())
             self.assertTrue((json_dir / "Care Advantage (2).json").is_file())
+            self.assertTrue(
+                (input_dir / "processed" / "insurance" / "Care Advantage" / "document.json").is_file()
+            )
+            self.assertTrue(
+                (input_dir / "processed" / "insurance" / "Care Advantage (2)" / "document.json").is_file()
+            )
 
 
 if __name__ == "__main__":

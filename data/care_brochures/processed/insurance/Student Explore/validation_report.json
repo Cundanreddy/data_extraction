@@ -1,0 +1,57 @@
+{
+  "document_id": "student_explore",
+  "source_file": "Student Explore.md",
+  "source_pdf": null,
+  "summary": {
+    "sections": 13,
+    "tables": 7,
+    "chunks": 11,
+    "normalization_actions": 0,
+    "issues": 6,
+    "pdf_page_count": null
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_2 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_4 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_5 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_6 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "warning",
+      "code": "empty_table_cell",
+      "message": "pipe_table_7 contains empty cells.",
+      "excerpt": ""
+    },
+    {
+      "severity": "info",
+      "code": "page_mapping_unavailable",
+      "message": "No explicit page markers found. Page references are null, not inferred.",
+      "excerpt": ""
+    }
+  ],
+  "review_required": true,
+  "notes": [
+    "This is extraction QA, not a policy interpretation or coverage determination.",
+    "Verify amounts, waiting periods, exclusions, conditions and footnotes against the source PDF.",
+    "Page numbers are not assigned unless MinerU output contains explicit page markers."
+  ]
+}

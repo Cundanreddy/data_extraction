@@ -1,0 +1,278 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Entry Age",
+        "5 years to 50 Years on Individual Basis"
+      ],
+      [
+        "Exit Age",
+        "No Exit Age"
+      ],
+      [
+        "Age of Proposer",
+        "18 Years or above"
+      ],
+      [
+        "Cover Type",
+        "Individual : Maximum up to 6 Persons"
+      ],
+      [
+        "Pre-policy Issuance Medical Check-up",
+        "As per Appendix-1"
+      ],
+      [
+        "Tenure",
+        "1/2/3 Years"
+      ],
+      [
+        "Premium Payment Mode*",
+        "Single/Monthly/Quarterly"
+      ],
+      [
+        "How can You Cover Yourself",
+        "Individual basis (maximum up to 6 Persons having same/different Sum Insured)"
+      ]
+    ],
+    "page": null,
+    "document_id": "super_mediclaim",
+    "source_file": "Super Mediclaim.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Who are Covered(Relationship with Respect to the Proposer)",
+        "Individual: Self, legally married Spouse, Son, Daughter, Father, Mother, Brother, Sister, Mother-in-Law, Father-in-Law, Grandmother, Grandfather, Grandson, Granddaughter, Uncle, Aunt, Nephew, Niece, Employee or any other relationship having an insurable interest."
+      ]
+    ],
+    "page": null,
+    "document_id": "super_mediclaim",
+    "source_file": "Super Mediclaim.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "SUM INSURED*",
+        "CRITICAL MEDICCLAIM",
+        "CANCER MEDICCLAIM",
+        "HEART MEDICCLAIM",
+        "OPERATION MEDICCLAIM"
+      ],
+      [
+        "Sum Insured (₹)",
+        "10 Lakh \\",
+        "25 Lakh \\",
+        "50 Lakh \\",
+        "1 Crore \\",
+        "2 Crore",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Covered Conditions (Illnesses/Diseases/Surgeries)",
+        "32 Critical illnesses",
+        "Cancer",
+        "Heart related Critical illnesses",
+        "All surgeries"
+      ],
+      [
+        "In-Patient Hospitalization",
+        "Up to Sum Insured",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Day Care Treatment",
+        "Plan specific, Up to Sum Insured",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Pre Hospitalization & Post-Hospitalization",
+        "30 days/60 days",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Chemotherapy & Radiotherapy Cover",
+        "Up to Sum Insured",
+        "",
+        "Not Applicable",
+        ""
+      ],
+      [
+        "Dialysis Cover",
+        "Up to Sum Insured",
+        "Not Applicable",
+        "",
+        ""
+      ],
+      [
+        "Ambulance Cover",
+        "Up to Rs. 3000 per hospitalization",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Organ Donor Cover",
+        "Up to SI or 15 L whichever is lower",
+        "",
+        "",
+        ""
+      ],
+      [
+        "AYUSH Treatments",
+        "Up to Sum Insured",
+        "",
+        "",
+        "Up to Sum Insured"
+      ],
+      [
+        "Second Opinion",
+        "Once per Covered Condition per Policy Year",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Annual Health Check-up",
+        "Annually from 2nd Policy Year on continuous coverage",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "super_mediclaim",
+    "source_file": "Super Mediclaim.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "SUM INSURED",
+        "CRITICAL MEDICCLAIM",
+        "CANCER MEDICCLAIM",
+        "HEART MEDICCLAIM",
+        "OPERATION MEDICCLAIM"
+      ],
+      [
+        "No Claim Bonus*",
+        "50%/25%/25%-Corresponding increase in SI for 1st, 2nd and 3rd continuous claim-free Policy Years respectively, Maximum up to 100% of SI",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Health Services",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Quick Recovery Counselling",
+        "Up to Rs. 1000/- per session; Maximum 8 per policy year (twice a month)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Doctor On Call",
+        "Available (Telephonic/Online Mode)",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Health Portal",
+        "Value added services through company's website",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Global Coverage",
+        "Up to SI; only for SI >=1Cr (Limited to In-Patient Care and Day Care treatment) with a Co-payment of 10% per Claim",
+        "",
+        "",
+        ""
+      ],
+      [
+        "OPD Expenses",
+        "1% of Sum Insured; Max. up to Rs. 25000/-",
+        "",
+        "",
+        "Not Available"
+      ],
+      [
+        "International Second Opinion#",
+        "Once per Covered Condition per policy year",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Air Ambulance#",
+        "Up to Rs. 5 Lakhs",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Room Rent Eligibility",
+        "Single Pvt. Room / No Limit",
+        "",
+        "",
+        ""
+      ],
+      [
+        "ICU Charges",
+        "No Limit",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Initial Waiting Period",
+        "90 days",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Specific Ailment Waiting Period",
+        "Not Applicable",
+        "",
+        "",
+        "24 Months"
+      ],
+      [
+        "PED Waiting Period",
+        "3 Years",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "page": null,
+    "document_id": "super_mediclaim",
+    "source_file": "Super Mediclaim.md",
+    "table_index": 4
+  }
+]

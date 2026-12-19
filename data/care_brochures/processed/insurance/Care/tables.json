@@ -1,0 +1,271 @@
+[
+  {
+    "table_id": "pipe_table_1",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "",
+        "Year 2",
+        "Year 3",
+        "Year 4",
+        "Year 5",
+        "Year 6"
+      ],
+      [
+        "Sum Insured",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      [
+        "NCB",
+        "0.5",
+        "0.5",
+        "0.5",
+        "0.5",
+        "0.5"
+      ],
+      [
+        "NCB Super",
+        "2.5",
+        "2.5",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "Total Sum Insured",
+        "8",
+        "11",
+        "11.5",
+        "12",
+        "12.5"
+      ]
+    ],
+    "page": null,
+    "document_id": "care",
+    "source_file": "Care.md",
+    "table_index": 1
+  },
+  {
+    "table_id": "pipe_table_2",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Features(Sum Insured Lacs)",
+        "₹5 L, ₹7 L, ₹10 L",
+        "₹15 L, ₹20 L,₹25 L, ₹30 L &₹40 L",
+        "₹50 L, ₹60 L &₹75 L"
+      ],
+      [
+        "Pre- Hospitalisation",
+        "30 days",
+        "30 days",
+        "30 days"
+      ],
+      [
+        "Post- Hospitalisation",
+        "60 days",
+        "60 days",
+        "60 days"
+      ],
+      [
+        "Day Care Treatments",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Room Rents",
+        "Single Private Room",
+        "Single Private Room upgradable to next level#",
+        "Single Private Room upgradable to next level#"
+      ],
+      [
+        "ICU Charges",
+        "No Limit",
+        "No Limit",
+        "No Limit"
+      ],
+      [
+        "Doctor's Fees Etc.",
+        "No Limit",
+        "No Limit",
+        "No Limit"
+      ],
+      [
+        "Global Plus",
+        "Covers planned hospitalization outside India up to the SI, subject to inpatient or day-care treatment diagnosis in India(Available upto ₹20 lakh SI option)",
+        "",
+        "NA"
+      ],
+      [
+        "Unlimited E-consultation",
+        "Available for Consultations with General Physicians and Specialists",
+        "",
+        ""
+      ],
+      [
+        "Wellness Benefit",
+        "Discount on renewal premium based on healthy days achieved. Online fitness coaching from Wellness coaches",
+        "",
+        ""
+      ],
+      [
+        "Ambulance Cover",
+        "Upto SI",
+        "Upto SI",
+        "Upto SI"
+      ],
+      [
+        "Domiciliary Hospitalisation",
+        "Upto 10% of SI",
+        "Upto 10% of SI",
+        "Upto 10% of SI"
+      ],
+      [
+        "Organ Donor Cover",
+        "Upto ₹1,00,000",
+        "Upto ₹2,00,000",
+        "Upto ₹3,00,000"
+      ],
+      [
+        "Annual Health Check-Up",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Second Opinion",
+        "Yes",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "No Claims Bonus",
+        "Upto 150%* of SI",
+        "Upto 150%* of SI",
+        "Upto 150%* of SI"
+      ],
+      [
+        "Recharge Of Sum Insured",
+        "Upto SI (once per policy year)",
+        "Upto SI (once per policy year)",
+        "Upto SI (once per policy year)"
+      ],
+      [
+        "Care Anywhere",
+        "-",
+        "-",
+        "Yes"
+      ],
+      [
+        "Maternity Cover",
+        "-",
+        "-",
+        "Yes"
+      ],
+      [
+        "Ayush Treatment",
+        "Upto SI",
+        "Upto SI",
+        "Upto SI"
+      ]
+    ],
+    "page": null,
+    "document_id": "care",
+    "source_file": "Care.md",
+    "table_index": 2
+  },
+  {
+    "table_id": "pipe_table_3",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Care Shield",
+        "- Coverage of specified 68 Non-Payable Items.- Protection of NCB/NCB Super if claim amount is less than 25% of SI.- Increase in coverage every year as per average CPI index."
+      ],
+      [
+        "NCB Super",
+        "- Upto 50% increase for every claim free year; Max 100% of SI.- Accumulated Amount will decrease on renewal if claim is made in previous year."
+      ],
+      [
+        "Reduction in PED Waiting period",
+        "PED wait period will be reduced to 2 Years."
+      ],
+      [
+        "Everyday Care",
+        "- Cashless facility available at our select network.- Coverage for upto 1% of SI for Doctor Consultation & upto 1% of SI for Prescribed Diagnostics.- 20% co-Payment will apply on all claims irrespective of customer age."
+      ],
+      [
+        "OPD Care",
+        "- Option to choose ₹5000 to ₹50,000 coverage.- Covers expenses on Doctor Consultation, Prescribed diagnostics & Prescribed Pharmacy- Dental Treatment, OTC Products, Medical devices, food supplements, Vitamins etc. are not covered."
+      ],
+      [
+        "Co-Payment",
+        "- Option to get discount on premium by opting for 20% co-payment.- This option is available at age>=61 Years."
+      ],
+      [
+        "Air Ambulance",
+        "- Up to ₹5L Coverage for expenses incurred on Air Ambulance."
+      ],
+      [
+        "Unlimited Automatic Recharge",
+        "- Unlimited recharge of SI to cover multiple Hospitalization.- Up to SI (unlimited times) in a Policy Year. Available for same person same illness."
+      ]
+    ],
+    "page": null,
+    "document_id": "care",
+    "source_file": "Care.md",
+    "table_index": 3
+  },
+  {
+    "table_id": "pipe_table_4",
+    "source_format": "markdown",
+    "rows": [
+      [
+        "Minimum entry age",
+        "Individual : 5 years ; Floater : 91 Days with at least 1 Insured Person of age 18 years or above"
+      ],
+      [
+        "Maximum entry age",
+        "Adult: Lifelong \\",
+        "Child: 24 Years (last birthday)"
+      ],
+      [
+        "Renewal",
+        "Lifelong renewability"
+      ],
+      [
+        "Renewal premium",
+        "Premium payable on renewal and on subsequent continuation of cover are subject to change with prior approval from IRDAI."
+      ],
+      [
+        "Co-payment",
+        "If your age is 61 years or more, we provide you an option to choose for co-payment of 20% per claim (over & above any other co-payment, If any) which applies to you. We pay the rest."
+      ],
+      [
+        "Initial Waiting period",
+        "30 days for any illness except injury"
+      ],
+      [
+        "Waiting period for pre-existing illnesses",
+        "Four years of continuous coverage"
+      ],
+      [
+        "Change in sum insured",
+        "You can modify your sum insured under the policy only upon renewal subject to discretion of underwriter."
+      ],
+      [
+        "Grace period",
+        "30 days from the date of expiry to renew the policy"
+      ]
+    ],
+    "page": null,
+    "document_id": "care",
+    "source_file": "Care.md",
+    "table_index": 4
+  }
+]
